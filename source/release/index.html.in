@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trust and information-seeking · Study reports</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#13374a;background:#edf4f3;font-synthesis:none}
+*{box-sizing:border-box}
+main{max-width:940px;margin:auto;padding:clamp(20px,5vw,54px) 25px}
+header,footer{display:flex;align-items:center;justify-content:space-between;color:#006b66;font-size:12px;letter-spacing:1.25px;font-weight:700;gap:12px}
+header{padding-bottom:16px;border-bottom:4px solid #087671}
+h1{font-size:clamp(30px,5vw,47px);font-weight:650;line-height:1.12;letter-spacing:-.03em;max-width:780px;margin:30px 0 8px}
+.subtitle{margin:0 0 25px;font-size:21px;line-height:1.4;color:#365669}
+section{background:white;border-radius:12px;border:1px solid #c7dcdb;padding:0 24px}
+article{display:flex;align-items:center;gap:22px;padding:23px 0}
+article+article{border-top:1px solid #d4e3e3}
+article>div{flex:1}
+h2{font-size:20px;letter-spacing:-.3px;margin:0}
+p{font-size:15px;line-height:1.45;color:#425e6c;margin:5px 0 0}
+nav{display:flex;gap:8px}
+a{font-weight:600;font-size:14px;color:#00645f;text-decoration:none;padding:10px 16px;border:1px solid #a2c6c2;border-radius:7px;display:block}
+a:first-child{color:#fff;background:#006d67;border-color:#006d67}
+a:is(:hover,:focus-visible){outline:3px solid #ca713c;outline-offset:2px}
+footer{padding-top:19px;letter-spacing:0;color:#446260;font-weight:500;line-height:1.5;font-size:14px}
+@media(max-width:640px){article{display:block}nav{margin-top:15px}article{padding:18px 0}section{padding:0 17px}main{padding:22px 16px}header{font-size:10px}}
+</style>
+</head>
+<body>
+<main>
+<header><span>AI TRUST &nbsp; / &nbsp; STUDY REPORTS</span><span>VERSION {version}</span></header>
+<h1>Trust and Information-Seeking in Human–AI Interaction</h1>
+<p class="subtitle">The Role of Information Quality</p>
+<section aria-label="Study documents">
+{documents}
+</section>
+<footer>Onur Bal · Burcu Ünlütabak · İlayda Velioğlu · DOI {doi}<br>Original report text and figures © 2026 the authors. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original code uses the MIT License. See the accompanying license files.</footer>
+</main>
+</body>
+</html>

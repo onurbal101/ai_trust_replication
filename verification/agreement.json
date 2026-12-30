@@ -1,0 +1,41 @@
+{
+  "reference": "tight_21",
+  "models": 77,
+  "manuscript_matches": 6,
+  "author_comparison": {
+    "matching_samples": 77,
+    "matching_coefficient_signs": 77,
+    "outside_tolerance": 42,
+    "raw_disagreements": 0,
+    "adjusted_disagreements": 0
+  },
+  "scenarios": {
+    "tight_21": {
+      "tests": 77,
+      "raw_below_05": 8,
+      "adjusted_below_05": 0,
+      "near_boundaries": 12,
+      "minimum_q": 0.08995736378665153,
+      "p_changes_vs_reference": 0,
+      "q_changes_vs_reference": 0
+    },
+    "tight_25": {
+      "tests": 77,
+      "raw_below_05": 8,
+      "adjusted_below_05": 0,
+      "near_boundaries": 11,
+      "minimum_q": 0.08995736378665153,
+      "p_changes_vs_reference": 0,
+      "q_changes_vs_reference": 0
+    },
+    "simpler_25": {
+      "tests": 77,
+      "raw_below_05": 8,
+      "adjusted_below_05": 0,
+      "near_boundaries": 0,
+      "minimum_q": 0.08995736378665153,
+      "p_changes_vs_reference": 0,
+      "q_changes_vs_reference": 0
+    }
+  }
+}

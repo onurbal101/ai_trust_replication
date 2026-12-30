@@ -1,0 +1,2 @@
+family,moderator,outcome,category,n,participants,method,points,tolerance,b,SE,p,log_lik,intercept_SD,slope_SD,random_corr,min_hessian_eigenvalue,converged,near_boundary
+Godspeed,Likeability,category_occurrence,divert,2496,312,independent_25,25,1e-10,-0.29813600682107483,0.2227209470521394,0.1806983710917753,-420.746222678936,1.5458738507436816,0.5002817736158931,0,0.10196923140023854,TRUE,FALSE

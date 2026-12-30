@@ -1,0 +1,61 @@
+{
+  "settings": {
+    "config_sha256": "3366d1c3149cb86cd397c6ef0f2f53839c8ebc918ac02cfba09457117e7f82b8",
+    "design_sha256": "979b5e73e76c30c7e61382d307c8b0b2e1f4400850b9be903231113c5eef2c2d",
+    "scales_sha256": "d20010ab42a3a108551741c833d956592e5a0cfe7467bbf448ca48e65001c492",
+    "include_coding": true,
+    "failed_checks_to_exclude": 2,
+    "extra_exclusions": 0,
+    "reference": true
+  },
+  "fits": [
+    {
+      "family": "Godspeed",
+      "moderator": "Anthropomorphism",
+      "outcome": "category_occurrence",
+      "category": "disagree",
+      "n": 2504,
+      "participants": 313,
+      "b": 0.530899573629271,
+      "SE": 0.3288200395655904,
+      "p": 0.1064060857207774,
+      "converged": true
+    },
+    {
+      "family": "Godspeed",
+      "moderator": "Animacy",
+      "outcome": "category_occurrence",
+      "category": "disagree",
+      "n": 2504,
+      "participants": 313,
+      "b": 0.7553906156824218,
+      "SE": 0.3274219534529178,
+      "p": 0.02105002443071403,
+      "converged": true
+    },
+    {
+      "family": "Godspeed",
+      "moderator": "Likeability",
+      "outcome": "category_occurrence",
+      "category": "disagree",
+      "n": 2496,
+      "participants": 312,
+      "b": 0.8006944351241208,
+      "SE": 0.3758609073988168,
+      "p": 0.0331473048617957,
+      "converged": true
+    },
+    {
+      "family": "UCLA_MAILS",
+      "moderator": "MAILS",
+      "outcome": "category_occurrence",
+      "category": "disagree",
+      "n": 2488,
+      "participants": 311,
+      "b": 0.8168486493421361,
+      "SE": 0.4365391636697433,
+      "p": 0.06131845463320554,
+      "converged": true
+    }
+  ]
+}

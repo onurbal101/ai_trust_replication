@@ -1,0 +1,7 @@
+family,outcome,tests,historical_minimum,reconstruction_minimum,reference_minimum,targeted_21,targeted_25,action,minimum_full_precision,bh_rank,moderator_at_rank,category_at_rank,raw_p_at_rank,raw_below_05,adjusted_below_05
+Godspeed,written_followup,5,0.523,0.523,0.523,,,retain,0.5228236806720755,1,Animacy,,0.10456473613441511,0,0
+Godspeed,category_occurrence,25,0.414,0.469,0.469,0.4144091237023874,0.4143806852181393,report both specifications,0.4692617938314064,2,Likeability,disagree,0.03754094350651251,2,0
+Godspeed,category_composition,25,0.090,0.090,0.090,,,retain,0.08995736378665199,3,Animacy,reask,0.01079488365439824,4,0
+UCLA_MAILS,written_followup,2,0.750,0.750,0.750,,,retain,0.7502868151286632,2,UCLA,,0.7502868151286632,0,0
+UCLA_MAILS,category_occurrence,10,0.540,0.542,0.542,0.5399412100175512,0.5399412100142911,report both specifications,0.542271396503249,4,MAILS,ask,0.2169085586012996,0,0
+UCLA_MAILS,category_composition,10,0.136,0.136,0.136,,,retain,0.13630561039284197,2,MAILS,explain,0.027261122078568397,2,0

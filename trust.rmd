@@ -1,0 +1,283 @@
+---
+title: "Trust and follow-up after AI answers"
+subtitle: "Paired comparisons · R edition · v1.3.2 · Package DOI 10.5281/zenodo.25768504"
+knit: (function(input, ...) { source("source/r/knit.r", local = TRUE); knit_report(input) })
+output:
+  html_document:
+    self_contained: true
+    dev: svg
+    code_folding: show
+    theme: readable
+    highlight: tango
+    toc: true
+    toc_depth: 2
+    mathjax: null
+---
+
+<style>
+body{color:#193748;font:17px/1.55 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+.main-container{max-width:940px!important;padding:32px 5% 100px}
+h1,h2,h3,h4{font-family:inherit;color:#123548;font-weight:650;letter-spacing:-.025em}
+h2{border-top:1px solid #cadcdc;padding-top:24px;margin-top:40px}
+h3,.subtitle,a{color:#076e70}h3{font-size:21px;margin-top:30px}
+blockquote{background:#edf7f5;border-color:#087675;padding:18px;font-size:18px}
+.table{font-size:15px;font-variant-numeric:tabular-nums;display:block;overflow:auto}
+.table thead{color:#076e70} .table td,.table th{padding:8px 12px!important}
+pre{font-size:13px}#TOC{font-size:15px} #TOC ul{padding-left:20px}
+</style>
+
+```{r setup, message=FALSE}
+library(ggplot2)
+source("trust.r", local = TRUE)
+settings <- read_configuration()
+data <- prepare_analysis(settings)
+record <- analyze_paper(data, settings)
+people <- data$people
+trials <- data$trials
+observed <- record$summary
+correlations <- record$correlations
+frequency_tests <- record$frequency
+followups <- record$followups
+reference_run <- settings$metadata$reference
+format_p <- function(value) ifelse(value < .001, "< .001", sprintf("%.4f", value))
+```
+
+## Summary
+
+**`r if (reference_run) "Reference settings" else "Custom settings"`** · `r nrow(people)` participants · `r nrow(trials)` trials
+
+> Participants gave informative answers **`r round(observed$trust[1], 2)`** points out of five and vague answers **`r round(observed$trust[2], 2)`**. They submitted a follow-up on **`r sprintf("%.1f%%", 100 * observed$attempted_rate[1])`** and **`r sprintf("%.1f%%", 100 * observed$attempted_rate[2])`** of trials, respectively.
+
+Of `r nrow(people)` participants, `r sum(people$trust_gap > 0)` rated informative answers higher on average, `r sum(people$trust_gap == 0)` gave equal means, and `r sum(people$trust_gap < 0)` rated vague answers higher. The task measured trust. It did not ask people to classify answer quality.
+
+## Context & Methods
+
+The separate exploratory report covers 77 additional interactions. Version 1.3.2 uses tighter 21-point mixed models and robust GEEs for these tests. It includes 25-point and simpler-model checks. The main analyses below retain their original specifications.
+
+Each person rated equal numbers of informative and vague answers before deciding whether to continue. The export calls informative answers *accurate*. The contrast concerns information quality. Vague answers can be factually correct.
+
+### Key assumptions
+
+We treat the five rating levels as equally spaced. Each model adjusts for the study topics as fixed effects and for centered AI-use frequency. The main mixed models include participant intercepts. A random slope lets the condition effect vary by person. We also retain the original intercept-only choice model. The slope model matches the repeated design and is used for the main comparison here.
+
+We fit one standardized moderator at a time. A coefficient describes association per sample standard deviation. These exploratory models do not isolate independent trait effects. R uses maximum likelihood, Satterthwaite tests for ratings, and Laplace logistic models with Wald tests for choice and submission. Intervals are unadjusted 95% normal intervals. We use Benjamini–Hochberg adjustment within each stated family.
+
+## Data
+
+The export has `r data$initial` people. We exclude participants with at least `r settings$failed_checks_to_exclude` failed attention checks and any listed exclusions. The remaining `r nrow(people)` people contributed `r nrow(trials)` trials. The frequency question applied only to previous AI users. The adjusted sample includes `r sum(!is.na(people$frequency))` people. Each model requires complete data for its own variables.
+
+```{r counts}
+knitr::kable(observed |> select(condition, trials, yes, attempted, written, completed,
+                               yes_without_completion),
+             col.names = c("Answer", "Trials", "Yes", "Sent", "Answered", "Replies", "Yes, no completion"))
+```
+
+**Sent** counts trials with a submitted message. **Answered** counts trials with at least one completed exchange. **Replies** counts completed exchanges. The paper counts submissions, including messages that the system received but did not finish processing. The first two submissions per topic enter the category models. The completion analysis keeps all completed exchanges.
+
+### Measurement checks
+
+We recompute scores from items. All means require complete responses except UCLA loneliness, where we retain the original available-item mean. CRT counts correct answers across all seven items. Raw alpha uses complete rows for each scale. Check reliability before interpreting each scale.
+
+```{r scales}
+knitr::kable(data$scales, digits = 3,
+             col.names = c("Measure", "N", "Mean", "SD", "Alpha N", "Alpha"))
+```
+
+## Results
+
+### 01 · What changed with information quality?
+
+```{r behavior, fig.width=8, fig.height=3.1, out.width="100%", fig.alt="Observed shares of trials with a Yes choice or a submitted message."}
+observed |>
+  select(condition, choice_rate, attempted_rate) |>
+  pivot_longer(-condition) |>
+  mutate(outcome = factor(if_else(name == "choice_rate", "Chose Yes", "Submitted a message"),
+                          levels = c("Submitted a message", "Chose Yes")),
+         response = if_else(condition == "accurate", "Informative", "Vague")) |>
+  ggplot(aes(value, outcome, fill = response)) +
+  geom_col(position = position_dodge(.75, reverse = TRUE), width = .55) +
+  geom_text(aes(label = sprintf("%.1f%%", 100 * value)), position = position_dodge(.75, reverse = TRUE),
+            hjust = -.15, size = 4) +
+  scale_fill_manual(values = c(Informative = "#087477", Vague = "#B85432")) +
+  scale_x_continuous(labels = scales::label_percent(), limits = c(0, max(.7, observed$choice_rate + .14))) +
+  labs(x = "Share of trials within each condition", y = NULL, fill = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(legend.position = "top", panel.grid.major.y = element_blank())
+```
+
+The reference is vague. **attempted** marks a submitted message. **written** marks a completed exchange in the sensitivity analysis. A positive rating difference indicates greater trust in informative answers. An odds ratio below one indicates lower conditional odds after informative answers. The choice model with an intercept only is shown for comparison.
+
+```{r contrasts}
+record$terms |>
+  filter(term == "informative", !grepl("[.]", model)) |>
+  mutate(across(c(estimate, lower, upper), ~ if_else(model == "trust", .x, exp(.x))),
+         unit = if_else(model == "trust", "points", "odds ratio"), p = format_p(p)) |>
+  select(model, unit, estimate, lower, upper, p) |>
+  knitr::kable(digits = 3)
+```
+
+### 02 · Does AI-use frequency matter?
+
+Frequency runs from rarely or never to several times daily. The five categories have unequal time intervals. Likelihood-ratio tests compare the categorical model with no frequency term (*any*) and a straight line (*nonlinear*).
+
+```{r frequency}
+knitr::kable(mutate(frequency_tests, p = format_p(p)), digits = 3)
+```
+
+`r if (reference_run) "Trust varied by frequency. A straight line missed some of this variation. We found no clear association with the Yes choice." `
+
+### 03 · Which scores track the trust gap?
+
+Pearson correlations use each person's two condition means. HCTS measures trust in the study assistant after the chat. PRS measures parasocial relationship. CRT measures cognitive reflection. IUS measures intolerance of uncertainty. *Intuitive* counts the seven specified intuitive answers. We adjust four correlations per measure and the five gap tests separately.
+
+```{r correlations}
+correlations |>
+  select(measure, n, outcome, r) |>
+  pivot_wider(names_from = outcome, values_from = r) |>
+  knitr::kable(digits = 3, col.names = c("Measure", "N", "Trust I", "Trust V", "Yes I", "Yes V", "Trust gap"))
+```
+
+I means informative. V means vague. The gap is I minus V. Each point below shows a change in that gap per standard deviation of a score.
+
+```{r forest, fig.width=8, fig.height=4.7, out.width="100%", fig.alt="Interaction estimates and confidence intervals for all trust moderators."}
+record$interactions |>
+  filter(endpoint == "trust") |>
+  ggplot(aes(estimate, reorder(moderator, estimate))) +
+  geom_vline(xintercept = 0, color = "grey55", linetype = 2) +
+  geom_segment(aes(x = lower, xend = upper, yend = reorder(moderator, estimate)),
+               linewidth = 1, color = "#559B9D") +
+  geom_point(size = 3, color = "#143A50") +
+  labs(x = "Change in the trust gap (points per SD)  ·  95% CI", y = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(panel.grid.major.y = element_blank())
+```
+
+Intelligence refers to the assistant's perceived intelligence. The other Godspeed scores measure anthropomorphism, animacy, likeability and safety. UCLA measures loneliness. MAILS measures AI literacy.
+
+The two slopes below show where the gap changes. Each slope gives the change in rating points per standard deviation of the score.
+
+```{r condition-slopes}
+record$slopes |>
+  filter(model %in% paste0("trust.", settings$families$core)) |>
+  select(model, condition, estimate, lower, upper) |>
+  knitr::kable(digits = 3)
+```
+
+The separate CRT and PRS models show how each score relates to trust within each condition. Points show the slopes. Horizontal lines show 95% intervals.
+
+```{r traits, fig.width=8, fig.height=3, out.width="100%", fig.alt="Rating slopes within each condition."}
+record$slopes |>
+  filter(model %in% c("trust.CRT", "trust.PRS")) |>
+  mutate(score = sub("trust[.]", "", model),
+         answer = if_else(condition == "accurate", "Informative", "Vague")) |>
+  ggplot(aes(estimate, score, colour = answer)) +
+  geom_vline(xintercept = 0, colour = "grey55", linetype = 2) +
+  geom_linerange(aes(xmin = lower, xmax = upper), position = position_dodge(.46)) +
+  geom_point(aes(shape = answer), position = position_dodge(.46), size = 3) +
+  scale_colour_manual(values = c(Informative = "#087477", Vague = "#B85432")) +
+  labs(x = "Trust points per SD", y = NULL, colour = NULL, shape = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(legend.position = "top", panel.grid.major.y = element_blank())
+```
+
+### 04 · Does the pattern extend to follow-up?
+
+The table gives interaction coefficients in rating points or log odds. Each group of three main scores has its own correction for each model type. Godspeed has five tests per outcome. UCLA and MAILS have two. The two intuitive-score interactions form one family.
+
+```{r interactions}
+record$interactions |>
+  left_join(record$diagnostics, by = "model") |>
+  transmute(model, people, estimate, lower, upper, p = format_p(p), q = format_p(q)) |>
+  knitr::kable(digits = 3)
+```
+
+### 05 · What did participants write?
+
+**Ask** requests new information. **Reask** repeats the original question. **Disagree** challenges the answer. **Explain** offers an explanation. **Divert** changes the subject.
+
+The first two columns give the percentage of trials with each code. The last two give each code’s share of submitted messages. A trial may contain more than one code. The denominator for composition includes all eight nonblank categories.
+
+```{r followup-counts}
+followups$counts |>
+  filter(sample == "capped") |>
+  select(followup_category, condition, trial_pct, message_pct) |>
+  arrange(followup_category, condition) |>
+  pivot_wider(names_from = condition, values_from = c(trial_pct, message_pct)) |>
+  knitr::kable(digits = 2, col.names = c("Code", "Trials I", "Trials V", "Messages I", "Messages V"))
+```
+
+### 06 · Category occurrence and composition
+
+**Model note.** The paper reports participant-specific category-occurrence odds ratios from R’s logistic GLMMs with 21-point adaptive quadrature. Python’s solver here uses Laplace integration and cannot reproduce that fit. Both editions provide population-average GEEs for sensitivity and use GEEs for message composition.
+
+The paper allows the effect of information quality to vary across participants. The random intercept and slope are independent for Disagree. The other categories allow correlation. The saved sensitivity fits use 11 points or a different starting variance.
+
+```{r manuscript-occurrence}
+record$occurrence_glmm |>
+  filter(method == "paper_21", term == "informative") |>
+  transmute(category, people, trials = count, odds_ratio, lower, upper, q = format_p(q)) |>
+  knitr::kable(digits = 3)
+```
+
+These estimates average the predicted probabilities over participant effects and observed covariates. Each line shows the 95% interval. The left panel uses trials. The right panel uses messages.
+
+```{r predictions, fig.width=8, fig.height=3.8, out.width="100%", fig.alt="Model predictions by topic response category."}
+bind_rows(record$occurrence_predictions, record$composition_predictions) |>
+  mutate(condition = if_else(condition == "Accurate", "Informative", "Vague"),
+         category = factor(category, levels = rev(settings$targets))) |>
+  ggplot(aes(probability, category, colour = condition)) +
+  geom_linerange(aes(xmin = lower, xmax = upper), position = position_dodge(.45)) +
+  geom_point(aes(shape = condition), position = position_dodge(.45), size = 2.6) +
+  facet_wrap(~panel, scales = "free_x") +
+  scale_x_continuous(labels = scales::label_percent()) +
+  scale_colour_manual(values = c(Informative = "#087477", Vague = "#B85432")) +
+  labs(x = "Predicted probability", y = NULL, colour = NULL, shape = NULL) +
+  theme_minimal(base_size = 12) +
+  theme(legend.position = "top", panel.grid.major.y = element_blank())
+```
+
+The shared logistic GEEs cluster by participant and use robust standard errors with working independence. Models adjust for topic and AI-use frequency. We adjust the five category tests separately for each outcome and predictor. Conditional and population-average odds ratios can differ even on the same trials.
+
+```{r followup-estimates}
+followups$models |>
+  filter(sample == "capped", term == "informative") |>
+  arrange(analysis, category) |>
+  transmute(analysis, category, odds_ratio, lower, upper, q = format_p(q)) |>
+  knitr::kable(digits = 3)
+```
+
+The odds ratios below compare informative with vague answers on a logarithmic scale. The vertical line marks equal odds. Each panel uses a different denominator.
+
+```{r categories, fig.width=8, fig.height=3.7, out.width="100%", fig.alt="Population-average GEE odds ratios for the five focal categories."}
+followups$models |>
+  filter(sample == "capped", term == "informative") |>
+  mutate(category = factor(category, levels = rev(settings$targets)),
+         panel = if_else(analysis == "composition", "Among messages", "Across trials")) |>
+  ggplot(aes(odds_ratio, category)) +
+  geom_vline(xintercept = 1, colour = "grey55", linetype = 2) +
+  geom_linerange(aes(xmin = lower, xmax = upper), linewidth = 1, colour = "#559B9D") +
+  geom_point(size = 3, colour = "#143A50") +
+  facet_wrap(~panel) +
+  scale_x_log10(breaks = c(.05, .1, .25, .5, 1, 2, 4)) +
+  labs(x = "Population-average odds ratio  ·  95% CI", y = NULL) +
+  theme_minimal(base_size = 12) +
+  theme(panel.grid.major.y = element_blank())
+```
+
+The results files include a second analysis restricted to completed exchanges. A missing system reply does not mean the participant left a draft. Category codes describe behavior. They cannot establish whether a participant recognized an incomplete answer.
+
+## Takeaways
+
+`r if (reference_run) "The trust gap was larger at higher CRT scores and smaller at higher PRS scores. Most of the difference appeared in ratings of vague answers. Neither association with the Yes choice passed the adjusted threshold when the model included participant slopes. None of the three main traits showed clear moderation of message submission." `
+
+The post-chat measures cannot establish prior attitudes or causal direction. Equal ratings do not identify a vulnerable group. A future study could measure trust before the task, ask participants to identify missing information, and record decisions based on the answers.
+
+```{r export}
+figures <- c(followup_rates = knitr::fig_chunk("behavior", "svg", 1),
+             trust_gap = knitr::fig_chunk("forest", "svg", 1),
+             trait_slopes = knitr::fig_chunk("traits", "svg", 1),
+             paper_categories = knitr::fig_chunk("predictions", "svg", 1),
+             category_odds = knitr::fig_chunk("categories", "svg", 1))
+saved <- save_results(record, figures = figures)
+cat(length(saved), "files saved, including five SVG figures.")
+```

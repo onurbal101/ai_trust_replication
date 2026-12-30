@@ -1,0 +1,55 @@
+{
+  "settings": {
+    "config_sha256": "3366d1c3149cb86cd397c6ef0f2f53839c8ebc918ac02cfba09457117e7f82b8",
+    "design_sha256": "979b5e73e76c30c7e61382d307c8b0b2e1f4400850b9be903231113c5eef2c2d",
+    "scales_sha256": "d20010ab42a3a108551741c833d956592e5a0cfe7467bbf448ca48e65001c492",
+    "include_coding": true,
+    "failed_checks_to_exclude": 2,
+    "extra_exclusions": 0,
+    "reference": true
+  },
+  "fits": [
+    {
+      "family": "UCLA_MAILS",
+      "moderator": "MAILS",
+      "outcome": "category_occurrence",
+      "category": "ask",
+      "n": 2488,
+      "participants": 311,
+      "method": "rank_21",
+      "points": 21,
+      "tolerance": 1e-10,
+      "b": -0.146782553859187,
+      "SE": 0.118631532826639,
+      "p": 0.2159764840070205,
+      "log_lik": -1191.6394911279392,
+      "intercept_SD": 0.8079841359259691,
+      "slope_SD": 0.643592838010161,
+      "random_corr": -0.07945335395740809,
+      "min_hessian_eigenvalue": 4.828943945350853,
+      "converged": true,
+      "near_boundary": false
+    },
+    {
+      "family": "UCLA_MAILS",
+      "moderator": "MAILS",
+      "outcome": "category_occurrence",
+      "category": "ask",
+      "n": 2488,
+      "participants": 311,
+      "method": "rank_25",
+      "points": 25,
+      "tolerance": 1e-10,
+      "b": -0.1467825538596542,
+      "SE": 0.1186315328266796,
+      "p": 0.2159764840057165,
+      "log_lik": -1191.6394911279065,
+      "intercept_SD": 0.8079841359401715,
+      "slope_SD": 0.6435928380121486,
+      "random_corr": -0.07945335397259823,
+      "min_hessian_eigenvalue": 4.828943945375435,
+      "converged": true,
+      "near_boundary": false
+    }
+  ]
+}

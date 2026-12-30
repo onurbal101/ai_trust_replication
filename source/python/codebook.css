@@ -1,0 +1,42 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;color:#203d4f;font:10.5pt/1.43 "Helvetica Neue",Arial,sans-serif}
+section{width:210mm;height:297mm;padding:13mm 17mm 12mm;display:grid;grid-template-rows:10mm 1fr 10mm;break-after:page}
+section:last-child{break-after:auto}
+article{min-height:0;min-width:0;padding:1.5mm 0}
+header,footer{font:700 8pt Arial;letter-spacing:1.4px;color:#00756f;display:flex;justify-content:space-between}
+header{border-bottom:1.1mm solid #00756f;align-items:center}
+footer{border-top:.25mm solid #adc7ca;align-items:center;color:#49616c}
+h1,h2,h3,strong{color:#123c50}
+h1{font-size:25pt;letter-spacing:-.9px;margin:4mm 0 0}
+h2{font-size:19pt;line-height:1.15;letter-spacing:-.4px;margin:5mm 0 3mm}
+h3{font-size:12pt;color:#006c68;margin:4mm 0 1mm}
+p{margin:2.6mm 0}
+blockquote{border-left:.9mm solid #088378;background:#eaf5f3;padding:2.7mm 3.7mm;margin:4mm 0}
+blockquote p{margin:0}
+code{font:9pt Menlo,monospace;color:#005e63;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;margin:3.2mm 0;font-size:9.8pt;line-height:1.32;text-align:left}
+th,td{padding:1.8mm 2.4mm;vertical-align:top}
+th{background:#143e53;color:white;font-weight:600}
+td{border-bottom:.2mm solid #d6e4e7}
+td:first-child{font-weight:600}
+tbody tr:nth-child(even){background:#f1f6f8}
+section:nth-child(3) td:first-child,section:nth-child(5) td:first-child{min-width:40mm}
+ul{padding-left:5mm;margin:2mm 0}
+li{padding-left:1mm;margin-bottom:2mm}
+@media screen{
+ body{background:#edf3f5}
+ section{max-width:100%;background:white;margin:1rem auto;box-shadow:0 2px 12px #17384416;display:block;height:auto}
+ header,footer{padding:1rem 0}
+ section article{overflow-x:auto}
+}
+@media screen and (max-width:680px){
+ section{padding:1rem;margin:0}
+ body{font-size:11pt}
+ header,footer{font-size:7pt}
+}
+section.models table{font-variant-numeric:tabular-nums;font-size:9pt}
+section.models td,section.models th{padding:1.45mm 1.25mm;white-space:nowrap;min-width:0}
+section.models tr:nth-child(5n) td{border-bottom:1.5px solid #91b5bd}
+section.models td:last-child{color:#9f3e1b;font-weight:600}
+section.models p{font-size:9.7pt}

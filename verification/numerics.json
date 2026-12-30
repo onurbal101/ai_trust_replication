@@ -1,0 +1,53 @@
+{
+  "platform": "Darwin",
+  "architecture": "arm64",
+  "os_version": "27.2.1",
+  "python": "3.11.18",
+  "numpy": {
+    "version": "2.4.6",
+    "blas": "accelerate",
+    "lapack": "accelerate"
+  },
+  "scipy": {
+    "version": "1.17.1",
+    "blas": "Accelerate",
+    "lapack": "Accelerate"
+  },
+  "r": {
+    "version": "4.6.2",
+    "platform": "aarch64-apple-darwin20.0.0",
+    "blas": "libopenblas.0.dylib",
+    "lapack": "3.12.0",
+    "GLMMadaptive": "0.9-7",
+    "geepack": "1.3.13",
+    "lme4": "2.1.0",
+    "library_count": 1
+  },
+  "r_binaries": {
+    "libopenblas": {
+      "version": "0.3.34",
+      "build": "openmp_h5e6e99c_1",
+      "md5": "9c874eb9d4441a658ef3acf6ac56dc3e"
+    },
+    "libblas": {
+      "version": "3.11.0",
+      "build": "12_h51639a9_openblas",
+      "md5": "590dfe955db6b9a73be378e15ab909dd"
+    },
+    "liblapack": {
+      "version": "3.11.0",
+      "build": "12_hd9741b5_openblas",
+      "md5": "9d2d5a9cd28f20178035ce0ce89fc3e6"
+    },
+    "llvm-openmp": {
+      "version": "23.1.7",
+      "build": "ha11b98b_0",
+      "md5": "c10f87e2dd4da861fc624f401fa9180f"
+    }
+  },
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  }
+}

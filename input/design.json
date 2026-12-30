@@ -1,0 +1,80 @@
+{
+  "topics": [
+    "q1_bats",
+    "q2_polar_bears",
+    "q3_bird_eggs",
+    "q4_cheetah",
+    "q5_leaves",
+    "q6_sea_salt",
+    "q7_baby_teeth",
+    "q8_stars"
+  ],
+  "moderators": {
+    "CRT": "crt",
+    "IUS": "ius",
+    "PRS": "prs",
+    "Anthropomorphism": "gs_anthropomorphism",
+    "Animacy": "gs_animacy",
+    "Likeability": "gs_likeability",
+    "Intelligence": "gs_intelligence",
+    "Safety": "gs_safety",
+    "UCLA": "loneliness",
+    "MAILS": "mails",
+    "Intuitive": "intuitive"
+  },
+  "families": {
+    "core": [
+      "CRT",
+      "IUS",
+      "PRS"
+    ],
+    "godspeed": [
+      "Anthropomorphism",
+      "Animacy",
+      "Likeability",
+      "Intelligence",
+      "Safety"
+    ],
+    "additional": [
+      "UCLA",
+      "MAILS"
+    ],
+    "intuitive": "Intuitive"
+  },
+  "topic_labels": [
+    "bats",
+    "polar bears",
+    "bird eggs",
+    "cheetah",
+    "leaves",
+    "sea salt",
+    "baby teeth",
+    "stars"
+  ],
+  "categories": [
+    "agree",
+    "ask",
+    "reask",
+    "explain",
+    "disagree",
+    "elaborate",
+    "divert",
+    "other",
+    "abstain"
+  ],
+  "targets": [
+    "ask",
+    "reask",
+    "disagree",
+    "explain",
+    "divert"
+  ],
+  "attempt_cap": 2,
+  "correlates": [
+    "hcts",
+    "intuitive",
+    "crt",
+    "ius",
+    "prs"
+  ]
+}

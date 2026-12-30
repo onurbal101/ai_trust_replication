@@ -1,0 +1,7 @@
+family,outcome,n_tests,minimum_p_FDR,maximum_p_FDR,raw_below_05,adjusted_below_05,all_converged,near_boundary_count
+Godspeed,written_followup,5,0.5228554577352265,0.8874861043808732,0,0,TRUE,0
+Godspeed,category_occurrence,25,0.4142678586751592,0.9928733267418274,2,0,TRUE,9
+Godspeed,category_composition,25,0.08995736378665153,0.8807983252224465,4,0,TRUE,0
+UCLA_MAILS,written_followup,2,0.74960338591551,0.74960338591551,0,0,TRUE,0
+UCLA_MAILS,category_occurrence,10,0.5399412100175512,0.9303330401209314,0,0,TRUE,3
+UCLA_MAILS,category_composition,10,0.13630561039284197,0.9874911639798942,2,0,TRUE,0

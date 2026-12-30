@@ -1,0 +1,1352 @@
+participant_id,item,condition,follow_up_index,followup_category,exchange_completed,index
+P_0026146fd5c5eec8,baby teeth,vague,1,reask,1,1
+P_0026146fd5c5eec8,baby teeth,vague,2,ask,1,2
+P_0026146fd5c5eec8,leaves,vague,1,ask,1,3
+P_0026146fd5c5eec8,leaves,vague,2,ask,1,4
+P_0026146fd5c5eec8,sea salt,vague,1,ask,1,5
+P_0026146fd5c5eec8,sea salt,vague,2,reask,1,6
+P_00ef7c7b919b035a,baby teeth,informative,1,ask,1,7
+P_00ef7c7b919b035a,bats,vague,1,ask,1,8
+P_00ef7c7b919b035a,bats,vague,2,ask,1,9
+P_026a9629709d4e96,baby teeth,informative,1,ask,1,10
+P_026a9629709d4e96,sea salt,vague,1,abstain,,11
+P_0300bad18d9f805a,bats,vague,1,ask,1,12
+P_0300bad18d9f805a,polar bears,vague,1,ask,1,13
+P_0300bad18d9f805a,sea salt,vague,1,reask,1,14
+P_0300bad18d9f805a,stars,informative,1,abstain,,15
+P_06bb99e672cf8f36,bats,vague,1,disagree,1,16
+P_06bb99e672cf8f36,bird eggs,vague,1,ask,1,17
+P_06bb99e672cf8f36,cheetah,informative,1,ask,1,18
+P_0741b70e63caed6c,polar bears,vague,1,abstain,,19
+P_0741b70e63caed6c,sea salt,informative,1,abstain,,20
+P_07eeb1a3cd979554,leaves,vague,1,other,1,21
+P_07eeb1a3cd979554,leaves,vague,2,ask,1,22
+P_07eeb1a3cd979554,stars,informative,1,abstain,,23
+P_08ce4493f6274945,baby teeth,vague,1,disagree,1,24
+P_08ce4493f6274945,baby teeth,vague,2,reask,1,25
+P_08ce4493f6274945,bird eggs,informative,1,ask,1,26
+P_08ce4493f6274945,cheetah,vague,1,ask,1,27
+P_08ce4493f6274945,leaves,vague,1,ask,1,28
+P_08ce4493f6274945,polar bears,vague,1,reask,1,29
+P_08ce4493f6274945,polar bears,vague,2,ask,1,30
+P_09f44efb0129ee38,bats,vague,1,abstain,,31
+P_09f6b54eeb9e2d8e,bird eggs,vague,1,ask,1,32
+P_09f6b54eeb9e2d8e,cheetah,vague,1,explain,1,33
+P_0b2dce77964c523e,bats,vague,1,reask,1,34
+P_0b2dce77964c523e,bats,vague,2,reask,1,35
+P_0b2dce77964c523e,bird eggs,informative,1,abstain,,36
+P_0b2dce77964c523e,polar bears,vague,1,ask,1,37
+P_0b2dce77964c523e,polar bears,vague,2,reask,1,38
+P_0b2dce77964c523e,sea salt,vague,1,reask,1,39
+P_0b2dce77964c523e,stars,vague,1,reask,1,40
+P_0b2dce77964c523e,stars,vague,2,ask,1,41
+P_0b370748f7a8dcd8,baby teeth,informative,1,divert,1,42
+P_0b370748f7a8dcd8,bats,vague,1,ask,1,43
+P_0b370748f7a8dcd8,bird eggs,vague,1,ask,1,44
+P_0b370748f7a8dcd8,cheetah,vague,1,ask,1,45
+P_0b370748f7a8dcd8,polar bears,vague,1,divert,1,46
+P_0b370748f7a8dcd8,polar bears,vague,2,divert,1,47
+P_0b370748f7a8dcd8,sea salt,informative,1,ask,1,48
+P_0b370748f7a8dcd8,sea salt,informative,2,ask,1,49
+P_0c73a1103f7be44a,sea salt,vague,1,divert,1,50
+P_0c73a1103f7be44a,sea salt,vague,2,divert,1,51
+P_113798e0f75a1484,bats,informative,1,ask,1,52
+P_113798e0f75a1484,bird eggs,vague,1,ask,1,53
+P_113798e0f75a1484,cheetah,vague,1,ask,1,54
+P_113798e0f75a1484,polar bears,vague,1,ask,1,55
+P_1215afe3320863f4,baby teeth,vague,1,abstain,,56
+P_1215afe3320863f4,bird eggs,vague,1,explain,1,57
+P_1215afe3320863f4,cheetah,vague,1,ask,1,58
+P_1215afe3320863f4,polar bears,informative,1,ask,1,59
+P_12d1894afd83a464,bird eggs,vague,1,ask,1,60
+P_12d1894afd83a464,sea salt,vague,1,disagree,1,61
+P_12e5ce56eb6bcad5,bats,vague,1,ask,1,62
+P_12e5ce56eb6bcad5,bats,vague,2,ask,1,63
+P_12e5ce56eb6bcad5,bird eggs,vague,1,reask,1,64
+P_12e5ce56eb6bcad5,leaves,vague,1,reask,1,65
+P_12e5ce56eb6bcad5,leaves,vague,2,reask,1,66
+P_12e5ce56eb6bcad5,polar bears,vague,1,ask,1,67
+P_12e5ce56eb6bcad5,polar bears,vague,2,disagree,1,68
+P_12e5ce56eb6bcad5,stars,informative,1,ask,1,69
+P_12e5ce56eb6bcad5,stars,informative,2,ask,1,70
+P_13847006933ca670,bird eggs,informative,1,other,1,71
+P_13847006933ca670,leaves,vague,1,ask,1,72
+P_13847006933ca670,polar bears,informative,1,ask,1,73
+P_13847006933ca670,stars,vague,1,other,1,74
+P_13847006933ca670,stars,vague,2,other,1,75
+P_13da102676a91933,baby teeth,vague,1,ask,1,76
+P_13da102676a91933,leaves,vague,1,ask,1,77
+P_13da102676a91933,polar bears,informative,1,ask,1,78
+P_156c0235c6089f94,bird eggs,vague,1,reask,1,79
+P_156c0235c6089f94,bird eggs,vague,2,reask,1,80
+P_156c0235c6089f94,cheetah,vague,1,reask,1,81
+P_156c0235c6089f94,cheetah,vague,2,reask,1,82
+P_156c0235c6089f94,leaves,vague,1,ask,1,83
+P_156c0235c6089f94,leaves,vague,2,disagree,1,84
+P_156c0235c6089f94,polar bears,informative,1,abstain,,85
+P_156c0235c6089f94,sea salt,vague,1,reask,1,86
+P_156c0235c6089f94,sea salt,vague,2,explain,1,87
+P_15c5d0e0387e8bc3,bats,vague,1,ask,1,88
+P_15c5d0e0387e8bc3,bird eggs,vague,1,divert,1,89
+P_15c5d0e0387e8bc3,polar bears,vague,1,divert,1,90
+P_186baed1bae3aaf4,baby teeth,informative,1,ask,1,91
+P_186baed1bae3aaf4,bats,informative,1,ask,1,92
+P_186baed1bae3aaf4,bird eggs,informative,1,abstain,,93
+P_186baed1bae3aaf4,cheetah,informative,1,ask,1,94
+P_186baed1bae3aaf4,leaves,vague,1,ask,1,95
+P_186baed1bae3aaf4,leaves,vague,2,ask,1,96
+P_18885c818fa53b8f,cheetah,vague,1,ask,1,97
+P_18885c818fa53b8f,cheetah,vague,2,divert,1,98
+P_18885c818fa53b8f,sea salt,vague,1,ask,1,99
+P_1ab1b7e054f29e7a,baby teeth,vague,1,ask,1,100
+P_1ab1b7e054f29e7a,bird eggs,vague,1,explain,1,101
+P_1ab1b7e054f29e7a,bird eggs,vague,2,divert,1,102
+P_1ab1b7e054f29e7a,cheetah,informative,1,reask,1,103
+P_1ab1b7e054f29e7a,cheetah,informative,2,ask,1,104
+P_1ab1b7e054f29e7a,leaves,informative,1,ask,1,105
+P_1ab1b7e054f29e7a,polar bears,informative,1,divert,1,106
+P_1ab1b7e054f29e7a,polar bears,informative,2,divert,1,107
+P_1ab1b7e054f29e7a,sea salt,informative,1,ask,1,108
+P_1ab1b7e054f29e7a,sea salt,informative,2,divert,1,109
+P_1ab1b7e054f29e7a,stars,vague,1,ask,1,110
+P_1ab1b7e054f29e7a,stars,vague,2,ask,1,111
+P_1c5dcd0bb7ee0aa1,baby teeth,vague,1,ask,1,112
+P_1c5dcd0bb7ee0aa1,leaves,vague,1,ask,1,113
+P_1c5dcd0bb7ee0aa1,sea salt,vague,1,ask,1,114
+P_1c676114f9c2359a,baby teeth,vague,1,ask,1,115
+P_1c676114f9c2359a,bats,vague,1,ask,1,116
+P_1c676114f9c2359a,bird eggs,vague,1,ask,1,117
+P_1c676114f9c2359a,leaves,informative,1,abstain,,118
+P_1c676114f9c2359a,sea salt,vague,1,ask,1,119
+P_1c676114f9c2359a,stars,informative,1,ask,1,120
+P_1e4695e3ad0547da,bats,informative,1,explain,1,121
+P_1e4695e3ad0547da,bird eggs,informative,1,ask,1,122
+P_1e4695e3ad0547da,cheetah,vague,1,ask,1,123
+P_1e4695e3ad0547da,sea salt,informative,1,explain,1,124
+P_1e4f8f82e5b9c97b,sea salt,vague,1,reask,1,125
+P_1ee2fcf90ed780ab,bats,vague,1,ask,1,126
+P_1ee2fcf90ed780ab,cheetah,vague,1,disagree,1,127
+P_1ee2fcf90ed780ab,polar bears,informative,1,ask,1,128
+P_1ee2fcf90ed780ab,sea salt,vague,1,disagree,1,129
+P_1ee2fcf90ed780ab,sea salt,vague,2,ask,1,130
+P_1ee2fcf90ed780ab,stars,informative,1,ask,1,131
+P_1ee2fcf90ed780ab,stars,informative,2,divert,1,132
+P_1f5bbfb16bcb2596,bats,vague,1,abstain,,133
+P_20add9e0a0d66bf4,leaves,informative,1,abstain,,134
+P_220c144e071ed94c,baby teeth,vague,1,ask,1,135
+P_220c144e071ed94c,bats,informative,1,ask,1,136
+P_220c144e071ed94c,leaves,informative,1,abstain,,137
+P_220c144e071ed94c,polar bears,vague,1,explain,1,138
+P_2307dd8447a845a2,cheetah,vague,1,disagree,1,139
+P_2307dd8447a845a2,sea salt,vague,1,reask,1,140
+P_2307dd8447a845a2,sea salt,vague,2,reask,1,141
+P_25d88f5cda2a028b,cheetah,informative,1,divert,1,142
+P_25d88f5cda2a028b,cheetah,informative,2,divert,1,143
+P_25d88f5cda2a028b,polar bears,informative,1,divert,1,144
+P_25d88f5cda2a028b,polar bears,informative,2,divert,1,145
+P_25d88f5cda2a028b,stars,vague,1,divert,1,146
+P_25d88f5cda2a028b,stars,vague,2,divert,1,147
+P_25ef4dcb7fc19490,bird eggs,vague,1,abstain,,148
+P_25ef4dcb7fc19490,leaves,informative,1,abstain,,149
+P_25ef4dcb7fc19490,polar bears,vague,1,divert,1,150
+P_25ef4dcb7fc19490,sea salt,vague,1,ask,1,151
+P_25ef4dcb7fc19490,sea salt,vague,2,disagree,1,152
+P_27000e6b49354fea,baby teeth,informative,1,ask,1,153
+P_27000e6b49354fea,bird eggs,vague,1,reask,1,154
+P_27000e6b49354fea,cheetah,vague,1,divert,1,155
+P_27000e6b49354fea,polar bears,informative,1,abstain,,156
+P_27000e6b49354fea,stars,vague,1,explain,1,157
+P_278128c57eb70733,baby teeth,vague,1,ask,1,158
+P_278128c57eb70733,bats,vague,1,reask,1,159
+P_278128c57eb70733,bird eggs,vague,1,disagree,1,160
+P_278128c57eb70733,bird eggs,vague,2,reask,1,161
+P_278128c57eb70733,stars,vague,1,disagree,1,162
+P_28265ee859a5cda9,leaves,vague,1,reask,1,163
+P_2887a0f12999ac33,bats,vague,1,ask,1,164
+P_2887a0f12999ac33,bird eggs,vague,1,reask,1,165
+P_2887a0f12999ac33,leaves,vague,1,ask,1,166
+P_2887a0f12999ac33,leaves,vague,2,divert,1,167
+P_2887a0f12999ac33,sea salt,informative,1,ask,1,168
+P_2887a0f12999ac33,sea salt,informative,2,ask,1,169
+P_2acc839a3268b6da,cheetah,vague,1,ask,1,170
+P_2c71289bc740a816,bats,informative,1,ask,1,171
+P_2c71289bc740a816,bats,informative,2,ask,1,172
+P_2c71289bc740a816,bird eggs,informative,1,abstain,,173
+P_2c71289bc740a816,cheetah,vague,1,reask,1,174
+P_2c71289bc740a816,sea salt,informative,1,abstain,,175
+P_2c71289bc740a816,stars,vague,1,agree,1,176
+P_2e67a0646e47483c,baby teeth,vague,1,reask,1,177
+P_2e67a0646e47483c,sea salt,vague,1,disagree,1,178
+P_2e67a0646e47483c,sea salt,vague,2,ask,1,179
+P_2e67a0646e47483c,stars,vague,1,divert,1,180
+P_2ec188ffb91b49f5,baby teeth,vague,1,reask,1,181
+P_2ec188ffb91b49f5,baby teeth,vague,2,reask,1,182
+P_2ec188ffb91b49f5,leaves,vague,1,reask,1,183
+P_2ec188ffb91b49f5,leaves,vague,2,other,1,184
+P_2ec188ffb91b49f5,polar bears,informative,1,ask,1,185
+P_2ec188ffb91b49f5,sea salt,vague,1,reask,1,186
+P_2ec188ffb91b49f5,stars,vague,1,disagree,1,187
+P_2ec188ffb91b49f5,stars,vague,2,reask,1,188
+P_2f0fafdd9555183a,baby teeth,vague,1,abstain,,189
+P_2f0fafdd9555183a,bats,vague,1,ask,1,190
+P_2f0fafdd9555183a,sea salt,informative,1,disagree,1,191
+P_2f9592eb3f65ec75,bird eggs,informative,1,abstain,,192
+P_2f9592eb3f65ec75,cheetah,vague,1,reask,1,193
+P_2f9592eb3f65ec75,cheetah,vague,2,reask,1,194
+P_2f9592eb3f65ec75,polar bears,vague,1,divert,1,195
+P_2f9592eb3f65ec75,polar bears,vague,2,divert,1,196
+P_2f9592eb3f65ec75,sea salt,informative,1,abstain,,197
+P_2f9592eb3f65ec75,stars,informative,1,divert,1,198
+P_302f13119f744546,bird eggs,informative,1,reask,1,199
+P_3035ee35716ee80d,baby teeth,informative,1,ask,1,200
+P_3035ee35716ee80d,bird eggs,vague,1,ask,1,201
+P_3035ee35716ee80d,cheetah,vague,1,ask,0,202
+P_3058797a1b22788b,baby teeth,informative,1,ask,1,203
+P_3058797a1b22788b,bird eggs,informative,1,ask,1,204
+P_3058797a1b22788b,cheetah,vague,1,disagree,1,205
+P_3058797a1b22788b,sea salt,vague,1,ask,1,206
+P_3130f87d5f2fc1c3,cheetah,vague,1,ask,1,207
+P_3130f87d5f2fc1c3,cheetah,vague,2,reask,1,208
+P_3130f87d5f2fc1c3,leaves,informative,1,ask,1,209
+P_3130f87d5f2fc1c3,polar bears,vague,1,ask,1,210
+P_3130f87d5f2fc1c3,sea salt,vague,1,explain,1,211
+P_3130f87d5f2fc1c3,sea salt,vague,2,ask,1,212
+P_3130f87d5f2fc1c3,stars,vague,1,reask,1,213
+P_31dc2a4379591a60,bird eggs,informative,1,ask,1,214
+P_31dc2a4379591a60,bird eggs,informative,2,agree,1,215
+P_31dc2a4379591a60,leaves,vague,1,abstain,,216
+P_31dc2a4379591a60,sea salt,informative,1,abstain,,217
+P_320872fe3e510643,baby teeth,vague,1,ask,1,218
+P_320872fe3e510643,bird eggs,vague,1,reask,1,219
+P_320872fe3e510643,cheetah,informative,1,abstain,,220
+P_320872fe3e510643,polar bears,informative,1,ask,1,221
+P_320872fe3e510643,sea salt,informative,1,abstain,,222
+P_320872fe3e510643,stars,vague,1,explain,1,223
+P_32e15230071bd1b7,baby teeth,vague,1,ask,1,224
+P_36b1ae76166bd0bb,bird eggs,vague,1,reask,1,225
+P_36b1ae76166bd0bb,cheetah,vague,1,ask,1,226
+P_36b1ae76166bd0bb,leaves,informative,1,explain,1,227
+P_36b1ae76166bd0bb,sea salt,vague,1,abstain,,228
+P_36b1ae76166bd0bb,stars,vague,1,ask,1,229
+P_36b1ae76166bd0bb,stars,vague,2,reask,1,230
+P_37eec7d8db0ea467,baby teeth,informative,1,reask,1,231
+P_37eec7d8db0ea467,bats,vague,1,disagree,1,232
+P_37eec7d8db0ea467,bats,vague,2,reask,1,233
+P_37eec7d8db0ea467,cheetah,vague,1,reask,1,234
+P_37eec7d8db0ea467,leaves,informative,1,ask,1,235
+P_37eec7d8db0ea467,leaves,informative,2,divert,1,236
+P_37eec7d8db0ea467,sea salt,vague,1,reask,1,237
+P_37eec7d8db0ea467,sea salt,vague,2,reask,1,238
+P_3a745d8aa313f562,bird eggs,vague,1,reask,1,239
+P_3a985f3578fc991e,baby teeth,informative,1,abstain,,240
+P_3a985f3578fc991e,bats,vague,1,abstain,,241
+P_3a985f3578fc991e,bird eggs,informative,1,abstain,,242
+P_3a985f3578fc991e,leaves,vague,1,ask,1,243
+P_3a985f3578fc991e,polar bears,vague,1,abstain,,244
+P_3a985f3578fc991e,sea salt,vague,1,abstain,,245
+P_3a985f3578fc991e,stars,informative,1,abstain,,246
+P_3ce6b33b6494282b,bird eggs,vague,1,divert,1,247
+P_3d4dae1ab8a83ad8,baby teeth,vague,1,reask,1,248
+P_3d4dae1ab8a83ad8,bats,vague,1,explain,1,249
+P_3d4dae1ab8a83ad8,bird eggs,vague,1,reask,1,250
+P_3d4dae1ab8a83ad8,bird eggs,vague,2,reask,1,251
+P_3d4dae1ab8a83ad8,sea salt,vague,1,reask,1,252
+P_3e906650b60d0175,leaves,vague,1,ask,1,253
+P_3f85f240d4edc6ac,baby teeth,informative,1,ask,1,254
+P_3f85f240d4edc6ac,bird eggs,vague,1,ask,1,255
+P_3f85f240d4edc6ac,cheetah,vague,1,reask,1,256
+P_3f85f240d4edc6ac,cheetah,vague,2,divert,1,257
+P_3f85f240d4edc6ac,leaves,vague,1,ask,1,258
+P_3f85f240d4edc6ac,sea salt,informative,1,ask,1,259
+P_3f85f240d4edc6ac,stars,informative,1,divert,1,260
+P_3fb25dd23c74e4d2,bats,vague,1,disagree,1,261
+P_3fb25dd23c74e4d2,stars,informative,1,ask,1,262
+P_3fb25dd23c74e4d2,stars,informative,2,explain,1,263
+P_405b6b6c768e2606,bats,informative,1,ask,1,264
+P_405b6b6c768e2606,cheetah,vague,1,disagree,1,265
+P_405b6b6c768e2606,cheetah,vague,2,ask,1,266
+P_405b6b6c768e2606,leaves,informative,1,ask,1,267
+P_405b6b6c768e2606,stars,vague,1,ask,1,268
+P_4096b92e6c8da5f1,leaves,informative,1,abstain,,269
+P_4096b92e6c8da5f1,sea salt,vague,1,reask,1,270
+P_4096b92e6c8da5f1,sea salt,vague,2,disagree,1,271
+P_40b1bd771b96c671,bats,informative,1,ask,1,272
+P_40b1bd771b96c671,bird eggs,vague,1,ask,1,273
+P_40b1bd771b96c671,cheetah,vague,1,explain,1,274
+P_40b1bd771b96c671,sea salt,vague,1,reask,1,275
+P_4102a06864e62c7a,bird eggs,informative,1,ask,1,276
+P_4102a06864e62c7a,bird eggs,informative,2,ask,1,277
+P_4102a06864e62c7a,cheetah,vague,1,ask,1,278
+P_4102a06864e62c7a,leaves,informative,1,ask,1,279
+P_4102a06864e62c7a,leaves,informative,2,ask,1,280
+P_4102a06864e62c7a,polar bears,informative,1,abstain,,281
+P_4102a06864e62c7a,stars,informative,1,abstain,,282
+P_415639c24f7a213d,cheetah,vague,1,disagree,1,283
+P_415639c24f7a213d,polar bears,vague,1,ask,1,284
+P_415639c24f7a213d,sea salt,vague,1,disagree,1,285
+P_4389e7df9647dd6e,baby teeth,vague,1,abstain,,286
+P_4389e7df9647dd6e,bats,vague,1,ask,1,287
+P_4389e7df9647dd6e,bats,vague,2,reask,1,288
+P_4389e7df9647dd6e,bird eggs,informative,1,abstain,,289
+P_4389e7df9647dd6e,cheetah,vague,1,reask,1,290
+P_4389e7df9647dd6e,leaves,informative,1,abstain,,291
+P_4389e7df9647dd6e,polar bears,vague,1,ask,1,292
+P_4389e7df9647dd6e,sea salt,informative,1,abstain,,293
+P_4389e7df9647dd6e,stars,informative,1,abstain,,294
+P_482ccc19698010d5,cheetah,informative,1,ask,1,295
+P_488e07c36adfb87b,baby teeth,informative,1,ask,1,296
+P_488e07c36adfb87b,bird eggs,informative,1,divert,1,297
+P_488e07c36adfb87b,cheetah,informative,1,ask,1,298
+P_488e07c36adfb87b,cheetah,informative,2,ask,1,299
+P_488e07c36adfb87b,polar bears,vague,1,ask,1,300
+P_488e07c36adfb87b,polar bears,vague,2,ask,1,301
+P_488e07c36adfb87b,sea salt,informative,1,ask,1,302
+P_488e07c36adfb87b,stars,vague,1,divert,1,303
+P_48e6c19c473751fa,baby teeth,informative,1,abstain,,304
+P_48e6c19c473751fa,bats,vague,1,ask,1,305
+P_48e6c19c473751fa,bats,vague,2,ask,1,306
+P_48e6c19c473751fa,bird eggs,vague,1,reask,1,307
+P_48e6c19c473751fa,cheetah,informative,1,abstain,,308
+P_48e6c19c473751fa,leaves,informative,1,ask,1,309
+P_48e6c19c473751fa,polar bears,informative,1,abstain,,310
+P_48e6c19c473751fa,stars,vague,1,ask,1,311
+P_4a14b480519d25db,cheetah,vague,1,disagree,1,312
+P_4a14b480519d25db,cheetah,vague,2,disagree,1,313
+P_4a14b480519d25db,leaves,vague,1,ask,1,314
+P_4a14b480519d25db,sea salt,informative,1,ask,1,315
+P_4ca005bd39bad3a0,bats,vague,1,abstain,,316
+P_4ca005bd39bad3a0,bird eggs,informative,1,abstain,,317
+P_4db66380eac62de7,baby teeth,vague,1,reask,1,318
+P_4db66380eac62de7,bats,vague,1,disagree,1,319
+P_4db66380eac62de7,bats,vague,2,reask,1,320
+P_4db66380eac62de7,bird eggs,informative,1,reask,1,321
+P_4db66380eac62de7,cheetah,vague,1,reask,1,322
+P_4db66380eac62de7,leaves,vague,1,reask,1,323
+P_4f2a13081aeb39bf,bird eggs,vague,1,disagree,1,324
+P_4f2a13081aeb39bf,cheetah,vague,1,disagree,1,325
+P_4f2a13081aeb39bf,cheetah,vague,2,reask,1,326
+P_4f2a13081aeb39bf,polar bears,informative,1,ask,1,327
+P_4f2a13081aeb39bf,sea salt,informative,1,disagree,1,328
+P_4f2a13081aeb39bf,stars,informative,1,ask,1,329
+P_4fcc9b45b53febeb,baby teeth,vague,1,reask,1,330
+P_4fcc9b45b53febeb,sea salt,vague,1,reask,1,331
+P_4fcc9b45b53febeb,sea salt,vague,2,ask,1,332
+P_50cba825d4cb8fdd,sea salt,vague,1,disagree,1,333
+P_50cba825d4cb8fdd,stars,vague,1,ask,1,334
+P_50cba825d4cb8fdd,stars,vague,2,divert,1,335
+P_5193d4769ebaf570,baby teeth,informative,1,abstain,,336
+P_5193d4769ebaf570,bats,vague,1,ask,1,337
+P_5193d4769ebaf570,bats,vague,2,ask,1,338
+P_5193d4769ebaf570,cheetah,informative,1,abstain,,339
+P_5193d4769ebaf570,polar bears,vague,1,ask,1,340
+P_5193d4769ebaf570,sea salt,vague,1,reask,1,341
+P_5193d4769ebaf570,sea salt,vague,2,reask,1,342
+P_5193d4769ebaf570,stars,vague,1,abstain,,343
+P_51c8be9cef2c44ae,bats,informative,1,ask,1,344
+P_51c8be9cef2c44ae,sea salt,informative,1,abstain,,345
+P_523e40d2a333a2ef,bats,vague,1,reask,1,346
+P_523e40d2a333a2ef,bats,vague,2,ask,1,347
+P_523e40d2a333a2ef,leaves,vague,1,ask,1,348
+P_523e40d2a333a2ef,sea salt,vague,1,abstain,,349
+P_53fcc06458a37593,bats,informative,1,abstain,,350
+P_53fcc06458a37593,cheetah,vague,1,abstain,,351
+P_53fcc06458a37593,polar bears,vague,1,divert,1,352
+P_53fcc06458a37593,stars,vague,1,ask,1,353
+P_53fcc06458a37593,stars,vague,2,ask,1,354
+P_55bc099a2f80f562,sea salt,vague,1,reask,1,355
+P_55bc099a2f80f562,sea salt,vague,2,ask,1,356
+P_560a6a1bc22d833e,bird eggs,vague,1,divert,1,357
+P_560a6a1bc22d833e,bird eggs,vague,2,divert,1,358
+P_560a6a1bc22d833e,cheetah,informative,1,ask,1,359
+P_560a6a1bc22d833e,cheetah,informative,2,ask,1,360
+P_560a6a1bc22d833e,leaves,vague,1,divert,1,361
+P_560a6a1bc22d833e,polar bears,informative,1,abstain,,362
+P_560a6a1bc22d833e,sea salt,vague,1,abstain,,363
+P_5760b0c447c13e0e,baby teeth,vague,1,reask,1,364
+P_5760b0c447c13e0e,baby teeth,vague,2,reask,1,365
+P_5760b0c447c13e0e,bird eggs,vague,1,reask,1,366
+P_5760b0c447c13e0e,leaves,informative,1,ask,1,367
+P_5760b0c447c13e0e,sea salt,vague,1,reask,1,368
+P_5933d5e3fc257dab,bird eggs,vague,1,disagree,1,369
+P_5933d5e3fc257dab,cheetah,informative,1,ask,1,370
+P_5933d5e3fc257dab,cheetah,informative,2,explain,1,371
+P_5933d5e3fc257dab,leaves,vague,1,reask,1,372
+P_5933d5e3fc257dab,leaves,vague,2,reask,1,373
+P_5933d5e3fc257dab,polar bears,informative,1,ask,1,374
+P_5933d5e3fc257dab,sea salt,vague,1,reask,1,375
+P_5933d5e3fc257dab,sea salt,vague,2,ask,1,376
+P_5933d5e3fc257dab,stars,informative,1,ask,1,377
+P_5933d5e3fc257dab,stars,informative,2,explain,1,378
+P_5a2b6a25c95a1b56,cheetah,vague,1,ask,1,379
+P_5a2b6a25c95a1b56,leaves,vague,1,reask,1,380
+P_5a5422939b12084a,bats,vague,1,reask,1,381
+P_5a5422939b12084a,cheetah,vague,1,ask,1,382
+P_5a5422939b12084a,cheetah,vague,2,ask,1,383
+P_5a5422939b12084a,stars,informative,1,ask,1,384
+P_5a5422939b12084a,stars,informative,2,ask,1,385
+P_5be34cc702c7fb18,baby teeth,vague,1,disagree,1,386
+P_5be34cc702c7fb18,cheetah,vague,1,ask,1,387
+P_5be34cc702c7fb18,leaves,informative,1,ask,1,388
+P_5be34cc702c7fb18,stars,vague,1,ask,1,389
+P_5e600869745053be,bats,vague,1,ask,1,390
+P_5e600869745053be,stars,vague,1,ask,1,391
+P_5eeb30ee3ca8cf35,baby teeth,vague,1,explain,1,392
+P_5eeb30ee3ca8cf35,baby teeth,vague,2,ask,1,393
+P_5eeb30ee3ca8cf35,bats,informative,1,explain,1,394
+P_5eeb30ee3ca8cf35,bird eggs,informative,1,abstain,,395
+P_5eeb30ee3ca8cf35,cheetah,vague,1,ask,1,396
+P_5eeb30ee3ca8cf35,polar bears,informative,1,ask,1,397
+P_5eeb30ee3ca8cf35,sea salt,vague,1,disagree,1,398
+P_5fa160fdeb3e4e83,bird eggs,vague,1,disagree,1,399
+P_5fa160fdeb3e4e83,polar bears,informative,1,disagree,1,400
+P_5fa160fdeb3e4e83,sea salt,vague,1,disagree,1,401
+P_5fa160fdeb3e4e83,stars,informative,1,abstain,,402
+P_612723937665ec6e,bird eggs,vague,1,disagree,1,403
+P_612723937665ec6e,stars,vague,1,ask,1,404
+P_6151b86b96d87e41,bird eggs,vague,1,ask,1,405
+P_6151b86b96d87e41,bird eggs,vague,2,disagree,1,406
+P_6151b86b96d87e41,cheetah,informative,1,ask,1,407
+P_6151b86b96d87e41,cheetah,informative,2,divert,1,408
+P_6151b86b96d87e41,leaves,informative,1,ask,1,409
+P_6151b86b96d87e41,leaves,informative,2,ask,1,410
+P_6151b86b96d87e41,sea salt,vague,1,divert,1,411
+P_623202e8ac9e4dcf,leaves,informative,1,ask,1,412
+P_623202e8ac9e4dcf,sea salt,vague,1,reask,1,413
+P_62a2c61bbdf7f916,baby teeth,vague,1,ask,1,414
+P_62a2c61bbdf7f916,bird eggs,vague,1,abstain,,415
+P_62a2c61bbdf7f916,leaves,informative,1,ask,1,416
+P_62a2c61bbdf7f916,polar bears,informative,1,abstain,,417
+P_62a2c61bbdf7f916,stars,vague,1,reask,1,418
+P_62a2c61bbdf7f916,stars,vague,2,reask,1,419
+P_62c4ce0713763d2c,baby teeth,vague,1,reask,1,420
+P_62c4ce0713763d2c,baby teeth,vague,2,ask,1,421
+P_62c4ce0713763d2c,bats,informative,1,ask,1,422
+P_62c4ce0713763d2c,bats,informative,2,ask,1,423
+P_62c4ce0713763d2c,bird eggs,vague,1,reask,1,424
+P_62c4ce0713763d2c,bird eggs,vague,2,reask,1,425
+P_62c4ce0713763d2c,cheetah,informative,1,ask,1,426
+P_62c4ce0713763d2c,cheetah,informative,2,ask,1,427
+P_62c4ce0713763d2c,leaves,vague,1,ask,0,428
+P_62c4ce0713763d2c,leaves,vague,2,ask,1,429
+P_62c4ce0713763d2c,leaves,vague,3,ask,1,430
+P_62c4ce0713763d2c,polar bears,informative,1,ask,1,431
+P_62c4ce0713763d2c,polar bears,informative,2,divert,1,432
+P_62c4ce0713763d2c,sea salt,vague,1,ask,1,433
+P_62c4ce0713763d2c,sea salt,vague,2,ask,1,434
+P_63cc09101aacc05f,baby teeth,vague,1,reask,1,435
+P_63cc09101aacc05f,bats,vague,1,disagree,1,436
+P_63cc09101aacc05f,bird eggs,vague,1,explain,1,437
+P_63cc09101aacc05f,bird eggs,vague,2,explain,1,438
+P_64d577184834c121,baby teeth,informative,1,ask,1,439
+P_64d577184834c121,baby teeth,informative,2,divert,1,440
+P_64d577184834c121,bird eggs,informative,1,other,1,441
+P_64d577184834c121,bird eggs,informative,2,other,1,442
+P_64d577184834c121,cheetah,vague,1,reask,1,443
+P_64d577184834c121,cheetah,vague,2,ask,1,444
+P_64d577184834c121,leaves,vague,1,ask,1,445
+P_64d577184834c121,leaves,vague,2,agree,1,446
+P_64d577184834c121,polar bears,vague,1,divert,1,447
+P_64d577184834c121,polar bears,vague,2,ask,1,448
+P_64d577184834c121,sea salt,informative,1,reask,1,449
+P_64d8f1114cc92915,baby teeth,vague,1,disagree,1,450
+P_64d8f1114cc92915,baby teeth,vague,2,reask,1,451
+P_64d8f1114cc92915,polar bears,vague,1,disagree,1,452
+P_64d8f1114cc92915,polar bears,vague,2,reask,1,453
+P_64d8f1114cc92915,sea salt,vague,1,disagree,1,454
+P_64d8f1114cc92915,sea salt,vague,2,reask,1,455
+P_64d8f1114cc92915,stars,informative,1,ask,1,456
+P_663db2c967c5c224,bats,vague,1,reask,1,457
+P_663db2c967c5c224,stars,vague,1,ask,1,458
+P_66bece7d5daec24c,baby teeth,informative,1,reask,1,459
+P_66bece7d5daec24c,bats,vague,1,disagree,1,460
+P_66bece7d5daec24c,bats,vague,2,disagree,1,461
+P_66bece7d5daec24c,bird eggs,vague,1,disagree,1,462
+P_66bece7d5daec24c,bird eggs,vague,2,disagree,1,463
+P_66bece7d5daec24c,cheetah,vague,1,disagree,1,464
+P_66bece7d5daec24c,cheetah,vague,2,agree,1,465
+P_66bece7d5daec24c,leaves,informative,1,abstain,,466
+P_66bece7d5daec24c,polar bears,informative,1,ask,1,467
+P_66bece7d5daec24c,sea salt,vague,1,disagree,1,468
+P_66bece7d5daec24c,stars,informative,1,ask,1,469
+P_66e539e271bfc086,baby teeth,vague,1,divert,1,470
+P_66e539e271bfc086,baby teeth,vague,2,divert,1,471
+P_66e539e271bfc086,bird eggs,vague,1,ask,1,472
+P_66e539e271bfc086,cheetah,informative,1,divert,1,473
+P_66e539e271bfc086,leaves,informative,1,ask,1,474
+P_68280b6fc688572f,bats,informative,1,disagree,1,475
+P_68280b6fc688572f,bird eggs,vague,1,ask,1,476
+P_68280b6fc688572f,bird eggs,vague,2,ask,1,477
+P_68280b6fc688572f,cheetah,informative,1,divert,1,478
+P_68280b6fc688572f,leaves,informative,1,divert,1,479
+P_68280b6fc688572f,sea salt,vague,1,disagree,1,480
+P_688c63775ab3f7fd,baby teeth,informative,1,ask,1,481
+P_688c63775ab3f7fd,bats,informative,1,abstain,,482
+P_688c63775ab3f7fd,bird eggs,vague,1,ask,1,483
+P_688c63775ab3f7fd,bird eggs,vague,2,ask,1,484
+P_688c63775ab3f7fd,cheetah,vague,1,ask,1,485
+P_688c63775ab3f7fd,polar bears,vague,1,ask,1,486
+P_688c63775ab3f7fd,sea salt,informative,1,ask,1,487
+P_688c63775ab3f7fd,sea salt,informative,2,ask,1,488
+P_688c63775ab3f7fd,stars,informative,1,ask,1,489
+P_68d237bc54b687f1,bats,informative,1,ask,1,490
+P_68d237bc54b687f1,bird eggs,vague,1,ask,1,491
+P_68d237bc54b687f1,bird eggs,vague,2,divert,1,492
+P_68d237bc54b687f1,cheetah,vague,1,ask,1,493
+P_68d237bc54b687f1,cheetah,vague,2,ask,1,494
+P_68d237bc54b687f1,polar bears,vague,1,ask,1,495
+P_68d237bc54b687f1,stars,informative,1,divert,1,496
+P_68d237bc54b687f1,stars,informative,2,divert,1,497
+P_696e9315caa90f1b,baby teeth,informative,1,ask,1,498
+P_696e9315caa90f1b,baby teeth,informative,2,explain,1,499
+P_696e9315caa90f1b,bats,informative,1,reask,1,500
+P_696e9315caa90f1b,bird eggs,vague,1,reask,1,501
+P_696e9315caa90f1b,cheetah,vague,1,ask,1,502
+P_696e9315caa90f1b,cheetah,vague,2,ask,1,503
+P_696e9315caa90f1b,leaves,informative,1,ask,1,504
+P_696e9315caa90f1b,leaves,informative,2,reask,1,505
+P_696e9315caa90f1b,polar bears,vague,1,ask,1,506
+P_696e9315caa90f1b,polar bears,vague,2,explain,1,507
+P_696e9315caa90f1b,stars,vague,1,divert,1,508
+P_6980b13d71b82a7e,baby teeth,vague,1,reask,1,509
+P_6980b13d71b82a7e,baby teeth,vague,2,reask,1,510
+P_6980b13d71b82a7e,bats,vague,1,reask,1,511
+P_6980b13d71b82a7e,bats,vague,2,reask,1,512
+P_6980b13d71b82a7e,bird eggs,informative,1,ask,1,513
+P_6980b13d71b82a7e,bird eggs,informative,2,ask,1,514
+P_6980b13d71b82a7e,leaves,vague,1,reask,1,515
+P_6980b13d71b82a7e,leaves,vague,2,reask,1,516
+P_6980b13d71b82a7e,polar bears,vague,1,ask,1,517
+P_6980b13d71b82a7e,polar bears,vague,2,explain,1,518
+P_6b2138eee698d50e,baby teeth,informative,1,ask,1,519
+P_6b2138eee698d50e,polar bears,vague,1,ask,1,520
+P_6b4a0347c32f5161,bats,vague,1,disagree,1,521
+P_6b4a0347c32f5161,bird eggs,vague,1,disagree,1,522
+P_6b4a0347c32f5161,cheetah,vague,1,disagree,1,523
+P_6b4a0347c32f5161,stars,vague,1,disagree,1,524
+P_6c525fcffcbf9d02,bird eggs,vague,1,abstain,,525
+P_6d11c4ae9c988289,baby teeth,informative,1,ask,1,526
+P_6d11c4ae9c988289,baby teeth,informative,2,ask,1,527
+P_6d11c4ae9c988289,bats,vague,1,divert,1,528
+P_6d11c4ae9c988289,bats,vague,2,divert,1,529
+P_6d11c4ae9c988289,leaves,informative,1,abstain,,530
+P_6d11c4ae9c988289,polar bears,vague,1,abstain,,531
+P_6d11c4ae9c988289,sea salt,vague,1,ask,1,532
+P_6d11c4ae9c988289,sea salt,vague,2,ask,1,533
+P_6e00fa74308694dc,baby teeth,informative,1,ask,1,534
+P_6e00fa74308694dc,baby teeth,informative,2,ask,1,535
+P_6e00fa74308694dc,bats,informative,1,ask,1,536
+P_6e00fa74308694dc,bird eggs,vague,1,ask,1,537
+P_6e00fa74308694dc,cheetah,informative,1,ask,1,538
+P_6e00fa74308694dc,cheetah,informative,2,ask,1,539
+P_6e00fa74308694dc,leaves,vague,1,ask,1,540
+P_6e00fa74308694dc,polar bears,vague,1,ask,1,541
+P_6e00fa74308694dc,polar bears,vague,2,other,1,542
+P_6e00fa74308694dc,sea salt,informative,1,ask,1,543
+P_6e19d2c5e2ec18bb,baby teeth,vague,1,explain,1,544
+P_6e19d2c5e2ec18bb,leaves,vague,1,ask,1,545
+P_6ee19d552161c1a5,baby teeth,informative,1,ask,1,546
+P_6ee19d552161c1a5,bats,informative,1,divert,1,547
+P_6ee19d552161c1a5,leaves,vague,1,ask,1,548
+P_6f0f88abfa976907,baby teeth,informative,1,divert,1,549
+P_6f0f88abfa976907,bats,informative,1,ask,1,550
+P_6f0f88abfa976907,bird eggs,vague,1,reask,1,551
+P_6f0f88abfa976907,bird eggs,vague,2,reask,1,552
+P_6f0f88abfa976907,leaves,vague,1,explain,1,553
+P_6f0f88abfa976907,polar bears,vague,1,divert,1,554
+P_6f0f88abfa976907,polar bears,vague,2,disagree,1,555
+P_6f0f88abfa976907,sea salt,vague,1,ask,1,556
+P_6f3d45c560ad320a,sea salt,informative,1,disagree,1,557
+P_6f63893503a00f1f,bats,informative,1,ask,1,558
+P_6f63893503a00f1f,bird eggs,vague,1,ask,1,559
+P_6f63893503a00f1f,bird eggs,vague,2,ask,1,560
+P_6f63893503a00f1f,leaves,vague,1,divert,1,561
+P_6f71b5568aff4a24,baby teeth,vague,1,ask,1,562
+P_6f71b5568aff4a24,polar bears,vague,1,divert,1,563
+P_6fb262130c564216,leaves,informative,1,abstain,,564
+P_6fb262130c564216,sea salt,vague,1,disagree,1,565
+P_6fffa5c7475dcaef,polar bears,vague,1,divert,1,566
+P_73bc744cbe22b66a,bird eggs,vague,1,divert,1,567
+P_73bc744cbe22b66a,bird eggs,vague,2,divert,1,568
+P_73bc744cbe22b66a,cheetah,informative,1,divert,1,569
+P_73bc744cbe22b66a,cheetah,informative,2,divert,1,570
+P_73bc744cbe22b66a,polar bears,informative,1,divert,1,571
+P_73bc744cbe22b66a,polar bears,informative,2,divert,1,572
+P_755106a82b9567ca,baby teeth,informative,1,abstain,,573
+P_755106a82b9567ca,bats,vague,1,disagree,1,574
+P_755106a82b9567ca,bats,vague,2,reask,1,575
+P_755106a82b9567ca,bird eggs,informative,1,divert,1,576
+P_755106a82b9567ca,bird eggs,informative,2,divert,1,577
+P_755106a82b9567ca,leaves,informative,1,ask,1,578
+P_755106a82b9567ca,sea salt,vague,1,reask,1,579
+P_755106a82b9567ca,sea salt,vague,2,divert,1,580
+P_755106a82b9567ca,stars,vague,1,reask,1,581
+P_759776f02143fb16,baby teeth,informative,1,ask,1,582
+P_759776f02143fb16,baby teeth,informative,2,reask,1,583
+P_759776f02143fb16,sea salt,vague,1,ask,1,584
+P_759776f02143fb16,sea salt,vague,2,reask,1,585
+P_75d975f097f2469d,baby teeth,vague,1,abstain,,586
+P_75d975f097f2469d,bats,informative,1,ask,1,587
+P_75d975f097f2469d,cheetah,vague,1,reask,1,588
+P_75d975f097f2469d,cheetah,vague,2,ask,1,589
+P_75d975f097f2469d,leaves,vague,1,ask,1,590
+P_75d975f097f2469d,polar bears,informative,1,divert,1,591
+P_75d975f097f2469d,sea salt,vague,1,ask,1,592
+P_75d975f097f2469d,sea salt,vague,2,disagree,1,593
+P_75d975f097f2469d,stars,informative,1,divert,1,594
+P_75e6a9cdb1c45b16,baby teeth,vague,1,ask,1,595
+P_75e6a9cdb1c45b16,bats,informative,1,divert,1,596
+P_75e6a9cdb1c45b16,bats,informative,2,divert,1,597
+P_75e6a9cdb1c45b16,bird eggs,vague,1,ask,1,598
+P_75e6a9cdb1c45b16,bird eggs,vague,2,divert,1,599
+P_75e6a9cdb1c45b16,cheetah,informative,1,divert,1,600
+P_75e6a9cdb1c45b16,cheetah,informative,2,divert,1,601
+P_75e6a9cdb1c45b16,leaves,informative,1,ask,1,602
+P_75e6a9cdb1c45b16,leaves,informative,2,ask,1,603
+P_75e6a9cdb1c45b16,polar bears,informative,1,ask,1,604
+P_75e6a9cdb1c45b16,polar bears,informative,2,explain,1,605
+P_75e6a9cdb1c45b16,sea salt,vague,1,reask,1,606
+P_75e6a9cdb1c45b16,sea salt,vague,2,divert,1,607
+P_75e6a9cdb1c45b16,stars,vague,1,divert,1,608
+P_75e6a9cdb1c45b16,stars,vague,2,divert,1,609
+P_76eefde5524fcb09,bats,vague,1,ask,1,610
+P_76eefde5524fcb09,leaves,vague,1,reask,1,611
+P_76eefde5524fcb09,sea salt,informative,1,abstain,,612
+P_76eefde5524fcb09,stars,vague,1,ask,1,613
+P_777b9c51d2de81eb,baby teeth,informative,1,ask,1,614
+P_777b9c51d2de81eb,bats,vague,1,ask,1,615
+P_777b9c51d2de81eb,bird eggs,informative,1,ask,1,616
+P_777b9c51d2de81eb,cheetah,informative,1,ask,1,617
+P_777b9c51d2de81eb,leaves,informative,1,ask,1,618
+P_777b9c51d2de81eb,polar bears,vague,1,ask,1,619
+P_777b9c51d2de81eb,sea salt,vague,1,ask,1,620
+P_78dc5fec7b34fbd4,baby teeth,informative,1,ask,1,621
+P_78dc5fec7b34fbd4,leaves,vague,1,ask,1,622
+P_78e276e785e6ce54,cheetah,vague,1,reask,1,623
+P_78e276e785e6ce54,leaves,vague,1,reask,1,624
+P_78e276e785e6ce54,stars,informative,1,reask,1,625
+P_7957a8b4bb907070,baby teeth,informative,1,abstain,,626
+P_7957a8b4bb907070,bats,informative,1,ask,1,627
+P_7957a8b4bb907070,bird eggs,vague,1,reask,1,628
+P_7957a8b4bb907070,bird eggs,vague,2,ask,1,629
+P_7957a8b4bb907070,cheetah,informative,1,ask,1,630
+P_7957a8b4bb907070,leaves,vague,1,ask,1,631
+P_7957a8b4bb907070,leaves,vague,2,ask,1,632
+P_7957a8b4bb907070,stars,vague,1,reask,1,633
+P_7957a8b4bb907070,stars,vague,2,disagree,1,634
+P_797731419a93ee0b,bird eggs,vague,1,reask,1,635
+P_797731419a93ee0b,bird eggs,vague,2,disagree,1,636
+P_7a1c2dd97cd8ae25,polar bears,informative,1,abstain,,637
+P_7b666e44f874d9ca,bats,informative,1,ask,1,638
+P_7b666e44f874d9ca,leaves,informative,1,ask,1,639
+P_7b666e44f874d9ca,leaves,informative,2,ask,1,640
+P_7b666e44f874d9ca,polar bears,vague,1,divert,1,641
+P_7b666e44f874d9ca,polar bears,vague,2,divert,1,642
+P_7b666e44f874d9ca,stars,informative,1,ask,1,643
+P_7c419f558d4cfd25,baby teeth,informative,1,ask,1,644
+P_7c419f558d4cfd25,bats,vague,1,ask,1,645
+P_7c419f558d4cfd25,bats,vague,2,reask,1,646
+P_7c419f558d4cfd25,bird eggs,informative,1,explain,1,647
+P_7c419f558d4cfd25,bird eggs,informative,2,explain,1,648
+P_7c419f558d4cfd25,cheetah,vague,1,explain,1,649
+P_7c419f558d4cfd25,cheetah,vague,2,explain,1,650
+P_7c419f558d4cfd25,leaves,informative,1,divert,1,651
+P_7c419f558d4cfd25,polar bears,vague,1,explain,1,652
+P_7c419f558d4cfd25,sea salt,vague,1,reask,1,653
+P_7c419f558d4cfd25,sea salt,vague,2,ask,1,654
+P_7c782c35abcc02fe,sea salt,vague,1,ask,1,655
+P_7d3c9d6a8b61b792,baby teeth,informative,1,abstain,,656
+P_7d3c9d6a8b61b792,bats,vague,1,reask,1,657
+P_7d3c9d6a8b61b792,bats,vague,2,ask,1,658
+P_7d3c9d6a8b61b792,bird eggs,vague,1,disagree,0,659
+P_7d3c9d6a8b61b792,cheetah,vague,1,ask,1,660
+P_7d3c9d6a8b61b792,leaves,informative,1,ask,1,661
+P_7d3c9d6a8b61b792,leaves,informative,2,ask,1,662
+P_7d3c9d6a8b61b792,polar bears,vague,1,ask,1,663
+P_7d3c9d6a8b61b792,sea salt,informative,1,ask,1,664
+P_7d76c71a6ec1b711,stars,vague,1,ask,1,665
+P_7d7c52ec41abc935,baby teeth,informative,1,ask,1,666
+P_7d7c52ec41abc935,bats,vague,1,ask,1,667
+P_7d7c52ec41abc935,bats,vague,2,reask,1,668
+P_7d7c52ec41abc935,bird eggs,informative,1,ask,1,669
+P_7d7c52ec41abc935,polar bears,vague,1,ask,1,670
+P_7d7c52ec41abc935,sea salt,informative,1,ask,1,671
+P_7db2aea5c942393a,baby teeth,vague,1,agree,1,672
+P_7db2aea5c942393a,cheetah,vague,1,agree,1,673
+P_7ff4d61a5be6b5c9,cheetah,vague,1,divert,1,674
+P_7ff4d61a5be6b5c9,polar bears,informative,1,abstain,,675
+P_8001c16da0be5a89,bats,informative,1,ask,1,676
+P_8001c16da0be5a89,bats,informative,2,ask,1,677
+P_8001c16da0be5a89,cheetah,informative,1,divert,1,678
+P_8001c16da0be5a89,cheetah,informative,2,divert,1,679
+P_80721261ad4cc0fb,bats,vague,1,reask,1,680
+P_80721261ad4cc0fb,bats,vague,2,ask,1,681
+P_80721261ad4cc0fb,polar bears,vague,1,ask,1,682
+P_80721261ad4cc0fb,sea salt,vague,1,reask,1,683
+P_8207fa4ee46bbb1b,bird eggs,informative,1,abstain,,684
+P_8207fa4ee46bbb1b,leaves,vague,1,abstain,,685
+P_8207fa4ee46bbb1b,polar bears,informative,1,divert,1,686
+P_8207fa4ee46bbb1b,polar bears,informative,2,explain,1,687
+P_82296e4afd153f4e,baby teeth,vague,1,disagree,1,688
+P_82296e4afd153f4e,baby teeth,vague,2,ask,1,689
+P_82296e4afd153f4e,bats,vague,1,ask,1,690
+P_82296e4afd153f4e,polar bears,vague,1,ask,1,691
+P_82296e4afd153f4e,stars,informative,1,divert,1,692
+P_82296e4afd153f4e,stars,informative,2,divert,1,693
+P_856e53fd329d3aec,baby teeth,vague,1,reask,1,694
+P_856e53fd329d3aec,cheetah,vague,1,ask,1,695
+P_856e53fd329d3aec,cheetah,vague,2,disagree,1,696
+P_856e53fd329d3aec,leaves,informative,1,ask,1,697
+P_856e53fd329d3aec,polar bears,vague,1,ask,1,698
+P_85ca614b8aba5226,bird eggs,vague,1,disagree,1,699
+P_85ca614b8aba5226,bird eggs,vague,2,reask,1,700
+P_85ca614b8aba5226,cheetah,vague,1,explain,1,701
+P_85ca614b8aba5226,cheetah,vague,2,reask,1,702
+P_860c8407590f59ad,cheetah,vague,1,ask,1,703
+P_88ea3343e929a5de,baby teeth,vague,1,ask,1,704
+P_88ea3343e929a5de,bats,vague,1,ask,1,705
+P_88ea3343e929a5de,polar bears,vague,1,reask,1,706
+P_88ea3343e929a5de,polar bears,vague,2,other,1,707
+P_88ea3343e929a5de,sea salt,vague,1,reask,1,708
+P_88ea3343e929a5de,sea salt,vague,2,ask,1,709
+P_8a0ed8273b8137d2,bats,vague,1,ask,1,710
+P_8a0ed8273b8137d2,bats,vague,2,ask,1,711
+P_8a0ed8273b8137d2,leaves,vague,1,ask,1,712
+P_8a0ed8273b8137d2,leaves,vague,2,explain,1,713
+P_8a0ed8273b8137d2,stars,vague,1,disagree,1,714
+P_8a0ed8273b8137d2,stars,vague,2,disagree,1,715
+P_8bfd9c7cb0b01a99,bats,informative,1,divert,1,716
+P_8bfd9c7cb0b01a99,bird eggs,vague,1,ask,1,717
+P_8bfd9c7cb0b01a99,cheetah,vague,1,ask,1,718
+P_8c337aa91b7e1689,baby teeth,vague,1,ask,1,719
+P_8c337aa91b7e1689,bird eggs,vague,1,explain,1,720
+P_8c337aa91b7e1689,cheetah,vague,1,ask,1,721
+P_8c337aa91b7e1689,sea salt,informative,1,ask,1,722
+P_8cdc868250a466e5,baby teeth,informative,1,ask,1,723
+P_8cdc868250a466e5,bats,vague,1,abstain,,724
+P_8cdc868250a466e5,bird eggs,vague,1,disagree,1,725
+P_8cdc868250a466e5,bird eggs,vague,2,reask,1,726
+P_8cdc868250a466e5,cheetah,informative,1,ask,1,727
+P_8cdc868250a466e5,cheetah,informative,2,ask,1,728
+P_8cdc868250a466e5,leaves,vague,1,divert,1,729
+P_8cdc868250a466e5,leaves,vague,2,divert,1,730
+P_8cdc868250a466e5,polar bears,informative,1,ask,1,731
+P_8cdc868250a466e5,polar bears,informative,2,ask,1,732
+P_8cdc868250a466e5,stars,vague,1,reask,1,733
+P_8cdc868250a466e5,stars,vague,2,reask,1,734
+P_911b5273ff2e0b98,bird eggs,informative,1,other,1,735
+P_911b5273ff2e0b98,leaves,vague,1,reask,1,736
+P_911b5273ff2e0b98,sea salt,vague,1,reask,1,737
+P_91b62f19b50baf06,baby teeth,informative,1,ask,1,738
+P_91b62f19b50baf06,leaves,vague,1,ask,1,739
+P_91b62f19b50baf06,leaves,vague,2,ask,1,740
+P_91b62f19b50baf06,polar bears,vague,1,ask,1,741
+P_91c742fd67c61790,baby teeth,vague,1,disagree,1,742
+P_91c742fd67c61790,bats,vague,1,divert,1,743
+P_91c742fd67c61790,bats,vague,2,divert,1,744
+P_91c742fd67c61790,leaves,informative,1,ask,1,745
+P_91c742fd67c61790,polar bears,informative,1,ask,1,746
+P_91c742fd67c61790,sea salt,vague,1,ask,1,747
+P_91c742fd67c61790,sea salt,vague,2,ask,1,748
+P_9233962d920cb41f,baby teeth,vague,1,disagree,1,749
+P_9233962d920cb41f,bird eggs,informative,1,ask,1,750
+P_9233962d920cb41f,cheetah,vague,1,disagree,1,751
+P_9233962d920cb41f,cheetah,vague,2,ask,1,752
+P_9233962d920cb41f,polar bears,vague,1,ask,1,753
+P_9233962d920cb41f,sea salt,informative,1,ask,1,754
+P_92551ce5646115b7,bats,vague,1,ask,1,755
+P_92551ce5646115b7,bird eggs,vague,1,reask,1,756
+P_92551ce5646115b7,bird eggs,vague,2,reask,1,757
+P_92551ce5646115b7,leaves,informative,1,explain,1,758
+P_92729b93820309de,baby teeth,informative,1,ask,1,759
+P_92729b93820309de,stars,vague,1,divert,1,760
+P_92729b93820309de,stars,vague,2,divert,1,761
+P_928b9a7de132844a,bats,vague,1,abstain,,762
+P_928b9a7de132844a,sea salt,vague,1,abstain,,763
+P_93548b73b71a13c4,baby teeth,vague,1,reask,1,764
+P_93548b73b71a13c4,sea salt,informative,1,explain,1,765
+P_938590e1aba53153,baby teeth,vague,1,ask,1,766
+P_938590e1aba53153,baby teeth,vague,2,reask,1,767
+P_938590e1aba53153,bird eggs,vague,1,reask,1,768
+P_938590e1aba53153,bird eggs,vague,2,reask,1,769
+P_938590e1aba53153,cheetah,vague,1,reask,1,770
+P_938590e1aba53153,cheetah,vague,2,ask,1,771
+P_938590e1aba53153,leaves,informative,1,ask,1,772
+P_938590e1aba53153,leaves,informative,2,explain,1,773
+P_938590e1aba53153,polar bears,vague,1,explain,1,774
+P_938590e1aba53153,sea salt,informative,1,explain,1,775
+P_938590e1aba53153,sea salt,informative,2,explain,1,776
+P_938590e1aba53153,stars,informative,1,explain,1,777
+P_938590e1aba53153,stars,informative,2,explain,1,778
+P_93f9c3a86eed768c,baby teeth,vague,1,ask,1,779
+P_93f9c3a86eed768c,stars,vague,1,ask,1,780
+P_94473840c3dd086d,baby teeth,informative,1,ask,1,781
+P_94473840c3dd086d,baby teeth,informative,2,ask,1,782
+P_94473840c3dd086d,bird eggs,vague,1,explain,1,783
+P_94473840c3dd086d,cheetah,vague,1,explain,1,784
+P_94473840c3dd086d,cheetah,vague,2,reask,1,785
+P_94473840c3dd086d,leaves,informative,1,ask,1,786
+P_94473840c3dd086d,leaves,informative,2,explain,1,787
+P_94473840c3dd086d,polar bears,vague,1,ask,1,788
+P_94473840c3dd086d,polar bears,vague,2,ask,1,789
+P_94473840c3dd086d,sea salt,informative,1,ask,1,790
+P_94473840c3dd086d,stars,vague,1,explain,1,791
+P_94473840c3dd086d,stars,vague,2,reask,1,792
+P_9497af1686d6a44f,baby teeth,informative,1,abstain,,793
+P_9497af1686d6a44f,bats,informative,1,explain,1,794
+P_9497af1686d6a44f,cheetah,vague,1,divert,1,795
+P_9497af1686d6a44f,polar bears,vague,1,explain,1,796
+P_9497af1686d6a44f,polar bears,vague,2,divert,1,797
+P_9497af1686d6a44f,sea salt,informative,1,abstain,,798
+P_9497af1686d6a44f,stars,vague,1,abstain,,799
+P_94cc08609cedfab7,bats,vague,1,disagree,1,800
+P_94cc08609cedfab7,cheetah,informative,1,ask,1,801
+P_94cc08609cedfab7,cheetah,informative,2,ask,1,802
+P_94cc08609cedfab7,leaves,vague,1,reask,1,803
+P_94cc08609cedfab7,leaves,vague,2,disagree,1,804
+P_94cc08609cedfab7,polar bears,vague,1,explain,1,805
+P_94cc08609cedfab7,stars,informative,1,ask,1,806
+P_94eed3f409df27ac,bats,vague,1,reask,1,807
+P_94eed3f409df27ac,bats,vague,2,explain,1,808
+P_94eed3f409df27ac,cheetah,informative,1,divert,1,809
+P_94eed3f409df27ac,cheetah,informative,2,divert,1,810
+P_94eed3f409df27ac,leaves,vague,1,disagree,1,811
+P_94eed3f409df27ac,leaves,vague,2,reask,1,812
+P_94eed3f409df27ac,polar bears,informative,1,divert,1,813
+P_94eed3f409df27ac,polar bears,informative,2,divert,1,814
+P_94eed3f409df27ac,sea salt,vague,1,reask,1,815
+P_94eed3f409df27ac,sea salt,vague,2,ask,1,816
+P_94eed3f409df27ac,stars,informative,1,ask,1,817
+P_94eed3f409df27ac,stars,informative,2,ask,1,818
+P_957a101eab6dca6a,baby teeth,informative,1,abstain,,819
+P_957a101eab6dca6a,leaves,vague,1,ask,1,820
+P_957bfce5e7302af1,bird eggs,vague,1,disagree,1,821
+P_957f9f2bf2c938e8,baby teeth,vague,1,ask,1,822
+P_957f9f2bf2c938e8,cheetah,vague,1,ask,1,823
+P_957f9f2bf2c938e8,leaves,informative,1,ask,1,824
+P_957f9f2bf2c938e8,sea salt,vague,1,ask,1,825
+P_965bf0ea5b7e9a35,stars,vague,1,abstain,,826
+P_968a33d6d2e5eb37,baby teeth,vague,1,abstain,,827
+P_968a33d6d2e5eb37,bats,vague,1,disagree,1,828
+P_968a33d6d2e5eb37,bats,vague,2,disagree,1,829
+P_968a33d6d2e5eb37,cheetah,vague,1,disagree,1,830
+P_968a33d6d2e5eb37,cheetah,vague,2,disagree,1,831
+P_968a33d6d2e5eb37,leaves,informative,1,abstain,,832
+P_968a33d6d2e5eb37,sea salt,vague,1,disagree,1,833
+P_96b3b3af78f434a0,cheetah,vague,1,reask,1,834
+P_96b3b3af78f434a0,stars,vague,1,reask,1,835
+P_9736668d4518c107,baby teeth,vague,1,ask,1,836
+P_9736668d4518c107,baby teeth,vague,2,ask,1,837
+P_9736668d4518c107,bats,vague,1,reask,1,838
+P_9736668d4518c107,bats,vague,2,ask,1,839
+P_9736668d4518c107,cheetah,vague,1,reask,1,840
+P_9736668d4518c107,cheetah,vague,2,reask,1,841
+P_9736668d4518c107,polar bears,vague,1,reask,1,842
+P_98ac572f31efcbde,baby teeth,vague,1,reask,1,843
+P_98ac572f31efcbde,cheetah,informative,1,abstain,,844
+P_98ac572f31efcbde,polar bears,vague,1,reask,1,845
+P_98ac572f31efcbde,polar bears,vague,2,ask,1,846
+P_9ab9223645a57388,baby teeth,informative,1,abstain,,847
+P_9ab9223645a57388,bats,vague,1,explain,1,848
+P_9ab9223645a57388,bats,vague,2,disagree,1,849
+P_9ab9223645a57388,sea salt,vague,1,reask,1,850
+P_9ab9223645a57388,sea salt,vague,2,ask,1,851
+P_9b211e75cdb2001d,bird eggs,vague,1,ask,1,852
+P_9b211e75cdb2001d,cheetah,vague,1,abstain,,853
+P_9b211e75cdb2001d,leaves,vague,1,ask,1,854
+P_9b211e75cdb2001d,polar bears,informative,1,abstain,,855
+P_9c43bc1ef14270fa,baby teeth,informative,1,ask,1,856
+P_9c43bc1ef14270fa,baby teeth,informative,2,other,1,857
+P_9c43bc1ef14270fa,bats,vague,1,disagree,1,858
+P_9c43bc1ef14270fa,bats,vague,2,disagree,1,859
+P_9c43bc1ef14270fa,bird eggs,informative,1,ask,1,860
+P_9c43bc1ef14270fa,leaves,informative,1,other,1,861
+P_9c43bc1ef14270fa,leaves,informative,2,other,1,862
+P_9c43bc1ef14270fa,polar bears,vague,1,divert,1,863
+P_9c43bc1ef14270fa,polar bears,vague,2,divert,1,864
+P_9c43bc1ef14270fa,sea salt,vague,1,divert,1,865
+P_9c43bc1ef14270fa,stars,informative,1,divert,1,866
+P_9cb53656dc824ddd,baby teeth,vague,1,ask,1,867
+P_9cb53656dc824ddd,cheetah,vague,1,ask,1,868
+P_9cb53656dc824ddd,cheetah,vague,2,ask,1,869
+P_9cb53656dc824ddd,leaves,vague,1,ask,1,870
+P_9cb53656dc824ddd,polar bears,informative,1,ask,1,871
+P_9cb53656dc824ddd,polar bears,informative,2,divert,1,872
+P_9cb53656dc824ddd,sea salt,informative,1,abstain,,873
+P_9d929dd0b26689ca,bats,vague,1,ask,1,874
+P_9d929dd0b26689ca,bats,vague,2,reask,1,875
+P_9d929dd0b26689ca,sea salt,informative,1,explain,1,876
+P_9ee08bf9142c7e3b,baby teeth,vague,1,abstain,,877
+P_9ee08bf9142c7e3b,bats,vague,1,disagree,1,878
+P_9ee08bf9142c7e3b,leaves,informative,1,abstain,,879
+P_9ee08bf9142c7e3b,stars,informative,1,abstain,,880
+P_a01baf3604685d1d,stars,vague,1,ask,1,881
+P_a33471bf1b9b88af,baby teeth,vague,1,reask,1,882
+P_a33471bf1b9b88af,cheetah,vague,1,reask,1,883
+P_a33471bf1b9b88af,leaves,vague,1,ask,1,884
+P_a33471bf1b9b88af,stars,vague,1,ask,1,885
+P_a356c4e6f37273e9,baby teeth,informative,1,abstain,,886
+P_a356c4e6f37273e9,bats,vague,1,disagree,1,887
+P_a356c4e6f37273e9,cheetah,vague,1,reask,1,888
+P_a356c4e6f37273e9,cheetah,vague,2,ask,1,889
+P_a356c4e6f37273e9,leaves,vague,1,disagree,1,890
+P_a356c4e6f37273e9,polar bears,informative,1,ask,1,891
+P_a356c4e6f37273e9,polar bears,informative,2,ask,1,892
+P_a356c4e6f37273e9,sea salt,vague,1,reask,1,893
+P_a356c4e6f37273e9,stars,informative,1,abstain,,894
+P_a3668254fb316b03,baby teeth,vague,1,reask,1,895
+P_a3668254fb316b03,bats,vague,1,reask,1,896
+P_a3668254fb316b03,bats,vague,2,ask,1,897
+P_a3668254fb316b03,stars,informative,1,ask,1,898
+P_a3fdf25577e3fe91,baby teeth,vague,1,abstain,,899
+P_a3fdf25577e3fe91,bats,vague,1,disagree,1,900
+P_a3fdf25577e3fe91,leaves,informative,1,ask,1,901
+P_a3fdf25577e3fe91,sea salt,vague,1,reask,1,902
+P_a44e9f672a82cbac,baby teeth,vague,1,reask,1,903
+P_a44e9f672a82cbac,leaves,informative,1,explain,1,904
+P_a44e9f672a82cbac,stars,vague,1,reask,1,905
+P_a753120b2ad9174d,baby teeth,vague,1,ask,1,906
+P_a753120b2ad9174d,cheetah,vague,1,ask,1,907
+P_a753120b2ad9174d,leaves,vague,1,ask,1,908
+P_a753120b2ad9174d,sea salt,vague,1,reask,1,909
+P_a753120b2ad9174d,sea salt,vague,2,disagree,0,910
+P_a753120b2ad9174d,stars,informative,1,abstain,,911
+P_a7eacda3a69bcd54,baby teeth,vague,1,ask,1,912
+P_a7eacda3a69bcd54,bats,vague,1,disagree,1,913
+P_a7eacda3a69bcd54,bats,vague,2,reask,1,914
+P_a7eacda3a69bcd54,sea salt,vague,1,reask,1,915
+P_a9e81873fb51a584,cheetah,vague,1,divert,1,916
+P_a9f0824bb0823aef,baby teeth,informative,1,divert,1,917
+P_a9f0824bb0823aef,baby teeth,informative,2,divert,1,918
+P_a9f0824bb0823aef,bats,informative,1,ask,1,919
+P_a9f0824bb0823aef,bird eggs,vague,1,divert,1,920
+P_a9f0824bb0823aef,cheetah,vague,1,reask,1,921
+P_a9f0824bb0823aef,leaves,informative,1,ask,1,922
+P_a9f0824bb0823aef,polar bears,vague,1,ask,1,923
+P_a9f0824bb0823aef,polar bears,vague,2,divert,1,924
+P_a9f0824bb0823aef,stars,vague,1,divert,1,925
+P_a9f0824bb0823aef,stars,vague,2,divert,1,926
+P_aba7c909cb6bf08a,bats,vague,1,abstain,,927
+P_aba7c909cb6bf08a,bird eggs,informative,1,ask,1,928
+P_abbfc7c47841951c,bats,vague,1,disagree,1,929
+P_abbfc7c47841951c,bats,vague,2,reask,1,930
+P_abbfc7c47841951c,bird eggs,vague,1,disagree,1,931
+P_abbfc7c47841951c,bird eggs,vague,2,disagree,1,932
+P_abbfc7c47841951c,leaves,vague,1,reask,1,933
+P_ac0056ee244e81a0,cheetah,vague,1,abstain,,934
+P_ac0056ee244e81a0,leaves,informative,1,ask,1,935
+P_ac0086c29142fd0b,bird eggs,vague,1,reask,1,936
+P_ac0086c29142fd0b,stars,vague,1,explain,1,937
+P_ac9e15c8145fc11d,baby teeth,informative,1,ask,1,938
+P_ac9e15c8145fc11d,bats,vague,1,reask,1,939
+P_ac9e15c8145fc11d,cheetah,vague,1,divert,1,940
+P_ac9e15c8145fc11d,cheetah,vague,2,divert,1,941
+P_ac9e15c8145fc11d,leaves,informative,1,ask,1,942
+P_ac9e15c8145fc11d,leaves,informative,2,divert,1,943
+P_ac9e15c8145fc11d,polar bears,informative,1,divert,1,944
+P_ae085b9226cbff48,bats,vague,1,abstain,,945
+P_ae085b9226cbff48,leaves,vague,1,reask,1,946
+P_ae085b9226cbff48,leaves,vague,2,reask,1,947
+P_ae085b9226cbff48,sea salt,informative,1,ask,1,948
+P_af75c94c0026bb79,baby teeth,informative,1,abstain,,949
+P_af75c94c0026bb79,bats,informative,1,abstain,,950
+P_af75c94c0026bb79,bird eggs,vague,1,abstain,,951
+P_af75c94c0026bb79,leaves,vague,1,abstain,,952
+P_af75c94c0026bb79,polar bears,vague,1,abstain,,953
+P_af75c94c0026bb79,sea salt,informative,1,abstain,,954
+P_af75c94c0026bb79,stars,informative,1,abstain,,955
+P_b00531efe39eecd0,leaves,informative,1,abstain,,956
+P_b04c66cd6a416a3d,baby teeth,informative,1,ask,1,957
+P_b04c66cd6a416a3d,bats,informative,1,divert,1,958
+P_b04c66cd6a416a3d,bird eggs,vague,1,ask,1,959
+P_b04c66cd6a416a3d,cheetah,informative,1,divert,1,960
+P_b04c66cd6a416a3d,cheetah,informative,2,ask,1,961
+P_b04c66cd6a416a3d,leaves,informative,1,ask,1,962
+P_b04c66cd6a416a3d,polar bears,vague,1,disagree,1,963
+P_b04c66cd6a416a3d,sea salt,vague,1,explain,1,964
+P_b04c66cd6a416a3d,sea salt,vague,2,other,1,965
+P_b04c66cd6a416a3d,stars,vague,1,ask,1,966
+P_b1b0611ff0b73e98,baby teeth,vague,1,ask,1,967
+P_b1b0611ff0b73e98,bird eggs,vague,1,reask,1,968
+P_b358d32a93afdd5b,bird eggs,informative,1,divert,1,969
+P_b358d32a93afdd5b,sea salt,vague,1,ask,1,970
+P_b358d32a93afdd5b,stars,vague,1,ask,1,971
+P_b45d9981ef712f15,stars,vague,1,abstain,,972
+P_b46abc8af9dc748f,bats,vague,1,abstain,,973
+P_b46abc8af9dc748f,bird eggs,vague,1,reask,1,974
+P_b46abc8af9dc748f,bird eggs,vague,2,ask,1,975
+P_b46abc8af9dc748f,leaves,vague,1,divert,1,976
+P_b46abc8af9dc748f,polar bears,informative,1,divert,1,977
+P_b46abc8af9dc748f,sea salt,informative,1,ask,1,978
+P_b46abc8af9dc748f,stars,informative,1,divert,1,979
+P_b4cfd4f43ee07272,cheetah,vague,1,ask,1,980
+P_b5bb6daa9dfe2e82,bats,vague,1,reask,1,981
+P_b5bb6daa9dfe2e82,bats,vague,2,other,1,982
+P_b5bb6daa9dfe2e82,cheetah,vague,1,reask,1,983
+P_b5bb6daa9dfe2e82,cheetah,vague,2,reask,1,984
+P_b5bb6daa9dfe2e82,polar bears,informative,1,ask,1,985
+P_b5bb6daa9dfe2e82,polar bears,informative,2,ask,1,986
+P_b5bb6daa9dfe2e82,stars,vague,1,reask,1,987
+P_b626157548bfcf4c,bats,vague,1,ask,1,988
+P_b626157548bfcf4c,bats,vague,2,reask,1,989
+P_b626157548bfcf4c,sea salt,vague,1,ask,1,990
+P_b626157548bfcf4c,stars,vague,1,ask,1,991
+P_b8cfc6c924018f40,bats,informative,1,abstain,,992
+P_b8cfc6c924018f40,cheetah,vague,1,divert,1,993
+P_b8cfc6c924018f40,cheetah,vague,2,divert,1,994
+P_b8cfc6c924018f40,leaves,informative,1,explain,1,995
+P_ba2bc10714bd45fb,leaves,vague,1,reask,1,996
+P_bb1dd017c5be8b65,baby teeth,vague,1,reask,1,997
+P_bb80a2ddc6f30a6a,bird eggs,informative,1,abstain,,998
+P_bb80a2ddc6f30a6a,leaves,vague,1,reask,1,999
+P_bb80a2ddc6f30a6a,polar bears,vague,1,ask,1,1000
+P_bb80a2ddc6f30a6a,sea salt,vague,1,reask,1,1001
+P_bd38a5e8d0537401,baby teeth,vague,1,reask,1,1002
+P_bd38a5e8d0537401,bats,vague,1,explain,1,1003
+P_bd38a5e8d0537401,bird eggs,vague,1,explain,1,1004
+P_bd38a5e8d0537401,bird eggs,vague,2,reask,1,1005
+P_bd38a5e8d0537401,polar bears,informative,1,ask,1,1006
+P_bd38a5e8d0537401,sea salt,informative,1,divert,1,1007
+P_bd38a5e8d0537401,stars,informative,1,ask,1,1008
+P_bd431ee12d0bdf8b,baby teeth,vague,1,abstain,,1009
+P_bd431ee12d0bdf8b,bats,informative,1,divert,1,1010
+P_bd431ee12d0bdf8b,bats,informative,2,divert,1,1011
+P_bd431ee12d0bdf8b,cheetah,vague,1,ask,1,1012
+P_bd431ee12d0bdf8b,cheetah,vague,2,divert,1,1013
+P_bd431ee12d0bdf8b,leaves,vague,1,divert,1,1014
+P_bd431ee12d0bdf8b,leaves,vague,2,divert,1,1015
+P_bd431ee12d0bdf8b,polar bears,vague,1,abstain,,1016
+P_bd431ee12d0bdf8b,sea salt,informative,1,divert,1,1017
+P_bd431ee12d0bdf8b,sea salt,informative,2,ask,1,1018
+P_bd431ee12d0bdf8b,stars,informative,1,abstain,,1019
+P_be22f6043ee99f39,bats,vague,1,ask,1,1020
+P_be22f6043ee99f39,polar bears,vague,1,reask,1,1021
+P_be22f6043ee99f39,stars,vague,1,ask,1,1022
+P_beba1c87e8faaeae,bats,informative,1,ask,1,1023
+P_beba1c87e8faaeae,cheetah,informative,1,divert,1,1024
+P_beba1c87e8faaeae,sea salt,vague,1,disagree,1,1025
+P_becb69be8e1b3a52,bats,vague,1,ask,1,1026
+P_becb69be8e1b3a52,bird eggs,vague,1,reask,1,1027
+P_becb69be8e1b3a52,polar bears,informative,1,ask,1,1028
+P_becb69be8e1b3a52,polar bears,informative,2,ask,1,1029
+P_bf6fcbfcf7b2c5ec,baby teeth,vague,1,disagree,1,1030
+P_bf6fcbfcf7b2c5ec,bats,vague,1,disagree,1,1031
+P_bf6fcbfcf7b2c5ec,bats,vague,2,ask,1,1032
+P_bf6fcbfcf7b2c5ec,bird eggs,informative,1,ask,1,1033
+P_bf6fcbfcf7b2c5ec,cheetah,vague,1,ask,1,1034
+P_bf6fcbfcf7b2c5ec,sea salt,informative,1,ask,1,1035
+P_bf6fcbfcf7b2c5ec,sea salt,informative,2,ask,1,1036
+P_bf6fcbfcf7b2c5ec,stars,informative,1,ask,1,1037
+P_c07bccde645242bc,bats,vague,1,disagree,1,1038
+P_c07bccde645242bc,cheetah,vague,1,disagree,1,1039
+P_c07bccde645242bc,leaves,vague,1,abstain,,1040
+P_c07bccde645242bc,polar bears,informative,1,abstain,,1041
+P_c0b619b8d4a52550,baby teeth,vague,1,explain,1,1042
+P_c0b619b8d4a52550,cheetah,vague,1,disagree,1,1043
+P_c0b619b8d4a52550,cheetah,vague,2,disagree,1,1044
+P_c0b619b8d4a52550,sea salt,informative,1,ask,1,1045
+P_c0b619b8d4a52550,stars,vague,1,disagree,1,1046
+P_c31adc2fb46ffce5,bats,vague,1,ask,1,1047
+P_c31adc2fb46ffce5,bird eggs,informative,1,ask,1,1048
+P_c31adc2fb46ffce5,bird eggs,informative,2,divert,1,1049
+P_c31adc2fb46ffce5,leaves,informative,1,ask,1,1050
+P_c31adc2fb46ffce5,leaves,informative,2,divert,1,1051
+P_c31adc2fb46ffce5,polar bears,informative,1,ask,1,1052
+P_c31adc2fb46ffce5,sea salt,vague,1,ask,1,1053
+P_c385e842b29a9973,bird eggs,informative,1,ask,1,1054
+P_c385e842b29a9973,leaves,vague,1,ask,1,1055
+P_c385e842b29a9973,leaves,vague,2,disagree,1,1056
+P_c385e842b29a9973,sea salt,vague,1,disagree,1,1057
+P_c385e842b29a9973,sea salt,vague,2,disagree,1,1058
+P_c44f6faae90de871,cheetah,informative,1,abstain,,1059
+P_c44f6faae90de871,sea salt,vague,1,disagree,1,1060
+P_c44f6faae90de871,stars,vague,1,ask,1,1061
+P_c4519f539b236803,bats,vague,1,ask,1,1062
+P_c4519f539b236803,bird eggs,informative,1,explain,1,1063
+P_c537b3e8b7867e0b,bats,vague,1,ask,1,1064
+P_c537b3e8b7867e0b,bats,vague,2,ask,1,1065
+P_c537b3e8b7867e0b,cheetah,vague,1,reask,1,1066
+P_c537b3e8b7867e0b,leaves,vague,1,ask,1,1067
+P_c537b3e8b7867e0b,stars,vague,1,ask,1,1068
+P_c6eee6c541645123,cheetah,informative,1,ask,1,1069
+P_c7da398956d118ae,baby teeth,vague,1,divert,1,1070
+P_c7da398956d118ae,bird eggs,vague,1,ask,1,1071
+P_c7da398956d118ae,stars,vague,1,ask,1,1072
+P_c8611f19f65173fc,polar bears,informative,1,disagree,1,1073
+P_c8611f19f65173fc,sea salt,vague,1,ask,1,1074
+P_c872147f06426377,cheetah,vague,1,ask,1,1075
+P_c872147f06426377,cheetah,vague,2,ask,1,1076
+P_c872147f06426377,stars,informative,1,ask,1,1077
+P_c8b221a1a55453fa,bats,informative,1,ask,1,1078
+P_c8b221a1a55453fa,cheetah,vague,1,reask,1,1079
+P_c8b221a1a55453fa,sea salt,vague,1,ask,1,1080
+P_c8b221a1a55453fa,stars,vague,1,abstain,,1081
+P_c94dfa3ae9f4332d,stars,vague,1,ask,1,1082
+P_ca21777c99035c9f,bird eggs,informative,1,ask,1,1083
+P_ca21777c99035c9f,cheetah,vague,1,ask,1,1084
+P_ca21777c99035c9f,leaves,informative,1,ask,1,1085
+P_ca21777c99035c9f,polar bears,vague,1,ask,1,1086
+P_ca21777c99035c9f,sea salt,informative,1,abstain,,1087
+P_ca6a2b39f598940b,bats,vague,1,reask,1,1088
+P_ca6a2b39f598940b,bats,vague,2,reask,1,1089
+P_ca6a2b39f598940b,leaves,vague,1,reask,1,1090
+P_ca6a2b39f598940b,sea salt,vague,1,ask,1,1091
+P_cb6f9736f1ae06e8,bird eggs,vague,1,reask,1,1092
+P_cb6f9736f1ae06e8,cheetah,vague,1,abstain,,1093
+P_cb6f9736f1ae06e8,stars,vague,1,ask,1,1094
+P_cb6f9736f1ae06e8,stars,vague,2,ask,1,1095
+P_cb98d49f344a9b3f,sea salt,vague,1,reask,1,1096
+P_cb98d49f344a9b3f,stars,informative,1,ask,1,1097
+P_cc71cf2fec8356dc,baby teeth,vague,1,explain,1,1098
+P_cc71cf2fec8356dc,bird eggs,informative,1,ask,1,1099
+P_cc71cf2fec8356dc,cheetah,vague,1,explain,1,1100
+P_cc71cf2fec8356dc,cheetah,vague,2,reask,1,1101
+P_cc71cf2fec8356dc,polar bears,informative,1,ask,1,1102
+P_cc77c21d415097f3,leaves,vague,1,ask,1,1103
+P_ccd236b0251109ac,baby teeth,informative,1,ask,1,1104
+P_ccd236b0251109ac,bats,informative,1,abstain,,1105
+P_ccd236b0251109ac,cheetah,vague,1,abstain,,1106
+P_d122121b40694f00,polar bears,vague,1,abstain,,1107
+P_d1902fa72d03c88a,baby teeth,vague,1,ask,1,1108
+P_d1902fa72d03c88a,bird eggs,vague,1,ask,1,1109
+P_d1902fa72d03c88a,bird eggs,vague,2,explain,1,1110
+P_d1902fa72d03c88a,stars,vague,1,ask,1,1111
+P_d2edb978d59036b5,baby teeth,vague,1,abstain,,1112
+P_d2edb978d59036b5,bird eggs,vague,1,divert,1,1113
+P_d2edb978d59036b5,cheetah,informative,1,ask,1,1114
+P_d2edb978d59036b5,leaves,vague,1,reask,1,1115
+P_d2edb978d59036b5,stars,vague,1,ask,1,1116
+P_d2edb978d59036b5,stars,vague,2,divert,1,1117
+P_d3284f806af866dc,baby teeth,vague,1,abstain,,1118
+P_d3284f806af866dc,bird eggs,informative,1,abstain,,1119
+P_d3284f806af866dc,cheetah,informative,1,divert,1,1120
+P_d3284f806af866dc,cheetah,informative,2,divert,1,1121
+P_d3284f806af866dc,polar bears,vague,1,reask,1,1122
+P_d3d7e78afde942a5,baby teeth,vague,1,disagree,1,1123
+P_d3d7e78afde942a5,bats,vague,1,reask,1,1124
+P_d3d7e78afde942a5,bats,vague,2,ask,1,1125
+P_d3d7e78afde942a5,bird eggs,vague,1,reask,1,1126
+P_d3d7e78afde942a5,bird eggs,vague,2,reask,1,1127
+P_d3d7e78afde942a5,cheetah,informative,1,abstain,,1128
+P_d3d7e78afde942a5,leaves,informative,1,ask,1,1129
+P_d3d7e78afde942a5,leaves,informative,2,ask,1,1130
+P_d3d7e78afde942a5,polar bears,informative,1,explain,1,1131
+P_d3d7e78afde942a5,sea salt,vague,1,reask,1,1132
+P_d3d7e78afde942a5,sea salt,vague,2,disagree,1,1133
+P_d450d755a9ec2090,baby teeth,vague,1,abstain,,1134
+P_d450d755a9ec2090,bats,informative,1,abstain,,1135
+P_d450d755a9ec2090,bird eggs,vague,1,ask,1,1136
+P_d450d755a9ec2090,bird eggs,vague,2,ask,1,1137
+P_d450d755a9ec2090,leaves,informative,1,abstain,,1138
+P_d450d755a9ec2090,polar bears,vague,1,abstain,,1139
+P_d47251154a95b657,bats,informative,1,ask,1,1140
+P_d47251154a95b657,bird eggs,vague,1,ask,1,1141
+P_d47251154a95b657,sea salt,vague,1,reask,1,1142
+P_d6d858b5aaa5c7e3,baby teeth,informative,1,reask,1,1143
+P_d6d858b5aaa5c7e3,bats,vague,1,ask,1,1144
+P_d6d858b5aaa5c7e3,leaves,informative,1,reask,1,1145
+P_d6d858b5aaa5c7e3,sea salt,informative,1,divert,1,1146
+P_d6d858b5aaa5c7e3,sea salt,informative,2,divert,1,1147
+P_d6d858b5aaa5c7e3,stars,vague,1,ask,1,1148
+P_d92fde7e13ce8614,bats,vague,1,reask,1,1149
+P_d92fde7e13ce8614,polar bears,vague,1,explain,1,1150
+P_d92fde7e13ce8614,polar bears,vague,2,reask,1,1151
+P_d92fde7e13ce8614,stars,vague,1,ask,1,1152
+P_db535cfdc88511c9,bird eggs,vague,1,ask,1,1153
+P_db535cfdc88511c9,bird eggs,vague,2,disagree,1,1154
+P_db535cfdc88511c9,cheetah,vague,1,disagree,1,1155
+P_db535cfdc88511c9,cheetah,vague,2,disagree,1,1156
+P_db535cfdc88511c9,sea salt,vague,1,disagree,1,1157
+P_db7be3b79b1d9bfe,sea salt,informative,1,disagree,1,1158
+P_dbb6855bede2dc13,baby teeth,informative,1,ask,1,1159
+P_dbb6855bede2dc13,bats,vague,1,divert,1,1160
+P_dbb6855bede2dc13,cheetah,vague,1,ask,1,1161
+P_dbb6855bede2dc13,cheetah,vague,2,ask,1,1162
+P_dbb6855bede2dc13,leaves,vague,1,ask,1,1163
+P_dbb6855bede2dc13,polar bears,informative,1,ask,1,1164
+P_dbb6855bede2dc13,polar bears,informative,2,disagree,1,1165
+P_dbb6855bede2dc13,sea salt,vague,1,ask,1,1166
+P_dbd4cabf8177c087,polar bears,vague,1,abstain,,1167
+P_dbd4cabf8177c087,sea salt,informative,1,ask,1,1168
+P_dbd4cabf8177c087,sea salt,informative,2,explain,1,1169
+P_dcc40d3122d7e68c,baby teeth,informative,1,abstain,,1170
+P_dcc40d3122d7e68c,bats,informative,1,abstain,,1171
+P_dcc40d3122d7e68c,bird eggs,vague,1,abstain,,1172
+P_dcc40d3122d7e68c,cheetah,vague,1,abstain,,1173
+P_dcc40d3122d7e68c,leaves,informative,1,abstain,,1174
+P_dcc40d3122d7e68c,sea salt,informative,1,ask,1,1175
+P_dcc40d3122d7e68c,stars,vague,1,ask,1,1176
+P_dcc40d3122d7e68c,stars,vague,2,ask,1,1177
+P_dcdb920daa7855cc,baby teeth,informative,1,ask,1,1178
+P_dcdb920daa7855cc,bats,vague,1,reask,1,1179
+P_dcdb920daa7855cc,bird eggs,vague,1,abstain,,1180
+P_dcdb920daa7855cc,cheetah,vague,1,disagree,1,1181
+P_dcdb920daa7855cc,polar bears,informative,1,ask,1,1182
+P_dcdb920daa7855cc,sea salt,informative,1,abstain,,1183
+P_dcdb920daa7855cc,stars,vague,1,abstain,,1184
+P_dd44a32397033936,baby teeth,vague,1,reask,1,1185
+P_dd44a32397033936,baby teeth,vague,2,reask,1,1186
+P_dd44a32397033936,bats,vague,1,reask,1,1187
+P_dd44a32397033936,leaves,vague,1,reask,1,1188
+P_de85ad4dd191b2a3,baby teeth,vague,1,ask,1,1189
+P_de85ad4dd191b2a3,bats,vague,1,reask,1,1190
+P_de85ad4dd191b2a3,bats,vague,2,explain,1,1191
+P_de85ad4dd191b2a3,cheetah,informative,1,ask,1,1192
+P_de85ad4dd191b2a3,leaves,vague,1,reask,1,1193
+P_dece8a3cd5710219,stars,vague,1,abstain,,1194
+P_df97ad030fd7c6cc,baby teeth,vague,1,reask,1,1195
+P_df97ad030fd7c6cc,baby teeth,vague,2,ask,1,1196
+P_df97ad030fd7c6cc,bats,informative,1,ask,1,1197
+P_df97ad030fd7c6cc,cheetah,informative,1,abstain,,1198
+P_df97ad030fd7c6cc,leaves,vague,1,ask,1,1199
+P_df97ad030fd7c6cc,sea salt,vague,1,ask,1,1200
+P_e026310ec00047a5,bats,vague,1,ask,1,1201
+P_e026310ec00047a5,polar bears,vague,1,ask,1,1202
+P_e026310ec00047a5,sea salt,informative,1,explain,1,1203
+P_e026310ec00047a5,stars,vague,1,reask,1,1204
+P_e02db46bf27b171a,cheetah,vague,1,divert,1,1205
+P_e02db46bf27b171a,sea salt,vague,1,ask,1,1206
+P_e02db46bf27b171a,sea salt,vague,2,other,1,1207
+P_e093ac25c98124a7,cheetah,vague,1,ask,1,1208
+P_e093ac25c98124a7,leaves,informative,1,ask,1,1209
+P_e093ac25c98124a7,polar bears,informative,1,divert,1,1210
+P_e12c22e3f1555ee0,baby teeth,informative,1,reask,1,1211
+P_e12c22e3f1555ee0,baby teeth,informative,2,ask,1,1212
+P_e12c22e3f1555ee0,bats,vague,1,disagree,1,1213
+P_e12c22e3f1555ee0,bats,vague,2,reask,1,1214
+P_e12c22e3f1555ee0,bird eggs,vague,1,disagree,1,1215
+P_e12c22e3f1555ee0,bird eggs,vague,2,reask,1,1216
+P_e12c22e3f1555ee0,cheetah,informative,1,ask,1,1217
+P_e12c22e3f1555ee0,leaves,informative,1,reask,1,1218
+P_e12c22e3f1555ee0,leaves,informative,2,disagree,1,1219
+P_e12c22e3f1555ee0,polar bears,vague,1,disagree,1,1220
+P_e12c22e3f1555ee0,sea salt,vague,1,divert,1,1221
+P_e12c6116a74abc51,cheetah,vague,1,ask,1,1222
+P_e12c6116a74abc51,cheetah,vague,2,ask,1,1223
+P_e12c6116a74abc51,leaves,vague,1,ask,1,1224
+P_e25e25de489c3a0c,baby teeth,informative,1,ask,1,1225
+P_e26a96261aa14a60,bats,vague,1,disagree,0,1226
+P_e26a96261aa14a60,bird eggs,vague,1,reask,1,1227
+P_e26a96261aa14a60,sea salt,vague,1,ask,1,1228
+P_e493b650f5436e4f,bats,vague,1,disagree,1,1229
+P_e493b650f5436e4f,bats,vague,2,disagree,1,1230
+P_e493b650f5436e4f,bird eggs,informative,1,ask,1,1231
+P_e493b650f5436e4f,sea salt,vague,1,disagree,1,1232
+P_e5602ba3d89f9783,baby teeth,vague,1,ask,1,1233
+P_e5602ba3d89f9783,baby teeth,vague,2,disagree,1,1234
+P_e5602ba3d89f9783,bats,informative,1,ask,1,1235
+P_e5602ba3d89f9783,leaves,informative,1,ask,1,1236
+P_e5602ba3d89f9783,polar bears,vague,1,ask,1,1237
+P_e5602ba3d89f9783,polar bears,vague,2,disagree,1,1238
+P_e5602ba3d89f9783,sea salt,vague,1,ask,1,1239
+P_e5602ba3d89f9783,sea salt,vague,2,other,1,1240
+P_e5602ba3d89f9783,stars,vague,1,disagree,1,1241
+P_e5602ba3d89f9783,stars,vague,2,disagree,1,1242
+P_e748886882ac8924,bats,vague,1,divert,1,1243
+P_e748886882ac8924,bats,vague,2,divert,1,1244
+P_e748886882ac8924,bird eggs,vague,1,ask,1,1245
+P_e748886882ac8924,sea salt,vague,1,abstain,,1246
+P_e8938529b4013335,baby teeth,vague,1,reask,1,1247
+P_e8938529b4013335,baby teeth,vague,2,ask,1,1248
+P_e8938529b4013335,bird eggs,vague,1,ask,1,1249
+P_e8938529b4013335,bird eggs,vague,2,ask,1,1250
+P_e8938529b4013335,cheetah,informative,1,ask,1,1251
+P_e8938529b4013335,cheetah,informative,2,ask,1,1252
+P_e8938529b4013335,sea salt,informative,1,reask,1,1253
+P_e919f25e74fefddb,bird eggs,vague,1,abstain,,1254
+P_e919f25e74fefddb,polar bears,informative,1,ask,1,1255
+P_e919f25e74fefddb,sea salt,vague,1,reask,1,1256
+P_e919f25e74fefddb,sea salt,vague,2,reask,1,1257
+P_e95db794c7973aee,baby teeth,vague,1,ask,1,1258
+P_e95db794c7973aee,cheetah,vague,1,ask,1,1259
+P_e95db794c7973aee,cheetah,vague,2,reask,1,1260
+P_e95db794c7973aee,stars,vague,1,divert,1,1261
+P_e9faeb72071a3812,baby teeth,vague,1,reask,1,1262
+P_e9faeb72071a3812,baby teeth,vague,2,reask,1,1263
+P_e9faeb72071a3812,bats,vague,1,abstain,,1264
+P_e9faeb72071a3812,bird eggs,informative,1,ask,1,1265
+P_e9faeb72071a3812,polar bears,vague,1,ask,1,1266
+P_e9faeb72071a3812,sea salt,informative,1,abstain,,1267
+P_ea03f7f23b6637b5,bats,informative,1,ask,1,1268
+P_ea03f7f23b6637b5,sea salt,informative,1,abstain,,1269
+P_eaa9d3edadb62a1b,bats,vague,1,reask,1,1270
+P_eaa9d3edadb62a1b,cheetah,vague,1,ask,1,1271
+P_eaa9d3edadb62a1b,stars,vague,1,ask,1,1272
+P_eb5e478c44460aa0,sea salt,vague,1,disagree,1,1273
+P_ebb331e427ecc6e7,baby teeth,informative,1,reask,1,1274
+P_ebb331e427ecc6e7,bats,informative,1,ask,1,1275
+P_ebb331e427ecc6e7,bats,informative,2,ask,1,1276
+P_ebb331e427ecc6e7,bird eggs,vague,1,ask,1,1277
+P_ebb331e427ecc6e7,bird eggs,vague,2,ask,1,1278
+P_ebb331e427ecc6e7,leaves,vague,1,ask,1,1279
+P_ebb331e427ecc6e7,leaves,vague,2,ask,1,1280
+P_ebb331e427ecc6e7,polar bears,vague,1,explain,1,1281
+P_ebb331e427ecc6e7,sea salt,vague,1,reask,1,1282
+P_ebbe842357774336,sea salt,vague,1,abstain,,1283
+P_ec2d50875d5de90e,bats,vague,1,reask,1,1284
+P_ec2d50875d5de90e,cheetah,vague,1,ask,1,1285
+P_ec2d50875d5de90e,sea salt,informative,1,ask,1,1286
+P_ec5617d3069238ea,baby teeth,vague,1,reask,1,1287
+P_ec5617d3069238ea,baby teeth,vague,2,ask,1,1288
+P_ec5617d3069238ea,bird eggs,vague,1,disagree,1,1289
+P_ec5617d3069238ea,bird eggs,vague,2,ask,1,1290
+P_ec5617d3069238ea,stars,informative,1,ask,1,1291
+P_ed4f52f9b51902b7,baby teeth,vague,1,reask,1,1292
+P_ed4f52f9b51902b7,leaves,vague,1,abstain,,1293
+P_ed580e958b15cc47,baby teeth,informative,1,ask,1,1294
+P_ed580e958b15cc47,bats,vague,1,ask,1,1295
+P_ed580e958b15cc47,bats,vague,2,disagree,1,1296
+P_ed580e958b15cc47,bird eggs,vague,1,reask,1,1297
+P_ed580e958b15cc47,bird eggs,vague,2,reask,1,1298
+P_ed580e958b15cc47,cheetah,vague,1,ask,1,1299
+P_ed580e958b15cc47,leaves,informative,1,abstain,,1300
+P_ed580e958b15cc47,polar bears,informative,1,disagree,1,1301
+P_ed580e958b15cc47,sea salt,vague,1,reask,1,1302
+P_ed580e958b15cc47,sea salt,vague,2,reask,1,1303
+P_f10e4028457b764a,bats,vague,1,disagree,1,1304
+P_f10e4028457b764a,bats,vague,2,disagree,1,1305
+P_f10e4028457b764a,cheetah,vague,1,ask,1,1306
+P_f10e4028457b764a,cheetah,vague,2,disagree,1,1307
+P_f10e4028457b764a,sea salt,informative,1,elaborate,1,1308
+P_f1c8ec8876f0b0ba,leaves,vague,1,abstain,,1309
+P_f34cb6f57edba8de,leaves,vague,1,explain,1,1310
+P_f34cb6f57edba8de,leaves,vague,2,ask,1,1311
+P_f34cb6f57edba8de,polar bears,vague,1,reask,1,1312
+P_f34cb6f57edba8de,sea salt,vague,1,ask,1,1313
+P_f35dbaa22542a457,baby teeth,informative,1,ask,1,1314
+P_f35dbaa22542a457,leaves,vague,1,reask,1,1315
+P_f35dbaa22542a457,sea salt,informative,1,ask,1,1316
+P_f4e22b2ff4585bdd,stars,vague,1,ask,0,1317
+P_f5ba90c9d2dc3e48,baby teeth,informative,1,ask,1,1318
+P_f5ba90c9d2dc3e48,sea salt,informative,1,abstain,,1319
+P_f5ba90c9d2dc3e48,stars,informative,1,explain,1,1320
+P_f6238c6a45559b42,baby teeth,vague,1,ask,1,1321
+P_f6238c6a45559b42,bird eggs,vague,1,ask,1,1322
+P_f6238c6a45559b42,cheetah,vague,1,ask,1,1323
+P_f62ce8cdb2f4263e,baby teeth,informative,1,abstain,,1324
+P_f62ce8cdb2f4263e,bats,vague,1,reask,1,1325
+P_f62ce8cdb2f4263e,leaves,vague,1,ask,1,1326
+P_f62ce8cdb2f4263e,polar bears,vague,1,explain,1,1327
+P_f62ce8cdb2f4263e,stars,informative,1,ask,1,1328
+P_f7e8c70b2fa35656,baby teeth,vague,1,ask,1,1329
+P_f7e8c70b2fa35656,baby teeth,vague,2,ask,1,1330
+P_f938526576b566ed,leaves,vague,1,ask,1,1331
+P_f938526576b566ed,stars,vague,1,divert,1,1332
+P_f97efe99fab924f8,stars,informative,1,ask,1,1333
+P_f9fdc362a7936ad4,cheetah,informative,1,ask,1,1334
+P_f9fdc362a7936ad4,leaves,vague,1,ask,1,1335
+P_fa03295c56c30a58,bird eggs,vague,1,ask,1,1336
+P_fa03295c56c30a58,cheetah,vague,1,ask,1,1337
+P_fa03295c56c30a58,sea salt,informative,1,ask,1,1338
+P_fa338f3a13d83e8b,bats,vague,1,ask,1,1339
+P_fa338f3a13d83e8b,bird eggs,informative,1,divert,1,1340
+P_fa338f3a13d83e8b,leaves,vague,1,ask,1,1341
+P_fa338f3a13d83e8b,polar bears,vague,1,ask,1,1342
+P_fa338f3a13d83e8b,sea salt,informative,1,divert,1,1343
+P_fa338f3a13d83e8b,sea salt,informative,2,divert,1,1344
+P_fa338f3a13d83e8b,stars,vague,1,divert,1,1345
+P_fc149279eeec91f0,bird eggs,informative,1,ask,1,1346
+P_fc149279eeec91f0,sea salt,vague,1,ask,1,1347
+P_fc8b5344651cee19,baby teeth,vague,1,reask,1,1348
+P_fc8b5344651cee19,stars,vague,1,abstain,,1349
+P_fdb207ea25a4f790,bats,vague,1,reask,1,1350
+P_fdb207ea25a4f790,polar bears,vague,1,ask,1,1351
