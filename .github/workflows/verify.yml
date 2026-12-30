@@ -1,0 +1,35 @@
+name: Verify replication package
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.13.7"
+          enable-cache: false
+      - name: Check release metadata and privacy boundaries
+        run: uv run --no-project --python 3.11 --with pyyaml==6.0.3 python .github/check_release.py
+      - name: Verify original inputs, reference tables and 77 exploratory models
+        run: uv run --no-project --python 3.11 python verification/verify.py
+      - name: Run regression tests
+        run: uv run --no-project --python 3.11 python -m unittest discover -s verification -v
+      - name: Compare R and Python estimates within the published tolerances
+        run: |
+          uv sync --project environment --locked
+          uv run --project environment --frozen python source/python/compare.py

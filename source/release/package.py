@@ -161,9 +161,9 @@ def package(destination, run):
         for label, files in (("source", source), ("reports", reports), ("full", full)):
             stem = f"ai_trust_{label}_v{version}"
             write_zip(bundle / (stem + ".zip"), stem, files)
-        (bundle / "sha256.txt").write_bytes(
-            sha_list({p.name: p.read_bytes() for p in bundle.glob("*.zip")})
-        )
+        (bundle / "codebook.pdf").write_bytes(reports["codebook.pdf"])
+        downloads = {path.name: path.read_bytes() for path in bundle.iterdir()}
+        (bundle / "sha256.txt").write_bytes(sha_list(downloads))
         bundle.rename(destination)
 
 
