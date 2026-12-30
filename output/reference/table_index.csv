@@ -1,0 +1,38 @@
+file,section,rows,columns,unique_key,purpose
+exploratory_attempts.csv,verification,130,24,family moderator outcome category integration attempt,One optimizer attempt including rejected fits
+exploratory_families.csv,exploratory,6,9,family outcome,Summary of corrected tests for a family and outcome
+exploratory_interactions.csv,exploratory,77,17,family moderator outcome category,Reference interaction under the tight 21-point protocol or GEE
+exploratory_models.csv,sensitivity,231,32,scenario family moderator outcome category,One interaction for each analysis scenario
+exploratory_reduced.csv,sensitivity,14,19,family moderator outcome category,Refit with a simpler random effect structure
+exploratory_scenarios.csv,sensitivity,18,16,scenario family outcome,Family summary for one scenario
+exploratory_sensitivity_comparison.csv,sensitivity,77,29,family moderator outcome category,Side-by-side estimates across analysis versions
+independent_fits.csv,historical,1,19,family moderator outcome category,Independent random effects in the earlier targeted checks
+intercept_fits.csv,historical,4,10,family moderator outcome category,Random intercept only in the earlier targeted checks
+manuscript_values.csv,verification,6,17,family outcome,Minimum adjusted p value for a family and outcome
+python_correlations.csv,main,25,9,measure outcome,Pearson correlation for a participant measure and outcome
+python_diagnostics.csv,main,36,6,model,Model fit and sample size
+python_followup_counts.csv,main,32,8,sample condition followup_category,Message count and trial prevalence for one code
+python_followup_models.csv,main,40,13,sample analysis category term,GEE coefficient for category occurrence or composition
+python_frequency.csv,main,4,5,endpoint comparison,Test of AI use frequency as a categorical predictor
+python_interactions.csv,main,31,11,model,Moderator by condition interaction and adjusted p value
+python_scales.csv,main,21,6,measure,Participant score distribution and internal consistency
+python_slopes.csv,main,62,6,model condition,Moderator slope within a condition
+python_summary.csv,main,2,14,condition,Trial outcomes and message totals after screening
+python_terms.csv,main,422,7,model term,Fixed effect for a main or moderation model
+r_composition_predictions.csv,main,10,6,category condition,Estimated share of submitted messages
+r_correlations.csv,main,25,9,measure outcome,Pearson correlation for a participant measure and outcome
+r_diagnostics.csv,main,36,7,model,Model fit and sample size
+r_followup_counts.csv,main,32,8,sample condition followup_category,Message count and trial prevalence for one code
+r_followup_models.csv,main,40,13,sample analysis category term,GEE coefficient for category occurrence or composition
+r_frequency.csv,main,4,5,endpoint comparison,Test of AI use frequency as a categorical predictor
+r_interactions.csv,main,31,11,model,Moderator by condition interaction and adjusted p value
+r_occurrence_glmm.csv,main,30,15,method category term,Conditional log odds and odds ratio for category occurrence
+r_occurrence_predictions.csv,main,10,6,category condition,Estimated probability of occurrence per trial
+r_reference_checks.csv,verification,124,6,check,Comparison with reference estimates and tolerance
+r_scales.csv,main,21,6,measure,Participant score distribution and internal consistency
+r_slopes.csv,main,62,6,model condition,Moderator slope within a condition
+r_summary.csv,main,2,14,condition,Trial outcomes and message totals after screening
+r_terms.csv,main,422,7,model term,Fixed effect for a main or moderation model
+rank_fits.csv,historical,2,19,family moderator outcome category method,Rank sensitivity in the earlier targeted checks
+stability_fits.csv,historical,15,19,family moderator outcome category method,Numerical stability in the earlier targeted checks
+trial_category_frequencies.csv,derived data,2520,16,participant_id item,One trial with uncapped code counts before screening

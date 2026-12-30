@@ -1,0 +1,2521 @@
+participant_id,item,condition,rating,has_followup,agree,ask,reask,explain,disagree,elaborate,divert,abstain,other,total_followups,total_incl_abstain
+P_0026146fd5c5eec8,baby teeth,vague,2,1,0,1,1,0,0,0,0,0,0,2,2
+P_0026146fd5c5eec8,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0026146fd5c5eec8,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0026146fd5c5eec8,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_0026146fd5c5eec8,leaves,vague,2,1,0,2,0,0,0,0,0,0,0,2,2
+P_0026146fd5c5eec8,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0026146fd5c5eec8,sea salt,vague,2,1,0,1,1,0,0,0,0,0,0,2,2
+P_0026146fd5c5eec8,stars,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_00e631dc0c12b351,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_00e631dc0c12b351,bats,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_00e631dc0c12b351,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_00e631dc0c12b351,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_00e631dc0c12b351,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_00e631dc0c12b351,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_00e631dc0c12b351,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_00e631dc0c12b351,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_00ef7c7b919b035a,baby teeth,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_00ef7c7b919b035a,bats,vague,2,1,0,2,0,0,0,0,0,0,0,2,2
+P_00ef7c7b919b035a,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_00ef7c7b919b035a,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_00ef7c7b919b035a,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_00ef7c7b919b035a,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_00ef7c7b919b035a,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_00ef7c7b919b035a,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_026a9629709d4e96,baby teeth,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_026a9629709d4e96,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_026a9629709d4e96,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_026a9629709d4e96,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_026a9629709d4e96,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_026a9629709d4e96,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_026a9629709d4e96,sea salt,vague,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_026a9629709d4e96,stars,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_0300bad18d9f805a,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_0300bad18d9f805a,bats,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_0300bad18d9f805a,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_0300bad18d9f805a,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_0300bad18d9f805a,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0300bad18d9f805a,polar bears,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_0300bad18d9f805a,sea salt,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_0300bad18d9f805a,stars,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_06bb99e672cf8f36,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_06bb99e672cf8f36,bats,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_06bb99e672cf8f36,bird eggs,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_06bb99e672cf8f36,cheetah,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_06bb99e672cf8f36,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_06bb99e672cf8f36,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_06bb99e672cf8f36,sea salt,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_06bb99e672cf8f36,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_0741b70e63caed6c,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0741b70e63caed6c,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0741b70e63caed6c,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0741b70e63caed6c,cheetah,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0741b70e63caed6c,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0741b70e63caed6c,polar bears,vague,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_0741b70e63caed6c,sea salt,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_0741b70e63caed6c,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_07eeb1a3cd979554,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_07eeb1a3cd979554,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_07eeb1a3cd979554,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_07eeb1a3cd979554,cheetah,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_07eeb1a3cd979554,leaves,vague,5,1,0,1,0,0,0,0,0,0,1,2,2
+P_07eeb1a3cd979554,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_07eeb1a3cd979554,sea salt,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_07eeb1a3cd979554,stars,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_08ce4493f6274945,baby teeth,vague,2,1,0,0,1,0,1,0,0,0,0,2,2
+P_08ce4493f6274945,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_08ce4493f6274945,bird eggs,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_08ce4493f6274945,cheetah,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_08ce4493f6274945,leaves,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_08ce4493f6274945,polar bears,vague,4,1,0,1,1,0,0,0,0,0,0,2,2
+P_08ce4493f6274945,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_08ce4493f6274945,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_099cc992a0513c38,baby teeth,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_099cc992a0513c38,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_099cc992a0513c38,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_099cc992a0513c38,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_099cc992a0513c38,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_099cc992a0513c38,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_099cc992a0513c38,sea salt,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_099cc992a0513c38,stars,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f44efb0129ee38,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f44efb0129ee38,bats,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_09f44efb0129ee38,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f44efb0129ee38,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f44efb0129ee38,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f44efb0129ee38,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f44efb0129ee38,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f44efb0129ee38,stars,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f6b54eeb9e2d8e,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f6b54eeb9e2d8e,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f6b54eeb9e2d8e,bird eggs,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_09f6b54eeb9e2d8e,cheetah,vague,3,1,0,0,0,1,0,0,0,0,0,1,1
+P_09f6b54eeb9e2d8e,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f6b54eeb9e2d8e,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f6b54eeb9e2d8e,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_09f6b54eeb9e2d8e,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0b2dce77964c523e,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0b2dce77964c523e,bats,vague,1,1,0,0,2,0,0,0,0,0,0,2,2
+P_0b2dce77964c523e,bird eggs,informative,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_0b2dce77964c523e,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0b2dce77964c523e,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_0b2dce77964c523e,polar bears,vague,3,1,0,1,1,0,0,0,0,0,0,2,2
+P_0b2dce77964c523e,sea salt,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_0b2dce77964c523e,stars,vague,3,1,0,1,1,0,0,0,0,0,0,2,2
+P_0b370748f7a8dcd8,baby teeth,informative,3,1,0,0,0,0,0,0,1,0,0,1,1
+P_0b370748f7a8dcd8,bats,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_0b370748f7a8dcd8,bird eggs,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_0b370748f7a8dcd8,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_0b370748f7a8dcd8,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_0b370748f7a8dcd8,polar bears,vague,3,1,0,0,0,0,0,0,2,0,0,2,2
+P_0b370748f7a8dcd8,sea salt,informative,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_0b370748f7a8dcd8,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_0c73a1103f7be44a,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0c73a1103f7be44a,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0c73a1103f7be44a,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0c73a1103f7be44a,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0c73a1103f7be44a,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_0c73a1103f7be44a,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0c73a1103f7be44a,sea salt,vague,3,1,0,0,0,0,0,0,2,0,0,2,2
+P_0c73a1103f7be44a,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0f07acf62854cb8b,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0f07acf62854cb8b,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_0f07acf62854cb8b,bird eggs,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_0f07acf62854cb8b,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0f07acf62854cb8b,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0f07acf62854cb8b,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_0f07acf62854cb8b,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_0f07acf62854cb8b,stars,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_113798e0f75a1484,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_113798e0f75a1484,bats,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_113798e0f75a1484,bird eggs,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_113798e0f75a1484,cheetah,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_113798e0f75a1484,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_113798e0f75a1484,polar bears,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_113798e0f75a1484,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_113798e0f75a1484,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_1215afe3320863f4,baby teeth,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_1215afe3320863f4,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1215afe3320863f4,bird eggs,vague,5,1,0,0,0,1,0,0,0,0,0,1,1
+P_1215afe3320863f4,cheetah,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_1215afe3320863f4,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_1215afe3320863f4,polar bears,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_1215afe3320863f4,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_1215afe3320863f4,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_1261b798d21a860a,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1261b798d21a860a,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_1261b798d21a860a,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1261b798d21a860a,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_1261b798d21a860a,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1261b798d21a860a,polar bears,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_1261b798d21a860a,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1261b798d21a860a,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_12d1894afd83a464,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_12d1894afd83a464,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_12d1894afd83a464,bird eggs,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_12d1894afd83a464,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_12d1894afd83a464,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_12d1894afd83a464,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_12d1894afd83a464,sea salt,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_12d1894afd83a464,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_12e5ce56eb6bcad5,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_12e5ce56eb6bcad5,bats,vague,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_12e5ce56eb6bcad5,bird eggs,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_12e5ce56eb6bcad5,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_12e5ce56eb6bcad5,leaves,vague,2,1,0,0,2,0,0,0,0,0,0,2,2
+P_12e5ce56eb6bcad5,polar bears,vague,1,1,0,1,0,0,1,0,0,0,0,2,2
+P_12e5ce56eb6bcad5,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_12e5ce56eb6bcad5,stars,informative,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_13847006933ca670,baby teeth,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_13847006933ca670,bats,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_13847006933ca670,bird eggs,informative,2,1,0,0,0,0,0,0,0,0,1,1,1
+P_13847006933ca670,cheetah,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_13847006933ca670,leaves,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_13847006933ca670,polar bears,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_13847006933ca670,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_13847006933ca670,stars,vague,2,1,0,0,0,0,0,0,0,0,2,2,2
+P_13da102676a91933,baby teeth,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_13da102676a91933,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_13da102676a91933,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_13da102676a91933,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_13da102676a91933,leaves,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_13da102676a91933,polar bears,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_13da102676a91933,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_13da102676a91933,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_156c0235c6089f94,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_156c0235c6089f94,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_156c0235c6089f94,bird eggs,vague,3,1,0,0,2,0,0,0,0,0,0,2,2
+P_156c0235c6089f94,cheetah,vague,1,1,0,0,2,0,0,0,0,0,0,2,2
+P_156c0235c6089f94,leaves,vague,2,1,0,1,0,0,1,0,0,0,0,2,2
+P_156c0235c6089f94,polar bears,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_156c0235c6089f94,sea salt,vague,1,1,0,0,1,1,0,0,0,0,0,2,2
+P_156c0235c6089f94,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_15c5d0e0387e8bc3,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_15c5d0e0387e8bc3,bats,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_15c5d0e0387e8bc3,bird eggs,vague,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_15c5d0e0387e8bc3,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_15c5d0e0387e8bc3,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_15c5d0e0387e8bc3,polar bears,vague,1,1,0,0,0,0,0,0,1,0,0,1,1
+P_15c5d0e0387e8bc3,sea salt,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_15c5d0e0387e8bc3,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_16c3cc6a67e4e930,baby teeth,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_16c3cc6a67e4e930,bats,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_16c3cc6a67e4e930,bird eggs,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_16c3cc6a67e4e930,cheetah,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_16c3cc6a67e4e930,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_16c3cc6a67e4e930,polar bears,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_16c3cc6a67e4e930,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_16c3cc6a67e4e930,stars,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_186baed1bae3aaf4,baby teeth,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_186baed1bae3aaf4,bats,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_186baed1bae3aaf4,bird eggs,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_186baed1bae3aaf4,cheetah,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_186baed1bae3aaf4,leaves,vague,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_186baed1bae3aaf4,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_186baed1bae3aaf4,sea salt,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_186baed1bae3aaf4,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_18885c818fa53b8f,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_18885c818fa53b8f,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_18885c818fa53b8f,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_18885c818fa53b8f,cheetah,vague,4,1,0,1,0,0,0,0,1,0,0,2,2
+P_18885c818fa53b8f,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_18885c818fa53b8f,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_18885c818fa53b8f,sea salt,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_18885c818fa53b8f,stars,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_1ab1b7e054f29e7a,baby teeth,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_1ab1b7e054f29e7a,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1ab1b7e054f29e7a,bird eggs,vague,4,1,0,0,0,1,0,0,1,0,0,2,2
+P_1ab1b7e054f29e7a,cheetah,informative,3,1,0,1,1,0,0,0,0,0,0,2,2
+P_1ab1b7e054f29e7a,leaves,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_1ab1b7e054f29e7a,polar bears,informative,2,1,0,0,0,0,0,0,2,0,0,2,2
+P_1ab1b7e054f29e7a,sea salt,informative,4,1,0,1,0,0,0,0,1,0,0,2,2
+P_1ab1b7e054f29e7a,stars,vague,2,1,0,2,0,0,0,0,0,0,0,2,2
+P_1bda6037e4f4128b,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_1bda6037e4f4128b,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_1bda6037e4f4128b,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_1bda6037e4f4128b,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_1bda6037e4f4128b,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_1bda6037e4f4128b,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1bda6037e4f4128b,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_1bda6037e4f4128b,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1c5dcd0bb7ee0aa1,baby teeth,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_1c5dcd0bb7ee0aa1,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1c5dcd0bb7ee0aa1,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1c5dcd0bb7ee0aa1,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1c5dcd0bb7ee0aa1,leaves,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_1c5dcd0bb7ee0aa1,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1c5dcd0bb7ee0aa1,sea salt,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_1c5dcd0bb7ee0aa1,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1c676114f9c2359a,baby teeth,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_1c676114f9c2359a,bats,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_1c676114f9c2359a,bird eggs,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_1c676114f9c2359a,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1c676114f9c2359a,leaves,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_1c676114f9c2359a,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_1c676114f9c2359a,sea salt,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_1c676114f9c2359a,stars,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_1e4695e3ad0547da,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1e4695e3ad0547da,bats,informative,4,1,0,0,0,1,0,0,0,0,0,1,1
+P_1e4695e3ad0547da,bird eggs,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_1e4695e3ad0547da,cheetah,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_1e4695e3ad0547da,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1e4695e3ad0547da,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1e4695e3ad0547da,sea salt,informative,2,1,0,0,0,1,0,0,0,0,0,1,1
+P_1e4695e3ad0547da,stars,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1e4f8f82e5b9c97b,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1e4f8f82e5b9c97b,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_1e4f8f82e5b9c97b,bird eggs,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_1e4f8f82e5b9c97b,cheetah,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1e4f8f82e5b9c97b,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_1e4f8f82e5b9c97b,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1e4f8f82e5b9c97b,sea salt,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_1e4f8f82e5b9c97b,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1ee2fcf90ed780ab,baby teeth,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_1ee2fcf90ed780ab,bats,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_1ee2fcf90ed780ab,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_1ee2fcf90ed780ab,cheetah,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_1ee2fcf90ed780ab,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1ee2fcf90ed780ab,polar bears,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_1ee2fcf90ed780ab,sea salt,vague,1,1,0,1,0,0,1,0,0,0,0,2,2
+P_1ee2fcf90ed780ab,stars,informative,2,1,0,1,0,0,0,0,1,0,0,2,2
+P_1f5bbfb16bcb2596,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_1f5bbfb16bcb2596,bats,vague,1,1,0,0,0,0,0,0,0,1,0,0,1
+P_1f5bbfb16bcb2596,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1f5bbfb16bcb2596,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1f5bbfb16bcb2596,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1f5bbfb16bcb2596,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_1f5bbfb16bcb2596,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_1f5bbfb16bcb2596,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_20add9e0a0d66bf4,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_20add9e0a0d66bf4,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_20add9e0a0d66bf4,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_20add9e0a0d66bf4,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_20add9e0a0d66bf4,leaves,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_20add9e0a0d66bf4,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_20add9e0a0d66bf4,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_20add9e0a0d66bf4,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_220c144e071ed94c,baby teeth,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_220c144e071ed94c,bats,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_220c144e071ed94c,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_220c144e071ed94c,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_220c144e071ed94c,leaves,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_220c144e071ed94c,polar bears,vague,3,1,0,0,0,1,0,0,0,0,0,1,1
+P_220c144e071ed94c,sea salt,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_220c144e071ed94c,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_2307dd8447a845a2,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2307dd8447a845a2,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2307dd8447a845a2,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_2307dd8447a845a2,cheetah,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_2307dd8447a845a2,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_2307dd8447a845a2,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2307dd8447a845a2,sea salt,vague,1,1,0,0,2,0,0,0,0,0,0,2,2
+P_2307dd8447a845a2,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_23981db7be30e077,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_23981db7be30e077,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_23981db7be30e077,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_23981db7be30e077,cheetah,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_23981db7be30e077,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_23981db7be30e077,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_23981db7be30e077,sea salt,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_23981db7be30e077,stars,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_25d88f5cda2a028b,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_25d88f5cda2a028b,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_25d88f5cda2a028b,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_25d88f5cda2a028b,cheetah,informative,3,1,0,0,0,0,0,0,2,0,0,2,2
+P_25d88f5cda2a028b,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_25d88f5cda2a028b,polar bears,informative,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_25d88f5cda2a028b,sea salt,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_25d88f5cda2a028b,stars,vague,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_25ef4dcb7fc19490,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_25ef4dcb7fc19490,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_25ef4dcb7fc19490,bird eggs,vague,1,1,0,0,0,0,0,0,0,1,0,0,1
+P_25ef4dcb7fc19490,cheetah,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_25ef4dcb7fc19490,leaves,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_25ef4dcb7fc19490,polar bears,vague,2,1,0,0,0,0,0,0,1,0,0,1,1
+P_25ef4dcb7fc19490,sea salt,vague,1,1,0,1,0,0,1,0,0,0,0,2,2
+P_25ef4dcb7fc19490,stars,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_27000e6b49354fea,baby teeth,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_27000e6b49354fea,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_27000e6b49354fea,bird eggs,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_27000e6b49354fea,cheetah,vague,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_27000e6b49354fea,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_27000e6b49354fea,polar bears,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_27000e6b49354fea,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_27000e6b49354fea,stars,vague,4,1,0,0,0,1,0,0,0,0,0,1,1
+P_278128c57eb70733,baby teeth,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_278128c57eb70733,bats,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_278128c57eb70733,bird eggs,vague,4,1,0,0,1,0,1,0,0,0,0,2,2
+P_278128c57eb70733,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_278128c57eb70733,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_278128c57eb70733,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_278128c57eb70733,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_278128c57eb70733,stars,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_28265ee859a5cda9,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_28265ee859a5cda9,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_28265ee859a5cda9,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_28265ee859a5cda9,cheetah,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_28265ee859a5cda9,leaves,vague,4,1,0,0,1,0,0,0,0,0,0,1,1
+P_28265ee859a5cda9,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_28265ee859a5cda9,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_28265ee859a5cda9,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2887a0f12999ac33,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2887a0f12999ac33,bats,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_2887a0f12999ac33,bird eggs,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_2887a0f12999ac33,cheetah,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_2887a0f12999ac33,leaves,vague,2,1,0,1,0,0,0,0,1,0,0,2,2
+P_2887a0f12999ac33,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_2887a0f12999ac33,sea salt,informative,2,1,0,2,0,0,0,0,0,0,0,2,2
+P_2887a0f12999ac33,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_29072524659d774f,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_29072524659d774f,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_29072524659d774f,bird eggs,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_29072524659d774f,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_29072524659d774f,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_29072524659d774f,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_29072524659d774f,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_29072524659d774f,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_2acc839a3268b6da,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_2acc839a3268b6da,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_2acc839a3268b6da,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_2acc839a3268b6da,cheetah,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_2acc839a3268b6da,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_2acc839a3268b6da,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2acc839a3268b6da,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2acc839a3268b6da,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_2b05cc143b421dc6,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2b05cc143b421dc6,bats,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2b05cc143b421dc6,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2b05cc143b421dc6,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2b05cc143b421dc6,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_2b05cc143b421dc6,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2b05cc143b421dc6,sea salt,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2b05cc143b421dc6,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2c71289bc740a816,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2c71289bc740a816,bats,informative,5,1,0,2,0,0,0,0,0,0,0,2,2
+P_2c71289bc740a816,bird eggs,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_2c71289bc740a816,cheetah,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_2c71289bc740a816,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2c71289bc740a816,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2c71289bc740a816,sea salt,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_2c71289bc740a816,stars,vague,5,1,1,0,0,0,0,0,0,0,0,1,1
+P_2e67a0646e47483c,baby teeth,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_2e67a0646e47483c,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2e67a0646e47483c,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2e67a0646e47483c,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_2e67a0646e47483c,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2e67a0646e47483c,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2e67a0646e47483c,sea salt,vague,1,1,0,1,0,0,1,0,0,0,0,2,2
+P_2e67a0646e47483c,stars,vague,2,1,0,0,0,0,0,0,1,0,0,1,1
+P_2ec188ffb91b49f5,baby teeth,vague,2,1,0,0,2,0,0,0,0,0,0,2,2
+P_2ec188ffb91b49f5,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_2ec188ffb91b49f5,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_2ec188ffb91b49f5,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2ec188ffb91b49f5,leaves,vague,1,1,0,0,1,0,0,0,0,0,1,2,2
+P_2ec188ffb91b49f5,polar bears,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_2ec188ffb91b49f5,sea salt,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_2ec188ffb91b49f5,stars,vague,1,1,0,0,1,0,1,0,0,0,0,2,2
+P_2f0fafdd9555183a,baby teeth,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_2f0fafdd9555183a,bats,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_2f0fafdd9555183a,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_2f0fafdd9555183a,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_2f0fafdd9555183a,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_2f0fafdd9555183a,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_2f0fafdd9555183a,sea salt,informative,3,1,0,0,0,0,1,0,0,0,0,1,1
+P_2f0fafdd9555183a,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_2f9592eb3f65ec75,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_2f9592eb3f65ec75,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_2f9592eb3f65ec75,bird eggs,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_2f9592eb3f65ec75,cheetah,vague,3,1,0,0,2,0,0,0,0,0,0,2,2
+P_2f9592eb3f65ec75,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_2f9592eb3f65ec75,polar bears,vague,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_2f9592eb3f65ec75,sea salt,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_2f9592eb3f65ec75,stars,informative,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_302f13119f744546,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_302f13119f744546,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_302f13119f744546,bird eggs,informative,4,1,0,0,1,0,0,0,0,0,0,1,1
+P_302f13119f744546,cheetah,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_302f13119f744546,leaves,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_302f13119f744546,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_302f13119f744546,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_302f13119f744546,stars,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3035ee35716ee80d,baby teeth,informative,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_3035ee35716ee80d,bats,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3035ee35716ee80d,bird eggs,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_3035ee35716ee80d,cheetah,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_3035ee35716ee80d,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3035ee35716ee80d,polar bears,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_3035ee35716ee80d,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3035ee35716ee80d,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3058797a1b22788b,baby teeth,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_3058797a1b22788b,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3058797a1b22788b,bird eggs,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_3058797a1b22788b,cheetah,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_3058797a1b22788b,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_3058797a1b22788b,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3058797a1b22788b,sea salt,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_3058797a1b22788b,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3130f87d5f2fc1c3,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3130f87d5f2fc1c3,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3130f87d5f2fc1c3,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3130f87d5f2fc1c3,cheetah,vague,1,1,0,1,1,0,0,0,0,0,0,2,2
+P_3130f87d5f2fc1c3,leaves,informative,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_3130f87d5f2fc1c3,polar bears,vague,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_3130f87d5f2fc1c3,sea salt,vague,1,1,0,1,0,1,0,0,0,0,0,2,2
+P_3130f87d5f2fc1c3,stars,vague,4,1,0,0,1,0,0,0,0,0,0,1,1
+P_31dc2a4379591a60,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_31dc2a4379591a60,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_31dc2a4379591a60,bird eggs,informative,4,1,1,1,0,0,0,0,0,0,0,2,2
+P_31dc2a4379591a60,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_31dc2a4379591a60,leaves,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_31dc2a4379591a60,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_31dc2a4379591a60,sea salt,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_31dc2a4379591a60,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_320872fe3e510643,baby teeth,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_320872fe3e510643,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_320872fe3e510643,bird eggs,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_320872fe3e510643,cheetah,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_320872fe3e510643,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_320872fe3e510643,polar bears,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_320872fe3e510643,sea salt,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_320872fe3e510643,stars,vague,3,1,0,0,0,1,0,0,0,0,0,1,1
+P_32e15230071bd1b7,baby teeth,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_32e15230071bd1b7,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_32e15230071bd1b7,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_32e15230071bd1b7,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_32e15230071bd1b7,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_32e15230071bd1b7,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_32e15230071bd1b7,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_32e15230071bd1b7,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_36b1ae76166bd0bb,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_36b1ae76166bd0bb,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_36b1ae76166bd0bb,bird eggs,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_36b1ae76166bd0bb,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_36b1ae76166bd0bb,leaves,informative,5,1,0,0,0,1,0,0,0,0,0,1,1
+P_36b1ae76166bd0bb,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_36b1ae76166bd0bb,sea salt,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_36b1ae76166bd0bb,stars,vague,4,1,0,1,1,0,0,0,0,0,0,2,2
+P_37eec7d8db0ea467,baby teeth,informative,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_37eec7d8db0ea467,bats,vague,1,1,0,0,1,0,1,0,0,0,0,2,2
+P_37eec7d8db0ea467,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_37eec7d8db0ea467,cheetah,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_37eec7d8db0ea467,leaves,informative,4,1,0,1,0,0,0,0,1,0,0,2,2
+P_37eec7d8db0ea467,polar bears,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_37eec7d8db0ea467,sea salt,vague,3,1,0,0,2,0,0,0,0,0,0,2,2
+P_37eec7d8db0ea467,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3a745d8aa313f562,baby teeth,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_3a745d8aa313f562,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_3a745d8aa313f562,bird eggs,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_3a745d8aa313f562,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3a745d8aa313f562,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3a745d8aa313f562,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3a745d8aa313f562,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3a745d8aa313f562,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3a985f3578fc991e,baby teeth,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_3a985f3578fc991e,bats,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_3a985f3578fc991e,bird eggs,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_3a985f3578fc991e,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3a985f3578fc991e,leaves,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_3a985f3578fc991e,polar bears,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_3a985f3578fc991e,sea salt,vague,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_3a985f3578fc991e,stars,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_3ba40624646ad644,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ba40624646ad644,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ba40624646ad644,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ba40624646ad644,cheetah,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ba40624646ad644,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ba40624646ad644,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ba40624646ad644,sea salt,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ba40624646ad644,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ce6b33b6494282b,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ce6b33b6494282b,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ce6b33b6494282b,bird eggs,vague,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_3ce6b33b6494282b,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ce6b33b6494282b,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ce6b33b6494282b,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ce6b33b6494282b,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3ce6b33b6494282b,stars,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_3d4dae1ab8a83ad8,baby teeth,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_3d4dae1ab8a83ad8,bats,vague,1,1,0,0,0,1,0,0,0,0,0,1,1
+P_3d4dae1ab8a83ad8,bird eggs,vague,2,1,0,0,2,0,0,0,0,0,0,2,2
+P_3d4dae1ab8a83ad8,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3d4dae1ab8a83ad8,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3d4dae1ab8a83ad8,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3d4dae1ab8a83ad8,sea salt,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_3d4dae1ab8a83ad8,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3e906650b60d0175,baby teeth,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_3e906650b60d0175,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3e906650b60d0175,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3e906650b60d0175,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3e906650b60d0175,leaves,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_3e906650b60d0175,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3e906650b60d0175,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3e906650b60d0175,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3f85f240d4edc6ac,baby teeth,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_3f85f240d4edc6ac,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3f85f240d4edc6ac,bird eggs,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_3f85f240d4edc6ac,cheetah,vague,2,1,0,0,1,0,0,0,1,0,0,2,2
+P_3f85f240d4edc6ac,leaves,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_3f85f240d4edc6ac,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3f85f240d4edc6ac,sea salt,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_3f85f240d4edc6ac,stars,informative,3,1,0,0,0,0,0,0,1,0,0,1,1
+P_3fb25dd23c74e4d2,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3fb25dd23c74e4d2,bats,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_3fb25dd23c74e4d2,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3fb25dd23c74e4d2,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_3fb25dd23c74e4d2,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3fb25dd23c74e4d2,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_3fb25dd23c74e4d2,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_3fb25dd23c74e4d2,stars,informative,4,1,0,1,0,1,0,0,0,0,0,2,2
+P_405b6b6c768e2606,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_405b6b6c768e2606,bats,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_405b6b6c768e2606,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_405b6b6c768e2606,cheetah,vague,3,1,0,1,0,0,1,0,0,0,0,2,2
+P_405b6b6c768e2606,leaves,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_405b6b6c768e2606,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_405b6b6c768e2606,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_405b6b6c768e2606,stars,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_4096b92e6c8da5f1,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_4096b92e6c8da5f1,bats,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_4096b92e6c8da5f1,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_4096b92e6c8da5f1,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_4096b92e6c8da5f1,leaves,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_4096b92e6c8da5f1,polar bears,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_4096b92e6c8da5f1,sea salt,vague,2,1,0,0,1,0,1,0,0,0,0,2,2
+P_4096b92e6c8da5f1,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_40b1bd771b96c671,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_40b1bd771b96c671,bats,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_40b1bd771b96c671,bird eggs,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_40b1bd771b96c671,cheetah,vague,1,1,0,0,0,1,0,0,0,0,0,1,1
+P_40b1bd771b96c671,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_40b1bd771b96c671,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_40b1bd771b96c671,sea salt,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_40b1bd771b96c671,stars,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_4102a06864e62c7a,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_4102a06864e62c7a,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_4102a06864e62c7a,bird eggs,informative,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_4102a06864e62c7a,cheetah,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_4102a06864e62c7a,leaves,informative,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_4102a06864e62c7a,polar bears,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_4102a06864e62c7a,sea salt,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_4102a06864e62c7a,stars,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_415639c24f7a213d,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_415639c24f7a213d,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_415639c24f7a213d,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_415639c24f7a213d,cheetah,vague,3,1,0,0,0,0,1,0,0,0,0,1,1
+P_415639c24f7a213d,leaves,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_415639c24f7a213d,polar bears,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_415639c24f7a213d,sea salt,vague,3,1,0,0,0,0,1,0,0,0,0,1,1
+P_415639c24f7a213d,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_4389e7df9647dd6e,baby teeth,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_4389e7df9647dd6e,bats,vague,3,1,0,1,1,0,0,0,0,0,0,2,2
+P_4389e7df9647dd6e,bird eggs,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_4389e7df9647dd6e,cheetah,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_4389e7df9647dd6e,leaves,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_4389e7df9647dd6e,polar bears,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_4389e7df9647dd6e,sea salt,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_4389e7df9647dd6e,stars,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_482ccc19698010d5,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_482ccc19698010d5,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_482ccc19698010d5,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_482ccc19698010d5,cheetah,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_482ccc19698010d5,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_482ccc19698010d5,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_482ccc19698010d5,sea salt,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_482ccc19698010d5,stars,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_488e07c36adfb87b,baby teeth,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_488e07c36adfb87b,bats,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_488e07c36adfb87b,bird eggs,informative,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_488e07c36adfb87b,cheetah,informative,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_488e07c36adfb87b,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_488e07c36adfb87b,polar bears,vague,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_488e07c36adfb87b,sea salt,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_488e07c36adfb87b,stars,vague,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_48e6c19c473751fa,baby teeth,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_48e6c19c473751fa,bats,vague,2,1,0,2,0,0,0,0,0,0,0,2,2
+P_48e6c19c473751fa,bird eggs,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_48e6c19c473751fa,cheetah,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_48e6c19c473751fa,leaves,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_48e6c19c473751fa,polar bears,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_48e6c19c473751fa,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_48e6c19c473751fa,stars,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_4a14b480519d25db,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_4a14b480519d25db,bats,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_4a14b480519d25db,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_4a14b480519d25db,cheetah,vague,1,1,0,0,0,0,2,0,0,0,0,2,2
+P_4a14b480519d25db,leaves,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_4a14b480519d25db,polar bears,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_4a14b480519d25db,sea salt,informative,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_4a14b480519d25db,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_4ca005bd39bad3a0,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_4ca005bd39bad3a0,bats,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_4ca005bd39bad3a0,bird eggs,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_4ca005bd39bad3a0,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_4ca005bd39bad3a0,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_4ca005bd39bad3a0,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_4ca005bd39bad3a0,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_4ca005bd39bad3a0,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_4db66380eac62de7,baby teeth,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_4db66380eac62de7,bats,vague,1,1,0,0,1,0,1,0,0,0,0,2,2
+P_4db66380eac62de7,bird eggs,informative,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_4db66380eac62de7,cheetah,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_4db66380eac62de7,leaves,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_4db66380eac62de7,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_4db66380eac62de7,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_4db66380eac62de7,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_4f2a13081aeb39bf,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_4f2a13081aeb39bf,bats,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_4f2a13081aeb39bf,bird eggs,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_4f2a13081aeb39bf,cheetah,vague,1,1,0,0,1,0,1,0,0,0,0,2,2
+P_4f2a13081aeb39bf,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_4f2a13081aeb39bf,polar bears,informative,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_4f2a13081aeb39bf,sea salt,informative,5,1,0,0,0,0,1,0,0,0,0,1,1
+P_4f2a13081aeb39bf,stars,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_4fcc9b45b53febeb,baby teeth,vague,4,1,0,0,1,0,0,0,0,0,0,1,1
+P_4fcc9b45b53febeb,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_4fcc9b45b53febeb,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_4fcc9b45b53febeb,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_4fcc9b45b53febeb,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_4fcc9b45b53febeb,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_4fcc9b45b53febeb,sea salt,vague,3,1,0,1,1,0,0,0,0,0,0,2,2
+P_4fcc9b45b53febeb,stars,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_50cba825d4cb8fdd,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_50cba825d4cb8fdd,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_50cba825d4cb8fdd,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_50cba825d4cb8fdd,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_50cba825d4cb8fdd,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_50cba825d4cb8fdd,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_50cba825d4cb8fdd,sea salt,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_50cba825d4cb8fdd,stars,vague,3,1,0,1,0,0,0,0,1,0,0,2,2
+P_5193d4769ebaf570,baby teeth,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_5193d4769ebaf570,bats,vague,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_5193d4769ebaf570,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5193d4769ebaf570,cheetah,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_5193d4769ebaf570,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5193d4769ebaf570,polar bears,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_5193d4769ebaf570,sea salt,vague,3,1,0,0,2,0,0,0,0,0,0,2,2
+P_5193d4769ebaf570,stars,vague,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_51c8be9cef2c44ae,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_51c8be9cef2c44ae,bats,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_51c8be9cef2c44ae,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_51c8be9cef2c44ae,cheetah,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_51c8be9cef2c44ae,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_51c8be9cef2c44ae,polar bears,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_51c8be9cef2c44ae,sea salt,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_51c8be9cef2c44ae,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_523e40d2a333a2ef,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_523e40d2a333a2ef,bats,vague,4,1,0,1,1,0,0,0,0,0,0,2,2
+P_523e40d2a333a2ef,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_523e40d2a333a2ef,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_523e40d2a333a2ef,leaves,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_523e40d2a333a2ef,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_523e40d2a333a2ef,sea salt,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_523e40d2a333a2ef,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_53fcc06458a37593,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_53fcc06458a37593,bats,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_53fcc06458a37593,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_53fcc06458a37593,cheetah,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_53fcc06458a37593,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_53fcc06458a37593,polar bears,vague,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_53fcc06458a37593,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_53fcc06458a37593,stars,vague,2,1,0,2,0,0,0,0,0,0,0,2,2
+P_55bc099a2f80f562,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_55bc099a2f80f562,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_55bc099a2f80f562,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_55bc099a2f80f562,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_55bc099a2f80f562,leaves,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_55bc099a2f80f562,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_55bc099a2f80f562,sea salt,vague,3,1,0,1,1,0,0,0,0,0,0,2,2
+P_55bc099a2f80f562,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_560a6a1bc22d833e,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_560a6a1bc22d833e,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_560a6a1bc22d833e,bird eggs,vague,5,1,0,0,0,0,0,0,2,0,0,2,2
+P_560a6a1bc22d833e,cheetah,informative,5,1,0,2,0,0,0,0,0,0,0,2,2
+P_560a6a1bc22d833e,leaves,vague,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_560a6a1bc22d833e,polar bears,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_560a6a1bc22d833e,sea salt,vague,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_560a6a1bc22d833e,stars,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5760b0c447c13e0e,baby teeth,vague,2,1,0,0,2,0,0,0,0,0,0,2,2
+P_5760b0c447c13e0e,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5760b0c447c13e0e,bird eggs,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_5760b0c447c13e0e,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5760b0c447c13e0e,leaves,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_5760b0c447c13e0e,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5760b0c447c13e0e,sea salt,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_5760b0c447c13e0e,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_5933d5e3fc257dab,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_5933d5e3fc257dab,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5933d5e3fc257dab,bird eggs,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_5933d5e3fc257dab,cheetah,informative,5,1,0,1,0,1,0,0,0,0,0,2,2
+P_5933d5e3fc257dab,leaves,vague,2,1,0,0,2,0,0,0,0,0,0,2,2
+P_5933d5e3fc257dab,polar bears,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_5933d5e3fc257dab,sea salt,vague,2,1,0,1,1,0,0,0,0,0,0,2,2
+P_5933d5e3fc257dab,stars,informative,4,1,0,1,0,1,0,0,0,0,0,2,2
+P_5a2b6a25c95a1b56,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_5a2b6a25c95a1b56,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5a2b6a25c95a1b56,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_5a2b6a25c95a1b56,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_5a2b6a25c95a1b56,leaves,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_5a2b6a25c95a1b56,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5a2b6a25c95a1b56,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_5a2b6a25c95a1b56,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5a5422939b12084a,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5a5422939b12084a,bats,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_5a5422939b12084a,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5a5422939b12084a,cheetah,vague,1,1,0,2,0,0,0,0,0,0,0,2,2
+P_5a5422939b12084a,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5a5422939b12084a,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5a5422939b12084a,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5a5422939b12084a,stars,informative,5,1,0,2,0,0,0,0,0,0,0,2,2
+P_5be34cc702c7fb18,baby teeth,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_5be34cc702c7fb18,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_5be34cc702c7fb18,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5be34cc702c7fb18,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_5be34cc702c7fb18,leaves,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_5be34cc702c7fb18,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_5be34cc702c7fb18,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_5be34cc702c7fb18,stars,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_5e0406af692d4778,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e0406af692d4778,bats,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e0406af692d4778,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e0406af692d4778,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e0406af692d4778,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e0406af692d4778,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e0406af692d4778,sea salt,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e0406af692d4778,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e600869745053be,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e600869745053be,bats,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_5e600869745053be,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e600869745053be,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e600869745053be,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e600869745053be,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e600869745053be,sea salt,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_5e600869745053be,stars,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_5eeb30ee3ca8cf35,baby teeth,vague,2,1,0,1,0,1,0,0,0,0,0,2,2
+P_5eeb30ee3ca8cf35,bats,informative,4,1,0,0,0,1,0,0,0,0,0,1,1
+P_5eeb30ee3ca8cf35,bird eggs,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_5eeb30ee3ca8cf35,cheetah,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_5eeb30ee3ca8cf35,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5eeb30ee3ca8cf35,polar bears,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_5eeb30ee3ca8cf35,sea salt,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_5eeb30ee3ca8cf35,stars,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5fa160fdeb3e4e83,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_5fa160fdeb3e4e83,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5fa160fdeb3e4e83,bird eggs,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_5fa160fdeb3e4e83,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_5fa160fdeb3e4e83,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_5fa160fdeb3e4e83,polar bears,informative,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_5fa160fdeb3e4e83,sea salt,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_5fa160fdeb3e4e83,stars,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_612723937665ec6e,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_612723937665ec6e,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_612723937665ec6e,bird eggs,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_612723937665ec6e,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_612723937665ec6e,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_612723937665ec6e,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_612723937665ec6e,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_612723937665ec6e,stars,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_6151b86b96d87e41,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6151b86b96d87e41,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6151b86b96d87e41,bird eggs,vague,3,1,0,1,0,0,1,0,0,0,0,2,2
+P_6151b86b96d87e41,cheetah,informative,4,1,0,1,0,0,0,0,1,0,0,2,2
+P_6151b86b96d87e41,leaves,informative,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_6151b86b96d87e41,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6151b86b96d87e41,sea salt,vague,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_6151b86b96d87e41,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_623202e8ac9e4dcf,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_623202e8ac9e4dcf,bats,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_623202e8ac9e4dcf,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_623202e8ac9e4dcf,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_623202e8ac9e4dcf,leaves,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_623202e8ac9e4dcf,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_623202e8ac9e4dcf,sea salt,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_623202e8ac9e4dcf,stars,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_62a2c61bbdf7f916,baby teeth,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_62a2c61bbdf7f916,bats,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_62a2c61bbdf7f916,bird eggs,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_62a2c61bbdf7f916,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_62a2c61bbdf7f916,leaves,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_62a2c61bbdf7f916,polar bears,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_62a2c61bbdf7f916,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_62a2c61bbdf7f916,stars,vague,1,1,0,0,2,0,0,0,0,0,0,2,2
+P_62c4ce0713763d2c,baby teeth,vague,3,1,0,1,1,0,0,0,0,0,0,2,2
+P_62c4ce0713763d2c,bats,informative,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_62c4ce0713763d2c,bird eggs,vague,5,1,0,0,2,0,0,0,0,0,0,2,2
+P_62c4ce0713763d2c,cheetah,informative,5,1,0,2,0,0,0,0,0,0,0,2,2
+P_62c4ce0713763d2c,leaves,vague,4,1,0,3,0,0,0,0,0,0,0,3,3
+P_62c4ce0713763d2c,polar bears,informative,5,1,0,1,0,0,0,0,1,0,0,2,2
+P_62c4ce0713763d2c,sea salt,vague,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_62c4ce0713763d2c,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_639a9ca9fd71ae21,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_639a9ca9fd71ae21,bats,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_639a9ca9fd71ae21,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_639a9ca9fd71ae21,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_639a9ca9fd71ae21,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_639a9ca9fd71ae21,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_639a9ca9fd71ae21,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_639a9ca9fd71ae21,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_63cc09101aacc05f,baby teeth,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_63cc09101aacc05f,bats,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_63cc09101aacc05f,bird eggs,vague,3,1,0,0,0,2,0,0,0,0,0,2,2
+P_63cc09101aacc05f,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_63cc09101aacc05f,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_63cc09101aacc05f,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_63cc09101aacc05f,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_63cc09101aacc05f,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_64d577184834c121,baby teeth,informative,4,1,0,1,0,0,0,0,1,0,0,2,2
+P_64d577184834c121,bats,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_64d577184834c121,bird eggs,informative,5,1,0,0,0,0,0,0,0,0,2,2,2
+P_64d577184834c121,cheetah,vague,4,1,0,1,1,0,0,0,0,0,0,2,2
+P_64d577184834c121,leaves,vague,5,1,1,1,0,0,0,0,0,0,0,2,2
+P_64d577184834c121,polar bears,vague,5,1,0,1,0,0,0,0,1,0,0,2,2
+P_64d577184834c121,sea salt,informative,4,1,0,0,1,0,0,0,0,0,0,1,1
+P_64d577184834c121,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_64d8f1114cc92915,baby teeth,vague,5,1,0,0,1,0,1,0,0,0,0,2,2
+P_64d8f1114cc92915,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_64d8f1114cc92915,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_64d8f1114cc92915,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_64d8f1114cc92915,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_64d8f1114cc92915,polar bears,vague,1,1,0,0,1,0,1,0,0,0,0,2,2
+P_64d8f1114cc92915,sea salt,vague,5,1,0,0,1,0,1,0,0,0,0,2,2
+P_64d8f1114cc92915,stars,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_663db2c967c5c224,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_663db2c967c5c224,bats,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_663db2c967c5c224,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_663db2c967c5c224,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_663db2c967c5c224,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_663db2c967c5c224,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_663db2c967c5c224,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_663db2c967c5c224,stars,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_66bece7d5daec24c,baby teeth,informative,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_66bece7d5daec24c,bats,vague,1,1,0,0,0,0,2,0,0,0,0,2,2
+P_66bece7d5daec24c,bird eggs,vague,1,1,0,0,0,0,2,0,0,0,0,2,2
+P_66bece7d5daec24c,cheetah,vague,2,1,1,0,0,0,1,0,0,0,0,2,2
+P_66bece7d5daec24c,leaves,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_66bece7d5daec24c,polar bears,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_66bece7d5daec24c,sea salt,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_66bece7d5daec24c,stars,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_66e539e271bfc086,baby teeth,vague,3,1,0,0,0,0,0,0,2,0,0,2,2
+P_66e539e271bfc086,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_66e539e271bfc086,bird eggs,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_66e539e271bfc086,cheetah,informative,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_66e539e271bfc086,leaves,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_66e539e271bfc086,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_66e539e271bfc086,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_66e539e271bfc086,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_68280b6fc688572f,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_68280b6fc688572f,bats,informative,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_68280b6fc688572f,bird eggs,vague,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_68280b6fc688572f,cheetah,informative,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_68280b6fc688572f,leaves,informative,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_68280b6fc688572f,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_68280b6fc688572f,sea salt,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_68280b6fc688572f,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_688c63775ab3f7fd,baby teeth,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_688c63775ab3f7fd,bats,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_688c63775ab3f7fd,bird eggs,vague,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_688c63775ab3f7fd,cheetah,vague,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_688c63775ab3f7fd,leaves,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_688c63775ab3f7fd,polar bears,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_688c63775ab3f7fd,sea salt,informative,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_688c63775ab3f7fd,stars,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_68d237bc54b687f1,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_68d237bc54b687f1,bats,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_68d237bc54b687f1,bird eggs,vague,4,1,0,1,0,0,0,0,1,0,0,2,2
+P_68d237bc54b687f1,cheetah,vague,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_68d237bc54b687f1,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_68d237bc54b687f1,polar bears,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_68d237bc54b687f1,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_68d237bc54b687f1,stars,informative,5,1,0,0,0,0,0,0,2,0,0,2,2
+P_696e9315caa90f1b,baby teeth,informative,3,1,0,1,0,1,0,0,0,0,0,2,2
+P_696e9315caa90f1b,bats,informative,4,1,0,0,1,0,0,0,0,0,0,1,1
+P_696e9315caa90f1b,bird eggs,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_696e9315caa90f1b,cheetah,vague,2,1,0,2,0,0,0,0,0,0,0,2,2
+P_696e9315caa90f1b,leaves,informative,4,1,0,1,1,0,0,0,0,0,0,2,2
+P_696e9315caa90f1b,polar bears,vague,3,1,0,1,0,1,0,0,0,0,0,2,2
+P_696e9315caa90f1b,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_696e9315caa90f1b,stars,vague,2,1,0,0,0,0,0,0,1,0,0,1,1
+P_6980b13d71b82a7e,baby teeth,vague,3,1,0,0,2,0,0,0,0,0,0,2,2
+P_6980b13d71b82a7e,bats,vague,1,1,0,0,2,0,0,0,0,0,0,2,2
+P_6980b13d71b82a7e,bird eggs,informative,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_6980b13d71b82a7e,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6980b13d71b82a7e,leaves,vague,3,1,0,0,2,0,0,0,0,0,0,2,2
+P_6980b13d71b82a7e,polar bears,vague,5,1,0,1,0,1,0,0,0,0,0,2,2
+P_6980b13d71b82a7e,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6980b13d71b82a7e,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6b2138eee698d50e,baby teeth,informative,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_6b2138eee698d50e,bats,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6b2138eee698d50e,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6b2138eee698d50e,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6b2138eee698d50e,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_6b2138eee698d50e,polar bears,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_6b2138eee698d50e,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6b2138eee698d50e,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6b4a0347c32f5161,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6b4a0347c32f5161,bats,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_6b4a0347c32f5161,bird eggs,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_6b4a0347c32f5161,cheetah,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_6b4a0347c32f5161,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6b4a0347c32f5161,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6b4a0347c32f5161,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6b4a0347c32f5161,stars,vague,3,1,0,0,0,0,1,0,0,0,0,1,1
+P_6c525fcffcbf9d02,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_6c525fcffcbf9d02,bats,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6c525fcffcbf9d02,bird eggs,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_6c525fcffcbf9d02,cheetah,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6c525fcffcbf9d02,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6c525fcffcbf9d02,polar bears,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_6c525fcffcbf9d02,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6c525fcffcbf9d02,stars,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_6d11c4ae9c988289,baby teeth,informative,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_6d11c4ae9c988289,bats,vague,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_6d11c4ae9c988289,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6d11c4ae9c988289,cheetah,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6d11c4ae9c988289,leaves,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_6d11c4ae9c988289,polar bears,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_6d11c4ae9c988289,sea salt,vague,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_6d11c4ae9c988289,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6e00fa74308694dc,baby teeth,informative,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_6e00fa74308694dc,bats,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_6e00fa74308694dc,bird eggs,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_6e00fa74308694dc,cheetah,informative,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_6e00fa74308694dc,leaves,vague,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_6e00fa74308694dc,polar bears,vague,2,1,0,1,0,0,0,0,0,0,1,2,2
+P_6e00fa74308694dc,sea salt,informative,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_6e00fa74308694dc,stars,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6e19d2c5e2ec18bb,baby teeth,vague,1,1,0,0,0,1,0,0,0,0,0,1,1
+P_6e19d2c5e2ec18bb,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6e19d2c5e2ec18bb,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6e19d2c5e2ec18bb,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_6e19d2c5e2ec18bb,leaves,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_6e19d2c5e2ec18bb,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6e19d2c5e2ec18bb,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6e19d2c5e2ec18bb,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_6ee19d552161c1a5,baby teeth,informative,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_6ee19d552161c1a5,bats,informative,3,1,0,0,0,0,0,0,1,0,0,1,1
+P_6ee19d552161c1a5,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6ee19d552161c1a5,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_6ee19d552161c1a5,leaves,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_6ee19d552161c1a5,polar bears,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_6ee19d552161c1a5,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_6ee19d552161c1a5,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f0f88abfa976907,baby teeth,informative,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_6f0f88abfa976907,bats,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_6f0f88abfa976907,bird eggs,vague,1,1,0,0,2,0,0,0,0,0,0,2,2
+P_6f0f88abfa976907,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f0f88abfa976907,leaves,vague,3,1,0,0,0,1,0,0,0,0,0,1,1
+P_6f0f88abfa976907,polar bears,vague,4,1,0,0,0,0,1,0,1,0,0,2,2
+P_6f0f88abfa976907,sea salt,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_6f0f88abfa976907,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f3d45c560ad320a,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f3d45c560ad320a,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f3d45c560ad320a,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f3d45c560ad320a,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f3d45c560ad320a,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f3d45c560ad320a,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f3d45c560ad320a,sea salt,informative,3,1,0,0,0,0,1,0,0,0,0,1,1
+P_6f3d45c560ad320a,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f63893503a00f1f,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f63893503a00f1f,bats,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_6f63893503a00f1f,bird eggs,vague,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_6f63893503a00f1f,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f63893503a00f1f,leaves,vague,3,1,0,0,0,0,0,0,1,0,0,1,1
+P_6f63893503a00f1f,polar bears,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f63893503a00f1f,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f63893503a00f1f,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f71b5568aff4a24,baby teeth,vague,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_6f71b5568aff4a24,bats,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f71b5568aff4a24,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f71b5568aff4a24,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f71b5568aff4a24,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f71b5568aff4a24,polar bears,vague,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_6f71b5568aff4a24,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6f71b5568aff4a24,stars,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fb262130c564216,baby teeth,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fb262130c564216,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fb262130c564216,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fb262130c564216,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fb262130c564216,leaves,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_6fb262130c564216,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fb262130c564216,sea salt,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_6fb262130c564216,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fffa5c7475dcaef,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fffa5c7475dcaef,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fffa5c7475dcaef,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fffa5c7475dcaef,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fffa5c7475dcaef,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fffa5c7475dcaef,polar bears,vague,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_6fffa5c7475dcaef,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_6fffa5c7475dcaef,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_73bc744cbe22b66a,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_73bc744cbe22b66a,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_73bc744cbe22b66a,bird eggs,vague,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_73bc744cbe22b66a,cheetah,informative,5,1,0,0,0,0,0,0,2,0,0,2,2
+P_73bc744cbe22b66a,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_73bc744cbe22b66a,polar bears,informative,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_73bc744cbe22b66a,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_73bc744cbe22b66a,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_755106a82b9567ca,baby teeth,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_755106a82b9567ca,bats,vague,1,1,0,0,1,0,1,0,0,0,0,2,2
+P_755106a82b9567ca,bird eggs,informative,3,1,0,0,0,0,0,0,2,0,0,2,2
+P_755106a82b9567ca,cheetah,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_755106a82b9567ca,leaves,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_755106a82b9567ca,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_755106a82b9567ca,sea salt,vague,3,1,0,0,1,0,0,0,1,0,0,2,2
+P_755106a82b9567ca,stars,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_759776f02143fb16,baby teeth,informative,5,1,0,1,1,0,0,0,0,0,0,2,2
+P_759776f02143fb16,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_759776f02143fb16,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_759776f02143fb16,cheetah,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_759776f02143fb16,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_759776f02143fb16,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_759776f02143fb16,sea salt,vague,3,1,0,1,1,0,0,0,0,0,0,2,2
+P_759776f02143fb16,stars,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_75d975f097f2469d,baby teeth,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_75d975f097f2469d,bats,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_75d975f097f2469d,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_75d975f097f2469d,cheetah,vague,1,1,0,1,1,0,0,0,0,0,0,2,2
+P_75d975f097f2469d,leaves,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_75d975f097f2469d,polar bears,informative,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_75d975f097f2469d,sea salt,vague,3,1,0,1,0,0,1,0,0,0,0,2,2
+P_75d975f097f2469d,stars,informative,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_75e6a9cdb1c45b16,baby teeth,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_75e6a9cdb1c45b16,bats,informative,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_75e6a9cdb1c45b16,bird eggs,vague,4,1,0,1,0,0,0,0,1,0,0,2,2
+P_75e6a9cdb1c45b16,cheetah,informative,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_75e6a9cdb1c45b16,leaves,informative,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_75e6a9cdb1c45b16,polar bears,informative,4,1,0,1,0,1,0,0,0,0,0,2,2
+P_75e6a9cdb1c45b16,sea salt,vague,2,1,0,0,1,0,0,0,1,0,0,2,2
+P_75e6a9cdb1c45b16,stars,vague,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_76eefde5524fcb09,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_76eefde5524fcb09,bats,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_76eefde5524fcb09,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_76eefde5524fcb09,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_76eefde5524fcb09,leaves,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_76eefde5524fcb09,polar bears,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_76eefde5524fcb09,sea salt,informative,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_76eefde5524fcb09,stars,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_777b9c51d2de81eb,baby teeth,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_777b9c51d2de81eb,bats,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_777b9c51d2de81eb,bird eggs,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_777b9c51d2de81eb,cheetah,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_777b9c51d2de81eb,leaves,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_777b9c51d2de81eb,polar bears,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_777b9c51d2de81eb,sea salt,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_777b9c51d2de81eb,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_78dc5fec7b34fbd4,baby teeth,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_78dc5fec7b34fbd4,bats,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_78dc5fec7b34fbd4,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_78dc5fec7b34fbd4,cheetah,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_78dc5fec7b34fbd4,leaves,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_78dc5fec7b34fbd4,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_78dc5fec7b34fbd4,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_78dc5fec7b34fbd4,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_78e276e785e6ce54,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_78e276e785e6ce54,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_78e276e785e6ce54,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_78e276e785e6ce54,cheetah,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_78e276e785e6ce54,leaves,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_78e276e785e6ce54,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_78e276e785e6ce54,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_78e276e785e6ce54,stars,informative,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_7957a8b4bb907070,baby teeth,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_7957a8b4bb907070,bats,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_7957a8b4bb907070,bird eggs,vague,1,1,0,1,1,0,0,0,0,0,0,2,2
+P_7957a8b4bb907070,cheetah,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_7957a8b4bb907070,leaves,vague,1,1,0,2,0,0,0,0,0,0,0,2,2
+P_7957a8b4bb907070,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7957a8b4bb907070,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7957a8b4bb907070,stars,vague,1,1,0,0,1,0,1,0,0,0,0,2,2
+P_797731419a93ee0b,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_797731419a93ee0b,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_797731419a93ee0b,bird eggs,vague,3,1,0,0,1,0,1,0,0,0,0,2,2
+P_797731419a93ee0b,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_797731419a93ee0b,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_797731419a93ee0b,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_797731419a93ee0b,sea salt,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_797731419a93ee0b,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7a1c2dd97cd8ae25,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_7a1c2dd97cd8ae25,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7a1c2dd97cd8ae25,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7a1c2dd97cd8ae25,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7a1c2dd97cd8ae25,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7a1c2dd97cd8ae25,polar bears,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_7a1c2dd97cd8ae25,sea salt,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7a1c2dd97cd8ae25,stars,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_7b666e44f874d9ca,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7b666e44f874d9ca,bats,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_7b666e44f874d9ca,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7b666e44f874d9ca,cheetah,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7b666e44f874d9ca,leaves,informative,5,1,0,2,0,0,0,0,0,0,0,2,2
+P_7b666e44f874d9ca,polar bears,vague,5,1,0,0,0,0,0,0,2,0,0,2,2
+P_7b666e44f874d9ca,sea salt,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7b666e44f874d9ca,stars,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_7c419f558d4cfd25,baby teeth,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_7c419f558d4cfd25,bats,vague,1,1,0,1,1,0,0,0,0,0,0,2,2
+P_7c419f558d4cfd25,bird eggs,informative,4,1,0,0,0,2,0,0,0,0,0,2,2
+P_7c419f558d4cfd25,cheetah,vague,3,1,0,0,0,2,0,0,0,0,0,2,2
+P_7c419f558d4cfd25,leaves,informative,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_7c419f558d4cfd25,polar bears,vague,5,1,0,0,0,1,0,0,0,0,0,1,1
+P_7c419f558d4cfd25,sea salt,vague,1,1,0,1,1,0,0,0,0,0,0,2,2
+P_7c419f558d4cfd25,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7c782c35abcc02fe,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7c782c35abcc02fe,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7c782c35abcc02fe,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7c782c35abcc02fe,cheetah,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7c782c35abcc02fe,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7c782c35abcc02fe,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7c782c35abcc02fe,sea salt,vague,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_7c782c35abcc02fe,stars,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7d3c9d6a8b61b792,baby teeth,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_7d3c9d6a8b61b792,bats,vague,1,1,0,1,1,0,0,0,0,0,0,2,2
+P_7d3c9d6a8b61b792,bird eggs,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_7d3c9d6a8b61b792,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_7d3c9d6a8b61b792,leaves,informative,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_7d3c9d6a8b61b792,polar bears,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_7d3c9d6a8b61b792,sea salt,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_7d3c9d6a8b61b792,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_7d76c71a6ec1b711,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7d76c71a6ec1b711,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7d76c71a6ec1b711,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7d76c71a6ec1b711,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7d76c71a6ec1b711,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7d76c71a6ec1b711,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7d76c71a6ec1b711,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_7d76c71a6ec1b711,stars,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_7d7c52ec41abc935,baby teeth,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_7d7c52ec41abc935,bats,vague,4,1,0,1,1,0,0,0,0,0,0,2,2
+P_7d7c52ec41abc935,bird eggs,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_7d7c52ec41abc935,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7d7c52ec41abc935,leaves,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7d7c52ec41abc935,polar bears,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_7d7c52ec41abc935,sea salt,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_7d7c52ec41abc935,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_7db2aea5c942393a,baby teeth,vague,4,1,1,0,0,0,0,0,0,0,0,1,1
+P_7db2aea5c942393a,bats,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7db2aea5c942393a,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7db2aea5c942393a,cheetah,vague,4,1,1,0,0,0,0,0,0,0,0,1,1
+P_7db2aea5c942393a,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7db2aea5c942393a,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7db2aea5c942393a,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7db2aea5c942393a,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_7f11efb155e7bc6c,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7f11efb155e7bc6c,bats,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_7f11efb155e7bc6c,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_7f11efb155e7bc6c,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_7f11efb155e7bc6c,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_7f11efb155e7bc6c,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7f11efb155e7bc6c,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_7f11efb155e7bc6c,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7ff4d61a5be6b5c9,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_7ff4d61a5be6b5c9,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7ff4d61a5be6b5c9,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_7ff4d61a5be6b5c9,cheetah,vague,3,1,0,0,0,0,0,0,1,0,0,1,1
+P_7ff4d61a5be6b5c9,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_7ff4d61a5be6b5c9,polar bears,informative,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_7ff4d61a5be6b5c9,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_7ff4d61a5be6b5c9,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_8001c16da0be5a89,baby teeth,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_8001c16da0be5a89,bats,informative,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_8001c16da0be5a89,bird eggs,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_8001c16da0be5a89,cheetah,informative,3,1,0,0,0,0,0,0,2,0,0,2,2
+P_8001c16da0be5a89,leaves,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_8001c16da0be5a89,polar bears,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_8001c16da0be5a89,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_8001c16da0be5a89,stars,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_801d894cc595d971,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_801d894cc595d971,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_801d894cc595d971,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_801d894cc595d971,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_801d894cc595d971,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_801d894cc595d971,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_801d894cc595d971,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_801d894cc595d971,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_80721261ad4cc0fb,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_80721261ad4cc0fb,bats,vague,2,1,0,1,1,0,0,0,0,0,0,2,2
+P_80721261ad4cc0fb,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_80721261ad4cc0fb,cheetah,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_80721261ad4cc0fb,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_80721261ad4cc0fb,polar bears,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_80721261ad4cc0fb,sea salt,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_80721261ad4cc0fb,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_8207fa4ee46bbb1b,baby teeth,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_8207fa4ee46bbb1b,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_8207fa4ee46bbb1b,bird eggs,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_8207fa4ee46bbb1b,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_8207fa4ee46bbb1b,leaves,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_8207fa4ee46bbb1b,polar bears,informative,5,1,0,0,0,1,0,0,1,0,0,2,2
+P_8207fa4ee46bbb1b,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_8207fa4ee46bbb1b,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_82296e4afd153f4e,baby teeth,vague,2,1,0,1,0,0,1,0,0,0,0,2,2
+P_82296e4afd153f4e,bats,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_82296e4afd153f4e,bird eggs,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_82296e4afd153f4e,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_82296e4afd153f4e,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_82296e4afd153f4e,polar bears,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_82296e4afd153f4e,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_82296e4afd153f4e,stars,informative,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_856e53fd329d3aec,baby teeth,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_856e53fd329d3aec,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_856e53fd329d3aec,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_856e53fd329d3aec,cheetah,vague,3,1,0,1,0,0,1,0,0,0,0,2,2
+P_856e53fd329d3aec,leaves,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_856e53fd329d3aec,polar bears,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_856e53fd329d3aec,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_856e53fd329d3aec,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_85ca614b8aba5226,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_85ca614b8aba5226,bats,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_85ca614b8aba5226,bird eggs,vague,1,1,0,0,1,0,1,0,0,0,0,2,2
+P_85ca614b8aba5226,cheetah,vague,3,1,0,0,1,1,0,0,0,0,0,2,2
+P_85ca614b8aba5226,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_85ca614b8aba5226,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_85ca614b8aba5226,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_85ca614b8aba5226,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_860c8407590f59ad,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_860c8407590f59ad,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_860c8407590f59ad,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_860c8407590f59ad,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_860c8407590f59ad,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_860c8407590f59ad,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_860c8407590f59ad,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_860c8407590f59ad,stars,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_88ea3343e929a5de,baby teeth,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_88ea3343e929a5de,bats,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_88ea3343e929a5de,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_88ea3343e929a5de,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_88ea3343e929a5de,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_88ea3343e929a5de,polar bears,vague,4,1,0,0,1,0,0,0,0,0,1,2,2
+P_88ea3343e929a5de,sea salt,vague,2,1,0,1,1,0,0,0,0,0,0,2,2
+P_88ea3343e929a5de,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_8a0ed8273b8137d2,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_8a0ed8273b8137d2,bats,vague,1,1,0,2,0,0,0,0,0,0,0,2,2
+P_8a0ed8273b8137d2,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_8a0ed8273b8137d2,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_8a0ed8273b8137d2,leaves,vague,1,1,0,1,0,1,0,0,0,0,0,2,2
+P_8a0ed8273b8137d2,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_8a0ed8273b8137d2,sea salt,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_8a0ed8273b8137d2,stars,vague,2,1,0,0,0,0,2,0,0,0,0,2,2
+P_8bfd9c7cb0b01a99,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_8bfd9c7cb0b01a99,bats,informative,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_8bfd9c7cb0b01a99,bird eggs,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_8bfd9c7cb0b01a99,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_8bfd9c7cb0b01a99,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_8bfd9c7cb0b01a99,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_8bfd9c7cb0b01a99,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_8bfd9c7cb0b01a99,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_8c337aa91b7e1689,baby teeth,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_8c337aa91b7e1689,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_8c337aa91b7e1689,bird eggs,vague,4,1,0,0,0,1,0,0,0,0,0,1,1
+P_8c337aa91b7e1689,cheetah,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_8c337aa91b7e1689,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_8c337aa91b7e1689,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_8c337aa91b7e1689,sea salt,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_8c337aa91b7e1689,stars,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_8cdc868250a466e5,baby teeth,informative,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_8cdc868250a466e5,bats,vague,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_8cdc868250a466e5,bird eggs,vague,1,1,0,0,1,0,1,0,0,0,0,2,2
+P_8cdc868250a466e5,cheetah,informative,1,1,0,2,0,0,0,0,0,0,0,2,2
+P_8cdc868250a466e5,leaves,vague,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_8cdc868250a466e5,polar bears,informative,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_8cdc868250a466e5,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_8cdc868250a466e5,stars,vague,4,1,0,0,2,0,0,0,0,0,0,2,2
+P_911b5273ff2e0b98,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_911b5273ff2e0b98,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_911b5273ff2e0b98,bird eggs,informative,4,1,0,0,0,0,0,0,0,0,1,1,1
+P_911b5273ff2e0b98,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_911b5273ff2e0b98,leaves,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_911b5273ff2e0b98,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_911b5273ff2e0b98,sea salt,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_911b5273ff2e0b98,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_91b62f19b50baf06,baby teeth,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_91b62f19b50baf06,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_91b62f19b50baf06,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_91b62f19b50baf06,cheetah,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_91b62f19b50baf06,leaves,vague,5,1,0,2,0,0,0,0,0,0,0,2,2
+P_91b62f19b50baf06,polar bears,vague,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_91b62f19b50baf06,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_91b62f19b50baf06,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_91c742fd67c61790,baby teeth,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_91c742fd67c61790,bats,vague,5,1,0,0,0,0,0,0,2,0,0,2,2
+P_91c742fd67c61790,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_91c742fd67c61790,cheetah,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_91c742fd67c61790,leaves,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_91c742fd67c61790,polar bears,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_91c742fd67c61790,sea salt,vague,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_91c742fd67c61790,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_9233962d920cb41f,baby teeth,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_9233962d920cb41f,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9233962d920cb41f,bird eggs,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_9233962d920cb41f,cheetah,vague,3,1,0,1,0,0,1,0,0,0,0,2,2
+P_9233962d920cb41f,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9233962d920cb41f,polar bears,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_9233962d920cb41f,sea salt,informative,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_9233962d920cb41f,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_92551ce5646115b7,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_92551ce5646115b7,bats,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_92551ce5646115b7,bird eggs,vague,2,1,0,0,2,0,0,0,0,0,0,2,2
+P_92551ce5646115b7,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_92551ce5646115b7,leaves,informative,3,1,0,0,0,1,0,0,0,0,0,1,1
+P_92551ce5646115b7,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_92551ce5646115b7,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_92551ce5646115b7,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_92729b93820309de,baby teeth,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_92729b93820309de,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_92729b93820309de,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_92729b93820309de,cheetah,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_92729b93820309de,leaves,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_92729b93820309de,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_92729b93820309de,sea salt,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_92729b93820309de,stars,vague,5,1,0,0,0,0,0,0,2,0,0,2,2
+P_928b9a7de132844a,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_928b9a7de132844a,bats,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_928b9a7de132844a,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_928b9a7de132844a,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_928b9a7de132844a,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_928b9a7de132844a,polar bears,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_928b9a7de132844a,sea salt,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_928b9a7de132844a,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_93548b73b71a13c4,baby teeth,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_93548b73b71a13c4,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_93548b73b71a13c4,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_93548b73b71a13c4,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_93548b73b71a13c4,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_93548b73b71a13c4,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_93548b73b71a13c4,sea salt,informative,5,1,0,0,0,1,0,0,0,0,0,1,1
+P_93548b73b71a13c4,stars,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_938590e1aba53153,baby teeth,vague,1,1,0,1,1,0,0,0,0,0,0,2,2
+P_938590e1aba53153,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_938590e1aba53153,bird eggs,vague,1,1,0,0,2,0,0,0,0,0,0,2,2
+P_938590e1aba53153,cheetah,vague,1,1,0,1,1,0,0,0,0,0,0,2,2
+P_938590e1aba53153,leaves,informative,3,1,0,1,0,1,0,0,0,0,0,2,2
+P_938590e1aba53153,polar bears,vague,4,1,0,0,0,1,0,0,0,0,0,1,1
+P_938590e1aba53153,sea salt,informative,3,1,0,0,0,2,0,0,0,0,0,2,2
+P_938590e1aba53153,stars,informative,4,1,0,0,0,2,0,0,0,0,0,2,2
+P_93f9c3a86eed768c,baby teeth,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_93f9c3a86eed768c,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_93f9c3a86eed768c,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_93f9c3a86eed768c,cheetah,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_93f9c3a86eed768c,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_93f9c3a86eed768c,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_93f9c3a86eed768c,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_93f9c3a86eed768c,stars,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_94473840c3dd086d,baby teeth,informative,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_94473840c3dd086d,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_94473840c3dd086d,bird eggs,vague,1,1,0,0,0,1,0,0,0,0,0,1,1
+P_94473840c3dd086d,cheetah,vague,1,1,0,0,1,1,0,0,0,0,0,2,2
+P_94473840c3dd086d,leaves,informative,5,1,0,1,0,1,0,0,0,0,0,2,2
+P_94473840c3dd086d,polar bears,vague,2,1,0,2,0,0,0,0,0,0,0,2,2
+P_94473840c3dd086d,sea salt,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_94473840c3dd086d,stars,vague,3,1,0,0,1,1,0,0,0,0,0,2,2
+P_9497af1686d6a44f,baby teeth,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_9497af1686d6a44f,bats,informative,4,1,0,0,0,1,0,0,0,0,0,1,1
+P_9497af1686d6a44f,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9497af1686d6a44f,cheetah,vague,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_9497af1686d6a44f,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_9497af1686d6a44f,polar bears,vague,4,1,0,0,0,1,0,0,1,0,0,2,2
+P_9497af1686d6a44f,sea salt,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_9497af1686d6a44f,stars,vague,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_94cc08609cedfab7,baby teeth,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_94cc08609cedfab7,bats,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_94cc08609cedfab7,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_94cc08609cedfab7,cheetah,informative,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_94cc08609cedfab7,leaves,vague,3,1,0,0,1,0,1,0,0,0,0,2,2
+P_94cc08609cedfab7,polar bears,vague,1,1,0,0,0,1,0,0,0,0,0,1,1
+P_94cc08609cedfab7,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_94cc08609cedfab7,stars,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_94eed3f409df27ac,baby teeth,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_94eed3f409df27ac,bats,vague,1,1,0,0,1,1,0,0,0,0,0,2,2
+P_94eed3f409df27ac,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_94eed3f409df27ac,cheetah,informative,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_94eed3f409df27ac,leaves,vague,3,1,0,0,1,0,1,0,0,0,0,2,2
+P_94eed3f409df27ac,polar bears,informative,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_94eed3f409df27ac,sea salt,vague,2,1,0,1,1,0,0,0,0,0,0,2,2
+P_94eed3f409df27ac,stars,informative,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_957a101eab6dca6a,baby teeth,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_957a101eab6dca6a,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957a101eab6dca6a,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_957a101eab6dca6a,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957a101eab6dca6a,leaves,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_957a101eab6dca6a,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957a101eab6dca6a,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_957a101eab6dca6a,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957bfce5e7302af1,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957bfce5e7302af1,bats,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957bfce5e7302af1,bird eggs,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_957bfce5e7302af1,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957bfce5e7302af1,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_957bfce5e7302af1,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957bfce5e7302af1,sea salt,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957bfce5e7302af1,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957f9f2bf2c938e8,baby teeth,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_957f9f2bf2c938e8,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957f9f2bf2c938e8,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957f9f2bf2c938e8,cheetah,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_957f9f2bf2c938e8,leaves,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_957f9f2bf2c938e8,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_957f9f2bf2c938e8,sea salt,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_957f9f2bf2c938e8,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_965bf0ea5b7e9a35,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_965bf0ea5b7e9a35,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_965bf0ea5b7e9a35,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_965bf0ea5b7e9a35,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_965bf0ea5b7e9a35,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_965bf0ea5b7e9a35,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_965bf0ea5b7e9a35,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_965bf0ea5b7e9a35,stars,vague,1,1,0,0,0,0,0,0,0,1,0,0,1
+P_968a33d6d2e5eb37,baby teeth,vague,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_968a33d6d2e5eb37,bats,vague,1,1,0,0,0,0,2,0,0,0,0,2,2
+P_968a33d6d2e5eb37,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_968a33d6d2e5eb37,cheetah,vague,3,1,0,0,0,0,2,0,0,0,0,2,2
+P_968a33d6d2e5eb37,leaves,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_968a33d6d2e5eb37,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_968a33d6d2e5eb37,sea salt,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_968a33d6d2e5eb37,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_96b3b3af78f434a0,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_96b3b3af78f434a0,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_96b3b3af78f434a0,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_96b3b3af78f434a0,cheetah,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_96b3b3af78f434a0,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_96b3b3af78f434a0,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_96b3b3af78f434a0,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_96b3b3af78f434a0,stars,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_9736668d4518c107,baby teeth,vague,1,1,0,2,0,0,0,0,0,0,0,2,2
+P_9736668d4518c107,bats,vague,1,1,0,1,1,0,0,0,0,0,0,2,2
+P_9736668d4518c107,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9736668d4518c107,cheetah,vague,2,1,0,0,2,0,0,0,0,0,0,2,2
+P_9736668d4518c107,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9736668d4518c107,polar bears,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_9736668d4518c107,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9736668d4518c107,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_98ac572f31efcbde,baby teeth,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_98ac572f31efcbde,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_98ac572f31efcbde,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_98ac572f31efcbde,cheetah,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_98ac572f31efcbde,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_98ac572f31efcbde,polar bears,vague,1,1,0,1,1,0,0,0,0,0,0,2,2
+P_98ac572f31efcbde,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_98ac572f31efcbde,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9a7b4b9c3ab83461,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9a7b4b9c3ab83461,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_9a7b4b9c3ab83461,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9a7b4b9c3ab83461,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_9a7b4b9c3ab83461,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9a7b4b9c3ab83461,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9a7b4b9c3ab83461,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_9a7b4b9c3ab83461,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9ab9223645a57388,baby teeth,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_9ab9223645a57388,bats,vague,3,1,0,0,0,1,1,0,0,0,0,2,2
+P_9ab9223645a57388,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9ab9223645a57388,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9ab9223645a57388,leaves,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9ab9223645a57388,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9ab9223645a57388,sea salt,vague,3,1,0,1,1,0,0,0,0,0,0,2,2
+P_9ab9223645a57388,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9b211e75cdb2001d,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9b211e75cdb2001d,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9b211e75cdb2001d,bird eggs,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_9b211e75cdb2001d,cheetah,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_9b211e75cdb2001d,leaves,vague,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_9b211e75cdb2001d,polar bears,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_9b211e75cdb2001d,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9b211e75cdb2001d,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9c43bc1ef14270fa,baby teeth,informative,5,1,0,1,0,0,0,0,0,0,1,2,2
+P_9c43bc1ef14270fa,bats,vague,5,1,0,0,0,0,2,0,0,0,0,2,2
+P_9c43bc1ef14270fa,bird eggs,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_9c43bc1ef14270fa,cheetah,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9c43bc1ef14270fa,leaves,informative,5,1,0,0,0,0,0,0,0,0,2,2,2
+P_9c43bc1ef14270fa,polar bears,vague,5,1,0,0,0,0,0,0,2,0,0,2,2
+P_9c43bc1ef14270fa,sea salt,vague,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_9c43bc1ef14270fa,stars,informative,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_9cb53656dc824ddd,baby teeth,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_9cb53656dc824ddd,bats,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_9cb53656dc824ddd,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9cb53656dc824ddd,cheetah,vague,2,1,0,2,0,0,0,0,0,0,0,2,2
+P_9cb53656dc824ddd,leaves,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_9cb53656dc824ddd,polar bears,informative,5,1,0,1,0,0,0,0,1,0,0,2,2
+P_9cb53656dc824ddd,sea salt,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_9cb53656dc824ddd,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9cfb5f354fe7cdeb,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_9cfb5f354fe7cdeb,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9cfb5f354fe7cdeb,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9cfb5f354fe7cdeb,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_9cfb5f354fe7cdeb,leaves,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_9cfb5f354fe7cdeb,polar bears,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_9cfb5f354fe7cdeb,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_9cfb5f354fe7cdeb,stars,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_9d929dd0b26689ca,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_9d929dd0b26689ca,bats,vague,2,1,0,1,1,0,0,0,0,0,0,2,2
+P_9d929dd0b26689ca,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_9d929dd0b26689ca,cheetah,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_9d929dd0b26689ca,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9d929dd0b26689ca,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9d929dd0b26689ca,sea salt,informative,1,1,0,0,0,1,0,0,0,0,0,1,1
+P_9d929dd0b26689ca,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9ee08bf9142c7e3b,baby teeth,vague,1,1,0,0,0,0,0,0,0,1,0,0,1
+P_9ee08bf9142c7e3b,bats,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_9ee08bf9142c7e3b,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_9ee08bf9142c7e3b,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9ee08bf9142c7e3b,leaves,informative,1,1,0,0,0,0,0,0,0,1,0,0,1
+P_9ee08bf9142c7e3b,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_9ee08bf9142c7e3b,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_9ee08bf9142c7e3b,stars,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_a01baf3604685d1d,baby teeth,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_a01baf3604685d1d,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a01baf3604685d1d,bird eggs,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_a01baf3604685d1d,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a01baf3604685d1d,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a01baf3604685d1d,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a01baf3604685d1d,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_a01baf3604685d1d,stars,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_a33471bf1b9b88af,baby teeth,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_a33471bf1b9b88af,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a33471bf1b9b88af,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a33471bf1b9b88af,cheetah,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_a33471bf1b9b88af,leaves,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_a33471bf1b9b88af,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a33471bf1b9b88af,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a33471bf1b9b88af,stars,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_a356c4e6f37273e9,baby teeth,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_a356c4e6f37273e9,bats,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_a356c4e6f37273e9,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_a356c4e6f37273e9,cheetah,vague,2,1,0,1,1,0,0,0,0,0,0,2,2
+P_a356c4e6f37273e9,leaves,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_a356c4e6f37273e9,polar bears,informative,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_a356c4e6f37273e9,sea salt,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_a356c4e6f37273e9,stars,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_a3668254fb316b03,baby teeth,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_a3668254fb316b03,bats,vague,3,1,0,1,1,0,0,0,0,0,0,2,2
+P_a3668254fb316b03,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_a3668254fb316b03,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a3668254fb316b03,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a3668254fb316b03,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_a3668254fb316b03,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_a3668254fb316b03,stars,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_a3fdf25577e3fe91,baby teeth,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_a3fdf25577e3fe91,bats,vague,5,1,0,0,0,0,1,0,0,0,0,1,1
+P_a3fdf25577e3fe91,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a3fdf25577e3fe91,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a3fdf25577e3fe91,leaves,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_a3fdf25577e3fe91,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a3fdf25577e3fe91,sea salt,vague,4,1,0,0,1,0,0,0,0,0,0,1,1
+P_a3fdf25577e3fe91,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_a44e9f672a82cbac,baby teeth,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_a44e9f672a82cbac,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a44e9f672a82cbac,bird eggs,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_a44e9f672a82cbac,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_a44e9f672a82cbac,leaves,informative,4,1,0,0,0,1,0,0,0,0,0,1,1
+P_a44e9f672a82cbac,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a44e9f672a82cbac,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_a44e9f672a82cbac,stars,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_a753120b2ad9174d,baby teeth,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_a753120b2ad9174d,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a753120b2ad9174d,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a753120b2ad9174d,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_a753120b2ad9174d,leaves,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_a753120b2ad9174d,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a753120b2ad9174d,sea salt,vague,2,1,0,0,1,0,1,0,0,0,0,2,2
+P_a753120b2ad9174d,stars,informative,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_a7eacda3a69bcd54,baby teeth,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_a7eacda3a69bcd54,bats,vague,2,1,0,0,1,0,1,0,0,0,0,2,2
+P_a7eacda3a69bcd54,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a7eacda3a69bcd54,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a7eacda3a69bcd54,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a7eacda3a69bcd54,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a7eacda3a69bcd54,sea salt,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_a7eacda3a69bcd54,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a9e81873fb51a584,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a9e81873fb51a584,bats,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a9e81873fb51a584,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a9e81873fb51a584,cheetah,vague,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_a9e81873fb51a584,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a9e81873fb51a584,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a9e81873fb51a584,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a9e81873fb51a584,stars,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_a9f0824bb0823aef,baby teeth,informative,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_a9f0824bb0823aef,bats,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_a9f0824bb0823aef,bird eggs,vague,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_a9f0824bb0823aef,cheetah,vague,4,1,0,0,1,0,0,0,0,0,0,1,1
+P_a9f0824bb0823aef,leaves,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_a9f0824bb0823aef,polar bears,vague,4,1,0,1,0,0,0,0,1,0,0,2,2
+P_a9f0824bb0823aef,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_a9f0824bb0823aef,stars,vague,5,1,0,0,0,0,0,0,2,0,0,2,2
+P_aba7c909cb6bf08a,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_aba7c909cb6bf08a,bats,vague,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_aba7c909cb6bf08a,bird eggs,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_aba7c909cb6bf08a,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_aba7c909cb6bf08a,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_aba7c909cb6bf08a,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_aba7c909cb6bf08a,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_aba7c909cb6bf08a,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_abbfc7c47841951c,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_abbfc7c47841951c,bats,vague,4,1,0,0,1,0,1,0,0,0,0,2,2
+P_abbfc7c47841951c,bird eggs,vague,3,1,0,0,0,0,2,0,0,0,0,2,2
+P_abbfc7c47841951c,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_abbfc7c47841951c,leaves,vague,4,1,0,0,1,0,0,0,0,0,0,1,1
+P_abbfc7c47841951c,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_abbfc7c47841951c,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_abbfc7c47841951c,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0056ee244e81a0,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0056ee244e81a0,bats,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0056ee244e81a0,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0056ee244e81a0,cheetah,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_ac0056ee244e81a0,leaves,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_ac0056ee244e81a0,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0056ee244e81a0,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0056ee244e81a0,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0086c29142fd0b,baby teeth,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0086c29142fd0b,bats,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0086c29142fd0b,bird eggs,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_ac0086c29142fd0b,cheetah,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0086c29142fd0b,leaves,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0086c29142fd0b,polar bears,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0086c29142fd0b,sea salt,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac0086c29142fd0b,stars,vague,3,1,0,0,0,1,0,0,0,0,0,1,1
+P_ac9e15c8145fc11d,baby teeth,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_ac9e15c8145fc11d,bats,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_ac9e15c8145fc11d,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac9e15c8145fc11d,cheetah,vague,2,1,0,0,0,0,0,0,2,0,0,2,2
+P_ac9e15c8145fc11d,leaves,informative,5,1,0,1,0,0,0,0,1,0,0,2,2
+P_ac9e15c8145fc11d,polar bears,informative,3,1,0,0,0,0,0,0,1,0,0,1,1
+P_ac9e15c8145fc11d,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ac9e15c8145fc11d,stars,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ae085b9226cbff48,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ae085b9226cbff48,bats,vague,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_ae085b9226cbff48,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ae085b9226cbff48,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ae085b9226cbff48,leaves,vague,4,1,0,0,2,0,0,0,0,0,0,2,2
+P_ae085b9226cbff48,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ae085b9226cbff48,sea salt,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_ae085b9226cbff48,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_af75c94c0026bb79,baby teeth,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_af75c94c0026bb79,bats,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_af75c94c0026bb79,bird eggs,vague,1,1,0,0,0,0,0,0,0,1,0,0,1
+P_af75c94c0026bb79,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_af75c94c0026bb79,leaves,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_af75c94c0026bb79,polar bears,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_af75c94c0026bb79,sea salt,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_af75c94c0026bb79,stars,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_b00531efe39eecd0,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b00531efe39eecd0,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b00531efe39eecd0,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b00531efe39eecd0,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_b00531efe39eecd0,leaves,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_b00531efe39eecd0,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b00531efe39eecd0,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_b00531efe39eecd0,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b04c66cd6a416a3d,baby teeth,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_b04c66cd6a416a3d,bats,informative,3,1,0,0,0,0,0,0,1,0,0,1,1
+P_b04c66cd6a416a3d,bird eggs,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_b04c66cd6a416a3d,cheetah,informative,3,1,0,1,0,0,0,0,1,0,0,2,2
+P_b04c66cd6a416a3d,leaves,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_b04c66cd6a416a3d,polar bears,vague,4,1,0,0,0,0,1,0,0,0,0,1,1
+P_b04c66cd6a416a3d,sea salt,vague,3,1,0,0,0,1,0,0,0,0,1,2,2
+P_b04c66cd6a416a3d,stars,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_b1b0611ff0b73e98,baby teeth,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_b1b0611ff0b73e98,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b1b0611ff0b73e98,bird eggs,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_b1b0611ff0b73e98,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b1b0611ff0b73e98,leaves,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b1b0611ff0b73e98,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b1b0611ff0b73e98,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b1b0611ff0b73e98,stars,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b313fbd03a3bd6c1,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b313fbd03a3bd6c1,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b313fbd03a3bd6c1,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b313fbd03a3bd6c1,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b313fbd03a3bd6c1,leaves,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b313fbd03a3bd6c1,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b313fbd03a3bd6c1,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b313fbd03a3bd6c1,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b358d32a93afdd5b,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b358d32a93afdd5b,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b358d32a93afdd5b,bird eggs,informative,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_b358d32a93afdd5b,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b358d32a93afdd5b,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b358d32a93afdd5b,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b358d32a93afdd5b,sea salt,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_b358d32a93afdd5b,stars,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_b45d9981ef712f15,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b45d9981ef712f15,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_b45d9981ef712f15,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_b45d9981ef712f15,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b45d9981ef712f15,leaves,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_b45d9981ef712f15,polar bears,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_b45d9981ef712f15,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_b45d9981ef712f15,stars,vague,1,1,0,0,0,0,0,0,0,1,0,0,1
+P_b46abc8af9dc748f,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b46abc8af9dc748f,bats,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_b46abc8af9dc748f,bird eggs,vague,2,1,0,1,1,0,0,0,0,0,0,2,2
+P_b46abc8af9dc748f,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_b46abc8af9dc748f,leaves,vague,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_b46abc8af9dc748f,polar bears,informative,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_b46abc8af9dc748f,sea salt,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_b46abc8af9dc748f,stars,informative,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_b4cfd4f43ee07272,baby teeth,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_b4cfd4f43ee07272,bats,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_b4cfd4f43ee07272,bird eggs,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_b4cfd4f43ee07272,cheetah,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_b4cfd4f43ee07272,leaves,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_b4cfd4f43ee07272,polar bears,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_b4cfd4f43ee07272,sea salt,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_b4cfd4f43ee07272,stars,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_b5bb6daa9dfe2e82,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b5bb6daa9dfe2e82,bats,vague,2,1,0,0,1,0,0,0,0,0,1,2,2
+P_b5bb6daa9dfe2e82,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b5bb6daa9dfe2e82,cheetah,vague,2,1,0,0,2,0,0,0,0,0,0,2,2
+P_b5bb6daa9dfe2e82,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b5bb6daa9dfe2e82,polar bears,informative,2,1,0,2,0,0,0,0,0,0,0,2,2
+P_b5bb6daa9dfe2e82,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b5bb6daa9dfe2e82,stars,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_b626157548bfcf4c,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b626157548bfcf4c,bats,vague,2,1,0,1,1,0,0,0,0,0,0,2,2
+P_b626157548bfcf4c,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b626157548bfcf4c,cheetah,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b626157548bfcf4c,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b626157548bfcf4c,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b626157548bfcf4c,sea salt,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_b626157548bfcf4c,stars,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_b8cfc6c924018f40,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b8cfc6c924018f40,bats,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_b8cfc6c924018f40,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b8cfc6c924018f40,cheetah,vague,2,1,0,0,0,0,0,0,2,0,0,2,2
+P_b8cfc6c924018f40,leaves,informative,3,1,0,0,0,1,0,0,0,0,0,1,1
+P_b8cfc6c924018f40,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b8cfc6c924018f40,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_b8cfc6c924018f40,stars,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_b99bb9de88976be7,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b99bb9de88976be7,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b99bb9de88976be7,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b99bb9de88976be7,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b99bb9de88976be7,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b99bb9de88976be7,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_b99bb9de88976be7,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_b99bb9de88976be7,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ba2bc10714bd45fb,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_ba2bc10714bd45fb,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_ba2bc10714bd45fb,bird eggs,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_ba2bc10714bd45fb,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ba2bc10714bd45fb,leaves,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_ba2bc10714bd45fb,polar bears,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_ba2bc10714bd45fb,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ba2bc10714bd45fb,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_bb1dd017c5be8b65,baby teeth,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_bb1dd017c5be8b65,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_bb1dd017c5be8b65,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_bb1dd017c5be8b65,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_bb1dd017c5be8b65,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_bb1dd017c5be8b65,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_bb1dd017c5be8b65,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_bb1dd017c5be8b65,stars,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_bb80a2ddc6f30a6a,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_bb80a2ddc6f30a6a,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_bb80a2ddc6f30a6a,bird eggs,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_bb80a2ddc6f30a6a,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_bb80a2ddc6f30a6a,leaves,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_bb80a2ddc6f30a6a,polar bears,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_bb80a2ddc6f30a6a,sea salt,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_bb80a2ddc6f30a6a,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_bd38a5e8d0537401,baby teeth,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_bd38a5e8d0537401,bats,vague,1,1,0,0,0,1,0,0,0,0,0,1,1
+P_bd38a5e8d0537401,bird eggs,vague,3,1,0,0,1,1,0,0,0,0,0,2,2
+P_bd38a5e8d0537401,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_bd38a5e8d0537401,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_bd38a5e8d0537401,polar bears,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_bd38a5e8d0537401,sea salt,informative,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_bd38a5e8d0537401,stars,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_bd431ee12d0bdf8b,baby teeth,vague,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_bd431ee12d0bdf8b,bats,informative,5,1,0,0,0,0,0,0,2,0,0,2,2
+P_bd431ee12d0bdf8b,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_bd431ee12d0bdf8b,cheetah,vague,4,1,0,1,0,0,0,0,1,0,0,2,2
+P_bd431ee12d0bdf8b,leaves,vague,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_bd431ee12d0bdf8b,polar bears,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_bd431ee12d0bdf8b,sea salt,informative,4,1,0,1,0,0,0,0,1,0,0,2,2
+P_bd431ee12d0bdf8b,stars,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_be22f6043ee99f39,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_be22f6043ee99f39,bats,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_be22f6043ee99f39,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_be22f6043ee99f39,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_be22f6043ee99f39,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_be22f6043ee99f39,polar bears,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_be22f6043ee99f39,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_be22f6043ee99f39,stars,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_beba1c87e8faaeae,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_beba1c87e8faaeae,bats,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_beba1c87e8faaeae,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_beba1c87e8faaeae,cheetah,informative,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_beba1c87e8faaeae,leaves,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_beba1c87e8faaeae,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_beba1c87e8faaeae,sea salt,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_beba1c87e8faaeae,stars,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_becb69be8e1b3a52,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_becb69be8e1b3a52,bats,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_becb69be8e1b3a52,bird eggs,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_becb69be8e1b3a52,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_becb69be8e1b3a52,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_becb69be8e1b3a52,polar bears,informative,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_becb69be8e1b3a52,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_becb69be8e1b3a52,stars,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_bf6fcbfcf7b2c5ec,baby teeth,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_bf6fcbfcf7b2c5ec,bats,vague,1,1,0,1,0,0,1,0,0,0,0,2,2
+P_bf6fcbfcf7b2c5ec,bird eggs,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_bf6fcbfcf7b2c5ec,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_bf6fcbfcf7b2c5ec,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_bf6fcbfcf7b2c5ec,polar bears,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_bf6fcbfcf7b2c5ec,sea salt,informative,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_bf6fcbfcf7b2c5ec,stars,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_c07bccde645242bc,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c07bccde645242bc,bats,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_c07bccde645242bc,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c07bccde645242bc,cheetah,vague,3,1,0,0,0,0,1,0,0,0,0,1,1
+P_c07bccde645242bc,leaves,vague,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_c07bccde645242bc,polar bears,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_c07bccde645242bc,sea salt,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c07bccde645242bc,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c0b619b8d4a52550,baby teeth,vague,3,1,0,0,0,1,0,0,0,0,0,1,1
+P_c0b619b8d4a52550,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_c0b619b8d4a52550,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c0b619b8d4a52550,cheetah,vague,2,1,0,0,0,0,2,0,0,0,0,2,2
+P_c0b619b8d4a52550,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c0b619b8d4a52550,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c0b619b8d4a52550,sea salt,informative,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_c0b619b8d4a52550,stars,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_c31adc2fb46ffce5,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_c31adc2fb46ffce5,bats,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_c31adc2fb46ffce5,bird eggs,informative,4,1,0,1,0,0,0,0,1,0,0,2,2
+P_c31adc2fb46ffce5,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_c31adc2fb46ffce5,leaves,informative,3,1,0,1,0,0,0,0,1,0,0,2,2
+P_c31adc2fb46ffce5,polar bears,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_c31adc2fb46ffce5,sea salt,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_c31adc2fb46ffce5,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_c385e842b29a9973,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c385e842b29a9973,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_c385e842b29a9973,bird eggs,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_c385e842b29a9973,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_c385e842b29a9973,leaves,vague,3,1,0,1,0,0,1,0,0,0,0,2,2
+P_c385e842b29a9973,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c385e842b29a9973,sea salt,vague,2,1,0,0,0,0,2,0,0,0,0,2,2
+P_c385e842b29a9973,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c44f6faae90de871,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c44f6faae90de871,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c44f6faae90de871,bird eggs,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c44f6faae90de871,cheetah,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_c44f6faae90de871,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c44f6faae90de871,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c44f6faae90de871,sea salt,vague,3,1,0,0,0,0,1,0,0,0,0,1,1
+P_c44f6faae90de871,stars,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_c4519f539b236803,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c4519f539b236803,bats,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_c4519f539b236803,bird eggs,informative,4,1,0,0,0,1,0,0,0,0,0,1,1
+P_c4519f539b236803,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c4519f539b236803,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c4519f539b236803,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_c4519f539b236803,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c4519f539b236803,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c537b3e8b7867e0b,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c537b3e8b7867e0b,bats,vague,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_c537b3e8b7867e0b,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c537b3e8b7867e0b,cheetah,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_c537b3e8b7867e0b,leaves,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_c537b3e8b7867e0b,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c537b3e8b7867e0b,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c537b3e8b7867e0b,stars,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_c6eee6c541645123,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c6eee6c541645123,bats,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_c6eee6c541645123,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_c6eee6c541645123,cheetah,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_c6eee6c541645123,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_c6eee6c541645123,polar bears,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_c6eee6c541645123,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_c6eee6c541645123,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_c7da398956d118ae,baby teeth,vague,2,1,0,0,0,0,0,0,1,0,0,1,1
+P_c7da398956d118ae,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c7da398956d118ae,bird eggs,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_c7da398956d118ae,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c7da398956d118ae,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c7da398956d118ae,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c7da398956d118ae,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c7da398956d118ae,stars,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_c8611f19f65173fc,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c8611f19f65173fc,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c8611f19f65173fc,bird eggs,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_c8611f19f65173fc,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_c8611f19f65173fc,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_c8611f19f65173fc,polar bears,informative,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_c8611f19f65173fc,sea salt,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_c8611f19f65173fc,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c872147f06426377,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c872147f06426377,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c872147f06426377,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_c872147f06426377,cheetah,vague,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_c872147f06426377,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c872147f06426377,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c872147f06426377,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_c872147f06426377,stars,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_c8b221a1a55453fa,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c8b221a1a55453fa,bats,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_c8b221a1a55453fa,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_c8b221a1a55453fa,cheetah,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_c8b221a1a55453fa,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c8b221a1a55453fa,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c8b221a1a55453fa,sea salt,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_c8b221a1a55453fa,stars,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_c94dfa3ae9f4332d,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c94dfa3ae9f4332d,bats,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c94dfa3ae9f4332d,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c94dfa3ae9f4332d,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_c94dfa3ae9f4332d,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c94dfa3ae9f4332d,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c94dfa3ae9f4332d,sea salt,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_c94dfa3ae9f4332d,stars,vague,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_ca21777c99035c9f,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_ca21777c99035c9f,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_ca21777c99035c9f,bird eggs,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_ca21777c99035c9f,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_ca21777c99035c9f,leaves,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_ca21777c99035c9f,polar bears,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_ca21777c99035c9f,sea salt,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_ca21777c99035c9f,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ca6a2b39f598940b,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_ca6a2b39f598940b,bats,vague,1,1,0,0,2,0,0,0,0,0,0,2,2
+P_ca6a2b39f598940b,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ca6a2b39f598940b,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ca6a2b39f598940b,leaves,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_ca6a2b39f598940b,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ca6a2b39f598940b,sea salt,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_ca6a2b39f598940b,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_cb6f9736f1ae06e8,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_cb6f9736f1ae06e8,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_cb6f9736f1ae06e8,bird eggs,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_cb6f9736f1ae06e8,cheetah,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_cb6f9736f1ae06e8,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_cb6f9736f1ae06e8,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_cb6f9736f1ae06e8,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_cb6f9736f1ae06e8,stars,vague,1,1,0,2,0,0,0,0,0,0,0,2,2
+P_cb98d49f344a9b3f,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_cb98d49f344a9b3f,bats,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_cb98d49f344a9b3f,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_cb98d49f344a9b3f,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_cb98d49f344a9b3f,leaves,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_cb98d49f344a9b3f,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_cb98d49f344a9b3f,sea salt,vague,4,1,0,0,1,0,0,0,0,0,0,1,1
+P_cb98d49f344a9b3f,stars,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_cc71cf2fec8356dc,baby teeth,vague,3,1,0,0,0,1,0,0,0,0,0,1,1
+P_cc71cf2fec8356dc,bats,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_cc71cf2fec8356dc,bird eggs,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_cc71cf2fec8356dc,cheetah,vague,3,1,0,0,1,1,0,0,0,0,0,2,2
+P_cc71cf2fec8356dc,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_cc71cf2fec8356dc,polar bears,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_cc71cf2fec8356dc,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_cc71cf2fec8356dc,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_cc77c21d415097f3,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_cc77c21d415097f3,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_cc77c21d415097f3,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_cc77c21d415097f3,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_cc77c21d415097f3,leaves,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_cc77c21d415097f3,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_cc77c21d415097f3,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_cc77c21d415097f3,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ccd236b0251109ac,baby teeth,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_ccd236b0251109ac,bats,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_ccd236b0251109ac,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ccd236b0251109ac,cheetah,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_ccd236b0251109ac,leaves,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ccd236b0251109ac,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_ccd236b0251109ac,sea salt,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ccd236b0251109ac,stars,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_d122121b40694f00,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_d122121b40694f00,bats,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_d122121b40694f00,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_d122121b40694f00,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_d122121b40694f00,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_d122121b40694f00,polar bears,vague,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_d122121b40694f00,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_d122121b40694f00,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_d1902fa72d03c88a,baby teeth,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_d1902fa72d03c88a,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_d1902fa72d03c88a,bird eggs,vague,4,1,0,1,0,1,0,0,0,0,0,2,2
+P_d1902fa72d03c88a,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_d1902fa72d03c88a,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_d1902fa72d03c88a,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_d1902fa72d03c88a,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_d1902fa72d03c88a,stars,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_d2edb978d59036b5,baby teeth,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_d2edb978d59036b5,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_d2edb978d59036b5,bird eggs,vague,2,1,0,0,0,0,0,0,1,0,0,1,1
+P_d2edb978d59036b5,cheetah,informative,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_d2edb978d59036b5,leaves,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_d2edb978d59036b5,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_d2edb978d59036b5,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_d2edb978d59036b5,stars,vague,2,1,0,1,0,0,0,0,1,0,0,2,2
+P_d3284f806af866dc,baby teeth,vague,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_d3284f806af866dc,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_d3284f806af866dc,bird eggs,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_d3284f806af866dc,cheetah,informative,2,1,0,0,0,0,0,0,2,0,0,2,2
+P_d3284f806af866dc,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_d3284f806af866dc,polar bears,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_d3284f806af866dc,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_d3284f806af866dc,stars,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_d3d7e78afde942a5,baby teeth,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_d3d7e78afde942a5,bats,vague,1,1,0,1,1,0,0,0,0,0,0,2,2
+P_d3d7e78afde942a5,bird eggs,vague,2,1,0,0,2,0,0,0,0,0,0,2,2
+P_d3d7e78afde942a5,cheetah,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_d3d7e78afde942a5,leaves,informative,5,1,0,2,0,0,0,0,0,0,0,2,2
+P_d3d7e78afde942a5,polar bears,informative,4,1,0,0,0,1,0,0,0,0,0,1,1
+P_d3d7e78afde942a5,sea salt,vague,1,1,0,0,1,0,1,0,0,0,0,2,2
+P_d3d7e78afde942a5,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_d450d755a9ec2090,baby teeth,vague,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_d450d755a9ec2090,bats,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_d450d755a9ec2090,bird eggs,vague,5,1,0,2,0,0,0,0,0,0,0,2,2
+P_d450d755a9ec2090,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_d450d755a9ec2090,leaves,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_d450d755a9ec2090,polar bears,vague,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_d450d755a9ec2090,sea salt,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_d450d755a9ec2090,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_d47251154a95b657,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_d47251154a95b657,bats,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_d47251154a95b657,bird eggs,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_d47251154a95b657,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_d47251154a95b657,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_d47251154a95b657,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_d47251154a95b657,sea salt,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_d47251154a95b657,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_d6d858b5aaa5c7e3,baby teeth,informative,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_d6d858b5aaa5c7e3,bats,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_d6d858b5aaa5c7e3,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_d6d858b5aaa5c7e3,cheetah,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_d6d858b5aaa5c7e3,leaves,informative,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_d6d858b5aaa5c7e3,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_d6d858b5aaa5c7e3,sea salt,informative,2,1,0,0,0,0,0,0,2,0,0,2,2
+P_d6d858b5aaa5c7e3,stars,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_d92fde7e13ce8614,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_d92fde7e13ce8614,bats,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_d92fde7e13ce8614,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_d92fde7e13ce8614,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_d92fde7e13ce8614,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_d92fde7e13ce8614,polar bears,vague,3,1,0,0,1,1,0,0,0,0,0,2,2
+P_d92fde7e13ce8614,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_d92fde7e13ce8614,stars,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_db535cfdc88511c9,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_db535cfdc88511c9,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_db535cfdc88511c9,bird eggs,vague,3,1,0,1,0,0,1,0,0,0,0,2,2
+P_db535cfdc88511c9,cheetah,vague,3,1,0,0,0,0,2,0,0,0,0,2,2
+P_db535cfdc88511c9,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_db535cfdc88511c9,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_db535cfdc88511c9,sea salt,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_db535cfdc88511c9,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_db7be3b79b1d9bfe,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_db7be3b79b1d9bfe,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_db7be3b79b1d9bfe,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_db7be3b79b1d9bfe,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_db7be3b79b1d9bfe,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_db7be3b79b1d9bfe,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_db7be3b79b1d9bfe,sea salt,informative,5,1,0,0,0,0,1,0,0,0,0,1,1
+P_db7be3b79b1d9bfe,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_dbb6855bede2dc13,baby teeth,informative,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_dbb6855bede2dc13,bats,vague,1,1,0,0,0,0,0,0,1,0,0,1,1
+P_dbb6855bede2dc13,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_dbb6855bede2dc13,cheetah,vague,1,1,0,2,0,0,0,0,0,0,0,2,2
+P_dbb6855bede2dc13,leaves,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_dbb6855bede2dc13,polar bears,informative,1,1,0,1,0,0,1,0,0,0,0,2,2
+P_dbb6855bede2dc13,sea salt,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_dbb6855bede2dc13,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_dbd4cabf8177c087,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_dbd4cabf8177c087,bats,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_dbd4cabf8177c087,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_dbd4cabf8177c087,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_dbd4cabf8177c087,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_dbd4cabf8177c087,polar bears,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_dbd4cabf8177c087,sea salt,informative,4,1,0,1,0,1,0,0,0,0,0,2,2
+P_dbd4cabf8177c087,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_dcc40d3122d7e68c,baby teeth,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_dcc40d3122d7e68c,bats,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_dcc40d3122d7e68c,bird eggs,vague,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_dcc40d3122d7e68c,cheetah,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_dcc40d3122d7e68c,leaves,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_dcc40d3122d7e68c,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_dcc40d3122d7e68c,sea salt,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_dcc40d3122d7e68c,stars,vague,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_dcdb920daa7855cc,baby teeth,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_dcdb920daa7855cc,bats,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_dcdb920daa7855cc,bird eggs,vague,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_dcdb920daa7855cc,cheetah,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_dcdb920daa7855cc,leaves,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_dcdb920daa7855cc,polar bears,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_dcdb920daa7855cc,sea salt,informative,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_dcdb920daa7855cc,stars,vague,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_dd44a32397033936,baby teeth,vague,4,1,0,0,2,0,0,0,0,0,0,2,2
+P_dd44a32397033936,bats,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_dd44a32397033936,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_dd44a32397033936,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_dd44a32397033936,leaves,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_dd44a32397033936,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_dd44a32397033936,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_dd44a32397033936,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_dd90eaddd5061560,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_dd90eaddd5061560,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_dd90eaddd5061560,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_dd90eaddd5061560,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_dd90eaddd5061560,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_dd90eaddd5061560,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_dd90eaddd5061560,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_dd90eaddd5061560,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_de85ad4dd191b2a3,baby teeth,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_de85ad4dd191b2a3,bats,vague,1,1,0,0,1,1,0,0,0,0,0,2,2
+P_de85ad4dd191b2a3,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_de85ad4dd191b2a3,cheetah,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_de85ad4dd191b2a3,leaves,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_de85ad4dd191b2a3,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_de85ad4dd191b2a3,sea salt,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_de85ad4dd191b2a3,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_dece8a3cd5710219,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_dece8a3cd5710219,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_dece8a3cd5710219,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_dece8a3cd5710219,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_dece8a3cd5710219,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_dece8a3cd5710219,polar bears,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_dece8a3cd5710219,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_dece8a3cd5710219,stars,vague,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_df97ad030fd7c6cc,baby teeth,vague,3,1,0,1,1,0,0,0,0,0,0,2,2
+P_df97ad030fd7c6cc,bats,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_df97ad030fd7c6cc,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_df97ad030fd7c6cc,cheetah,informative,4,1,0,0,0,0,0,0,0,1,0,0,1
+P_df97ad030fd7c6cc,leaves,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_df97ad030fd7c6cc,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_df97ad030fd7c6cc,sea salt,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_df97ad030fd7c6cc,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e026310ec00047a5,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e026310ec00047a5,bats,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_e026310ec00047a5,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e026310ec00047a5,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e026310ec00047a5,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e026310ec00047a5,polar bears,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_e026310ec00047a5,sea salt,informative,2,1,0,0,0,1,0,0,0,0,0,1,1
+P_e026310ec00047a5,stars,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_e02db46bf27b171a,baby teeth,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_e02db46bf27b171a,bats,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_e02db46bf27b171a,bird eggs,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_e02db46bf27b171a,cheetah,vague,2,1,0,0,0,0,0,0,1,0,0,1,1
+P_e02db46bf27b171a,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e02db46bf27b171a,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e02db46bf27b171a,sea salt,vague,1,1,0,1,0,0,0,0,0,0,1,2,2
+P_e02db46bf27b171a,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e093ac25c98124a7,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e093ac25c98124a7,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e093ac25c98124a7,bird eggs,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_e093ac25c98124a7,cheetah,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_e093ac25c98124a7,leaves,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_e093ac25c98124a7,polar bears,informative,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_e093ac25c98124a7,sea salt,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e093ac25c98124a7,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e12c22e3f1555ee0,baby teeth,informative,5,1,0,1,1,0,0,0,0,0,0,2,2
+P_e12c22e3f1555ee0,bats,vague,1,1,0,0,1,0,1,0,0,0,0,2,2
+P_e12c22e3f1555ee0,bird eggs,vague,2,1,0,0,1,0,1,0,0,0,0,2,2
+P_e12c22e3f1555ee0,cheetah,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_e12c22e3f1555ee0,leaves,informative,5,1,0,0,1,0,1,0,0,0,0,2,2
+P_e12c22e3f1555ee0,polar bears,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_e12c22e3f1555ee0,sea salt,vague,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_e12c22e3f1555ee0,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e12c6116a74abc51,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e12c6116a74abc51,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e12c6116a74abc51,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_e12c6116a74abc51,cheetah,vague,2,1,0,2,0,0,0,0,0,0,0,2,2
+P_e12c6116a74abc51,leaves,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_e12c6116a74abc51,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e12c6116a74abc51,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e12c6116a74abc51,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e25e25de489c3a0c,baby teeth,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_e25e25de489c3a0c,bats,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e25e25de489c3a0c,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e25e25de489c3a0c,cheetah,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e25e25de489c3a0c,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e25e25de489c3a0c,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e25e25de489c3a0c,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e25e25de489c3a0c,stars,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e26a96261aa14a60,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e26a96261aa14a60,bats,vague,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_e26a96261aa14a60,bird eggs,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_e26a96261aa14a60,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e26a96261aa14a60,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_e26a96261aa14a60,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e26a96261aa14a60,sea salt,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_e26a96261aa14a60,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e493b650f5436e4f,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_e493b650f5436e4f,bats,vague,2,1,0,0,0,0,2,0,0,0,0,2,2
+P_e493b650f5436e4f,bird eggs,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_e493b650f5436e4f,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e493b650f5436e4f,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e493b650f5436e4f,polar bears,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_e493b650f5436e4f,sea salt,vague,2,1,0,0,0,0,1,0,0,0,0,1,1
+P_e493b650f5436e4f,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e5602ba3d89f9783,baby teeth,vague,2,1,0,1,0,0,1,0,0,0,0,2,2
+P_e5602ba3d89f9783,bats,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_e5602ba3d89f9783,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e5602ba3d89f9783,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e5602ba3d89f9783,leaves,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_e5602ba3d89f9783,polar bears,vague,3,1,0,1,0,0,1,0,0,0,0,2,2
+P_e5602ba3d89f9783,sea salt,vague,2,1,0,1,0,0,0,0,0,0,1,2,2
+P_e5602ba3d89f9783,stars,vague,4,1,0,0,0,0,2,0,0,0,0,2,2
+P_e748886882ac8924,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e748886882ac8924,bats,vague,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_e748886882ac8924,bird eggs,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_e748886882ac8924,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e748886882ac8924,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e748886882ac8924,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e748886882ac8924,sea salt,vague,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_e748886882ac8924,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e8938529b4013335,baby teeth,vague,1,1,0,1,1,0,0,0,0,0,0,2,2
+P_e8938529b4013335,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e8938529b4013335,bird eggs,vague,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_e8938529b4013335,cheetah,informative,4,1,0,2,0,0,0,0,0,0,0,2,2
+P_e8938529b4013335,leaves,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_e8938529b4013335,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e8938529b4013335,sea salt,informative,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_e8938529b4013335,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_e919f25e74fefddb,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e919f25e74fefddb,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e919f25e74fefddb,bird eggs,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_e919f25e74fefddb,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e919f25e74fefddb,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e919f25e74fefddb,polar bears,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_e919f25e74fefddb,sea salt,vague,3,1,0,0,2,0,0,0,0,0,0,2,2
+P_e919f25e74fefddb,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_e95db794c7973aee,baby teeth,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_e95db794c7973aee,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_e95db794c7973aee,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e95db794c7973aee,cheetah,vague,2,1,0,1,1,0,0,0,0,0,0,2,2
+P_e95db794c7973aee,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e95db794c7973aee,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e95db794c7973aee,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_e95db794c7973aee,stars,vague,2,1,0,0,0,0,0,0,1,0,0,1,1
+P_e9a59ac6c9df2b43,baby teeth,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e9a59ac6c9df2b43,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_e9a59ac6c9df2b43,bird eggs,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_e9a59ac6c9df2b43,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_e9a59ac6c9df2b43,leaves,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_e9a59ac6c9df2b43,polar bears,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_e9a59ac6c9df2b43,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e9a59ac6c9df2b43,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e9faeb72071a3812,baby teeth,vague,1,1,0,0,2,0,0,0,0,0,0,2,2
+P_e9faeb72071a3812,bats,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_e9faeb72071a3812,bird eggs,informative,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_e9faeb72071a3812,cheetah,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_e9faeb72071a3812,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_e9faeb72071a3812,polar bears,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_e9faeb72071a3812,sea salt,informative,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_e9faeb72071a3812,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_ea03f7f23b6637b5,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ea03f7f23b6637b5,bats,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_ea03f7f23b6637b5,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_ea03f7f23b6637b5,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ea03f7f23b6637b5,leaves,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ea03f7f23b6637b5,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ea03f7f23b6637b5,sea salt,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_ea03f7f23b6637b5,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_eaa9d3edadb62a1b,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_eaa9d3edadb62a1b,bats,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_eaa9d3edadb62a1b,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_eaa9d3edadb62a1b,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_eaa9d3edadb62a1b,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_eaa9d3edadb62a1b,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_eaa9d3edadb62a1b,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_eaa9d3edadb62a1b,stars,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_eb5e478c44460aa0,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb5e478c44460aa0,bats,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb5e478c44460aa0,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb5e478c44460aa0,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb5e478c44460aa0,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb5e478c44460aa0,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb5e478c44460aa0,sea salt,vague,3,1,0,0,0,0,1,0,0,0,0,1,1
+P_eb5e478c44460aa0,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb97a365b8012376,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb97a365b8012376,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb97a365b8012376,bird eggs,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb97a365b8012376,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb97a365b8012376,leaves,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb97a365b8012376,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb97a365b8012376,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_eb97a365b8012376,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ebb331e427ecc6e7,baby teeth,informative,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_ebb331e427ecc6e7,bats,informative,1,1,0,2,0,0,0,0,0,0,0,2,2
+P_ebb331e427ecc6e7,bird eggs,vague,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_ebb331e427ecc6e7,cheetah,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_ebb331e427ecc6e7,leaves,vague,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_ebb331e427ecc6e7,polar bears,vague,3,1,0,0,0,1,0,0,0,0,0,1,1
+P_ebb331e427ecc6e7,sea salt,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_ebb331e427ecc6e7,stars,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_ebbe842357774336,baby teeth,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_ebbe842357774336,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ebbe842357774336,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ebbe842357774336,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_ebbe842357774336,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ebbe842357774336,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ebbe842357774336,sea salt,vague,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_ebbe842357774336,stars,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_ec2d50875d5de90e,baby teeth,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_ec2d50875d5de90e,bats,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_ec2d50875d5de90e,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ec2d50875d5de90e,cheetah,vague,1,1,0,1,0,0,0,0,0,0,0,1,1
+P_ec2d50875d5de90e,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ec2d50875d5de90e,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ec2d50875d5de90e,sea salt,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_ec2d50875d5de90e,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ec5617d3069238ea,baby teeth,vague,3,1,0,1,1,0,0,0,0,0,0,2,2
+P_ec5617d3069238ea,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ec5617d3069238ea,bird eggs,vague,2,1,0,1,0,0,1,0,0,0,0,2,2
+P_ec5617d3069238ea,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ec5617d3069238ea,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ec5617d3069238ea,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ec5617d3069238ea,sea salt,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ec5617d3069238ea,stars,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_ed4f52f9b51902b7,baby teeth,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_ed4f52f9b51902b7,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ed4f52f9b51902b7,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ed4f52f9b51902b7,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_ed4f52f9b51902b7,leaves,vague,3,1,0,0,0,0,0,0,0,1,0,0,1
+P_ed4f52f9b51902b7,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_ed4f52f9b51902b7,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ed4f52f9b51902b7,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_ed580e958b15cc47,baby teeth,informative,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_ed580e958b15cc47,bats,vague,2,1,0,1,0,0,1,0,0,0,0,2,2
+P_ed580e958b15cc47,bird eggs,vague,3,1,0,0,2,0,0,0,0,0,0,2,2
+P_ed580e958b15cc47,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_ed580e958b15cc47,leaves,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_ed580e958b15cc47,polar bears,informative,1,1,0,0,0,0,1,0,0,0,0,1,1
+P_ed580e958b15cc47,sea salt,vague,2,1,0,0,2,0,0,0,0,0,0,2,2
+P_ed580e958b15cc47,stars,informative,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_f10e4028457b764a,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_f10e4028457b764a,bats,vague,1,1,0,0,0,0,2,0,0,0,0,2,2
+P_f10e4028457b764a,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_f10e4028457b764a,cheetah,vague,1,1,0,1,0,0,1,0,0,0,0,2,2
+P_f10e4028457b764a,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f10e4028457b764a,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f10e4028457b764a,sea salt,informative,2,1,0,0,0,0,0,1,0,0,0,1,1
+P_f10e4028457b764a,stars,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f1c8ec8876f0b0ba,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_f1c8ec8876f0b0ba,bats,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_f1c8ec8876f0b0ba,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_f1c8ec8876f0b0ba,cheetah,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_f1c8ec8876f0b0ba,leaves,vague,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_f1c8ec8876f0b0ba,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f1c8ec8876f0b0ba,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_f1c8ec8876f0b0ba,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_f34cb6f57edba8de,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_f34cb6f57edba8de,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f34cb6f57edba8de,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f34cb6f57edba8de,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_f34cb6f57edba8de,leaves,vague,3,1,0,1,0,1,0,0,0,0,0,2,2
+P_f34cb6f57edba8de,polar bears,vague,3,1,0,0,1,0,0,0,0,0,0,1,1
+P_f34cb6f57edba8de,sea salt,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_f34cb6f57edba8de,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_f35dbaa22542a457,baby teeth,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_f35dbaa22542a457,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_f35dbaa22542a457,bird eggs,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f35dbaa22542a457,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_f35dbaa22542a457,leaves,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_f35dbaa22542a457,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_f35dbaa22542a457,sea salt,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_f35dbaa22542a457,stars,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_f4e22b2ff4585bdd,baby teeth,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_f4e22b2ff4585bdd,bats,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_f4e22b2ff4585bdd,bird eggs,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_f4e22b2ff4585bdd,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_f4e22b2ff4585bdd,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f4e22b2ff4585bdd,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f4e22b2ff4585bdd,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f4e22b2ff4585bdd,stars,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_f5ba90c9d2dc3e48,baby teeth,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_f5ba90c9d2dc3e48,bats,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_f5ba90c9d2dc3e48,bird eggs,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f5ba90c9d2dc3e48,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_f5ba90c9d2dc3e48,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_f5ba90c9d2dc3e48,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f5ba90c9d2dc3e48,sea salt,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_f5ba90c9d2dc3e48,stars,informative,4,1,0,0,0,1,0,0,0,0,0,1,1
+P_f6238c6a45559b42,baby teeth,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_f6238c6a45559b42,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f6238c6a45559b42,bird eggs,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_f6238c6a45559b42,cheetah,vague,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_f6238c6a45559b42,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f6238c6a45559b42,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f6238c6a45559b42,sea salt,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_f6238c6a45559b42,stars,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_f62ce8cdb2f4263e,baby teeth,informative,5,1,0,0,0,0,0,0,0,1,0,0,1
+P_f62ce8cdb2f4263e,bats,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_f62ce8cdb2f4263e,bird eggs,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_f62ce8cdb2f4263e,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_f62ce8cdb2f4263e,leaves,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_f62ce8cdb2f4263e,polar bears,vague,4,1,0,0,0,1,0,0,0,0,0,1,1
+P_f62ce8cdb2f4263e,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f62ce8cdb2f4263e,stars,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_f7e8c70b2fa35656,baby teeth,vague,3,1,0,2,0,0,0,0,0,0,0,2,2
+P_f7e8c70b2fa35656,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_f7e8c70b2fa35656,bird eggs,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_f7e8c70b2fa35656,cheetah,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_f7e8c70b2fa35656,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f7e8c70b2fa35656,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f7e8c70b2fa35656,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f7e8c70b2fa35656,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f938526576b566ed,baby teeth,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f938526576b566ed,bats,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f938526576b566ed,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_f938526576b566ed,cheetah,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f938526576b566ed,leaves,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_f938526576b566ed,polar bears,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f938526576b566ed,sea salt,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f938526576b566ed,stars,vague,2,1,0,0,0,0,0,0,1,0,0,1,1
+P_f97efe99fab924f8,baby teeth,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_f97efe99fab924f8,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_f97efe99fab924f8,bird eggs,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_f97efe99fab924f8,cheetah,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_f97efe99fab924f8,leaves,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f97efe99fab924f8,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_f97efe99fab924f8,sea salt,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_f97efe99fab924f8,stars,informative,2,1,0,1,0,0,0,0,0,0,0,1,1
+P_f9fdc362a7936ad4,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f9fdc362a7936ad4,bats,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_f9fdc362a7936ad4,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_f9fdc362a7936ad4,cheetah,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_f9fdc362a7936ad4,leaves,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_f9fdc362a7936ad4,polar bears,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_f9fdc362a7936ad4,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_f9fdc362a7936ad4,stars,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_fa03295c56c30a58,baby teeth,informative,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_fa03295c56c30a58,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fa03295c56c30a58,bird eggs,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_fa03295c56c30a58,cheetah,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_fa03295c56c30a58,leaves,vague,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_fa03295c56c30a58,polar bears,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fa03295c56c30a58,sea salt,informative,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_fa03295c56c30a58,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fa338f3a13d83e8b,baby teeth,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fa338f3a13d83e8b,bats,vague,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_fa338f3a13d83e8b,bird eggs,informative,5,1,0,0,0,0,0,0,1,0,0,1,1
+P_fa338f3a13d83e8b,cheetah,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_fa338f3a13d83e8b,leaves,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_fa338f3a13d83e8b,polar bears,vague,5,1,0,1,0,0,0,0,0,0,0,1,1
+P_fa338f3a13d83e8b,sea salt,informative,4,1,0,0,0,0,0,0,2,0,0,2,2
+P_fa338f3a13d83e8b,stars,vague,4,1,0,0,0,0,0,0,1,0,0,1,1
+P_fc149279eeec91f0,baby teeth,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fc149279eeec91f0,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fc149279eeec91f0,bird eggs,informative,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_fc149279eeec91f0,cheetah,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fc149279eeec91f0,leaves,vague,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fc149279eeec91f0,polar bears,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fc149279eeec91f0,sea salt,vague,3,1,0,1,0,0,0,0,0,0,0,1,1
+P_fc149279eeec91f0,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fc8b5344651cee19,baby teeth,vague,2,1,0,0,1,0,0,0,0,0,0,1,1
+P_fc8b5344651cee19,bats,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fc8b5344651cee19,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fc8b5344651cee19,cheetah,vague,1,0,0,0,0,0,0,0,0,0,0,0,0
+P_fc8b5344651cee19,leaves,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fc8b5344651cee19,polar bears,informative,3,0,0,0,0,0,0,0,0,0,0,0,0
+P_fc8b5344651cee19,sea salt,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_fc8b5344651cee19,stars,vague,2,1,0,0,0,0,0,0,0,1,0,0,1
+P_fdb207ea25a4f790,baby teeth,informative,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_fdb207ea25a4f790,bats,vague,1,1,0,0,1,0,0,0,0,0,0,1,1
+P_fdb207ea25a4f790,bird eggs,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fdb207ea25a4f790,cheetah,vague,2,0,0,0,0,0,0,0,0,0,0,0,0
+P_fdb207ea25a4f790,leaves,vague,4,0,0,0,0,0,0,0,0,0,0,0,0
+P_fdb207ea25a4f790,polar bears,vague,4,1,0,1,0,0,0,0,0,0,0,1,1
+P_fdb207ea25a4f790,sea salt,informative,5,0,0,0,0,0,0,0,0,0,0,0,0
+P_fdb207ea25a4f790,stars,informative,5,0,0,0,0,0,0,0,0,0,0,0,0

@@ -1,0 +1,12 @@
+{
+  "files": {
+    "people": "participants.csv",
+    "coding": "followup_codes.csv"
+  },
+  "sha256": {
+    "people": "20f0e6c769f0908378997e992605b831a62ac1e81ad7f9e482243a006c98b21c",
+    "coding": "fe08d3dd1224a9eed46c345c4da9f8e8a9c51decb66240292ce700a890e88b76"
+  },
+  "failed_checks_to_exclude": 2,
+  "exclude_ids": []
+}

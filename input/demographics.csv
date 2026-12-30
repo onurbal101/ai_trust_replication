@@ -1,0 +1,14 @@
+sample,statistic,value
+final_sample,N,314.0
+final_sample,age_mean,19.506369426751593
+final_sample,age_sd,1.3116427048295498
+final_sample,age_min,18.0
+final_sample,age_max,24.0
+final_sample,female_n,213.0
+final_sample,male_n,101.0
+final_sample,prior_AI_use_n,313.0
+final_sample,AI_frequency_rarely_never_n,6.0
+final_sample,AI_frequency_few_times_month_n,28.0
+final_sample,AI_frequency_few_times_week_n,89.0
+final_sample,AI_frequency_at_least_daily_n,190.0
+final_sample,AI_frequency_missing_n,1.0

@@ -1,0 +1,122 @@
+{
+  "tables": [
+    {
+      "table": "summary",
+      "rows": 2,
+      "max_absolute_difference": {
+        "trials": 0.0,
+        "trust_sd": 5.773159728050814e-15,
+        "trust": 8.881784197001252e-16,
+        "yes": 0.0,
+        "choice_rate": 5.551115123125783e-17,
+        "attempted": 0.0,
+        "written": 0.0,
+        "attempted_rate": 2.7755575615628914e-17,
+        "written_rate": 2.7755575615628914e-17,
+        "capped_attempts": 0.0,
+        "attempts": 0.0,
+        "completed": 0.0,
+        "yes_without_completion": 0.0
+      }
+    },
+    {
+      "table": "scales",
+      "rows": 21,
+      "max_absolute_difference": {
+        "n": 0.0,
+        "mean": 8.881784197001252e-16,
+        "sd": 1.9984014443252818e-15,
+        "alpha_n": 0.0,
+        "alpha": 7.216449660063518e-16
+      }
+    },
+    {
+      "table": "correlations",
+      "rows": 25,
+      "max_absolute_difference": {
+        "n": 0.0,
+        "r": 4.440892098500626e-16,
+        "lower": 3.885780586188048e-16,
+        "upper": 4.996003610813204e-16,
+        "p": 1.7763568394002505e-15,
+        "q": 1.7763568394002505e-15
+      }
+    },
+    {
+      "table": "terms",
+      "rows": 422,
+      "max_absolute_difference": {
+        "estimate": 2.764303339397589e-06,
+        "se": 0.0002148881753449433,
+        "p": 0.001030943522777425,
+        "lower": 0.0004209082893595062,
+        "upper": 0.0004214378793998552
+      }
+    },
+    {
+      "table": "diagnostics",
+      "rows": 36,
+      "max_absolute_difference": {
+        "people": 0.0,
+        "trials": 0.0,
+        "log_likelihood": 3.032282620551996e-07,
+        "aic": 6.064565241103992e-07
+      }
+    },
+    {
+      "table": "slopes",
+      "rows": 62,
+      "max_absolute_difference": {
+        "estimate": 2.6208910733349633e-07,
+        "se": 8.324898156060467e-06,
+        "lower": 1.6388950637769018e-05,
+        "upper": 1.6244050483976702e-05
+      }
+    },
+    {
+      "table": "interactions",
+      "rows": 31,
+      "max_absolute_difference": {
+        "estimate": 3.0339842485571644e-07,
+        "se": 7.193418163353726e-07,
+        "p": 0.0009400502066043426,
+        "lower": 1.4584535909800689e-06,
+        "upper": 1.3726475482107175e-06,
+        "q": 0.0018097708242016397
+      }
+    },
+    {
+      "table": "frequency",
+      "rows": 4,
+      "max_absolute_difference": {
+        "statistic": 4.081648512510583e-07,
+        "df": 0.0,
+        "p": 1.2526792352984123e-10
+      }
+    }
+  ],
+  "followups": {
+    "models": {
+      "people": 0.0,
+      "count": 0.0,
+      "coefficient": 6.217248937900877e-15,
+      "se": 1.4432899320127035e-15,
+      "p": 1.2212453270876722e-15,
+      "odds_ratio": 6.661338147750939e-16,
+      "lower": 1.1102230246251565e-15,
+      "upper": 3.1086244689504383e-15,
+      "q": 1.4432899320127035e-15
+    },
+    "counts": {
+      "messages": 0.0,
+      "trials_with_code": 0.0,
+      "trials": 0.0,
+      "trial_pct": 8.881784197001252e-16,
+      "message_pct": 8.881784197001252e-16
+    }
+  },
+  "adjusted_disagreements": [],
+  "raw_disagreements": [
+    "trust.Intuitive"
+  ]
+}

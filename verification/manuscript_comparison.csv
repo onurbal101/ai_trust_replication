@@ -1,0 +1,7 @@
+"family","outcome","n_tests","minimum_p_FDR","maximum_p_FDR","all_converged","singular_count","near_boundary_count","failed_fits","printed_minimum","matches_printed_rounding"
+"Godspeed","category_composition",25,0.0899573637866522,0.880798325222447,TRUE,0,0,0,0.09,TRUE
+"Godspeed","category_occurrence",25,0.469299301303028,0.992220115473993,TRUE,0,0,0,0.414,FALSE
+"Godspeed","written_followup",5,0.522823680672049,0.887607555171316,TRUE,0,0,0,0.523,TRUE
+"UCLA_MAILS","category_composition",10,0.136305610392842,0.987491163979892,TRUE,0,0,0,0.136,TRUE
+"UCLA_MAILS","category_occurrence",10,0.542271396512338,0.926903934588107,TRUE,0,0,0,0.54,FALSE
+"UCLA_MAILS","written_followup",2,0.750286815128602,0.750286815128602,TRUE,0,0,0,0.75,TRUE

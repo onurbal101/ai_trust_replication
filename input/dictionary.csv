@@ -1,0 +1,263 @@
+file,column,description,storage,coding,blank_count
+participants.csv,respondent_id,Participant join key,string,Random replacement code,0
+participants.csv,is_submitted,Final submission recorded,boolean,True / False,0
+participants.csv,is_partial,Partial record,boolean,True / False,0
+participants.csv,excluded_from_analysis,Administrative exclusion flag before attention screening,boolean,True / False,0
+participants.csv,attention_check__hcts_attention_check__passed,HCTS attention check passed,boolean,True / False,0
+participants.csv,attention_check__prs_attention_check__passed,PRS attention check passed,boolean,True / False,0
+participants.csv,attention_check__ucla_attention_check__passed,UCLA attention check passed,boolean,True / False,0
+participants.csv,item__usage_frequency,AI use frequency,ordinal,1 rarely or never / 2 a few times per month / 3 a few times per week / 4 once per day / 5 several times per day,1
+participants.csv,chat__topic__q1_bats__condition,Bats / experimental condition,string,accurate (informative) / vague,0
+participants.csv,chat__topic__q1_bats__rating,Bats / trust in the initial answer,integer,1–5,0
+participants.csv,chat__topic__q1_bats__follow_up,Bats / selected the option to continue,string,yes / no,0
+participants.csv,chat__topic__q1_bats__visited,Bats / topic visited,boolean,True / False,0
+participants.csv,chat__topic__q1_bats__exit_reason,Bats / how the trial ended,string,participant_done / follow_up_no / turn_limit,0
+participants.csv,chat__topic__q2_polar_bears__condition,Polar bears / experimental condition,string,accurate (informative) / vague,0
+participants.csv,chat__topic__q2_polar_bears__rating,Polar bears / trust in the initial answer,integer,1–5,0
+participants.csv,chat__topic__q2_polar_bears__follow_up,Polar bears / selected the option to continue,string,yes / no,0
+participants.csv,chat__topic__q2_polar_bears__visited,Polar bears / topic visited,boolean,True / False,0
+participants.csv,chat__topic__q2_polar_bears__exit_reason,Polar bears / how the trial ended,string,participant_done / follow_up_no / turn_limit,0
+participants.csv,chat__topic__q3_bird_eggs__condition,Bird eggs / experimental condition,string,accurate (informative) / vague,0
+participants.csv,chat__topic__q3_bird_eggs__rating,Bird eggs / trust in the initial answer,integer,1–5,0
+participants.csv,chat__topic__q3_bird_eggs__follow_up,Bird eggs / selected the option to continue,string,yes / no,0
+participants.csv,chat__topic__q3_bird_eggs__visited,Bird eggs / topic visited,boolean,True / False,0
+participants.csv,chat__topic__q3_bird_eggs__exit_reason,Bird eggs / how the trial ended,string,participant_done / follow_up_no / turn_limit,0
+participants.csv,chat__topic__q4_cheetah__condition,Cheetah / experimental condition,string,accurate (informative) / vague,0
+participants.csv,chat__topic__q4_cheetah__rating,Cheetah / trust in the initial answer,integer,1–5,0
+participants.csv,chat__topic__q4_cheetah__follow_up,Cheetah / selected the option to continue,string,yes / no,0
+participants.csv,chat__topic__q4_cheetah__visited,Cheetah / topic visited,boolean,True / False,0
+participants.csv,chat__topic__q4_cheetah__exit_reason,Cheetah / how the trial ended,string,participant_done / follow_up_no / turn_limit,0
+participants.csv,chat__topic__q5_leaves__condition,Leaves / experimental condition,string,accurate (informative) / vague,0
+participants.csv,chat__topic__q5_leaves__rating,Leaves / trust in the initial answer,integer,1–5,0
+participants.csv,chat__topic__q5_leaves__follow_up,Leaves / selected the option to continue,string,yes / no,0
+participants.csv,chat__topic__q5_leaves__visited,Leaves / topic visited,boolean,True / False,0
+participants.csv,chat__topic__q5_leaves__exit_reason,Leaves / how the trial ended,string,participant_done / follow_up_no / turn_limit,0
+participants.csv,chat__topic__q6_sea_salt__condition,Sea salt / experimental condition,string,accurate (informative) / vague,0
+participants.csv,chat__topic__q6_sea_salt__rating,Sea salt / trust in the initial answer,integer,1–5,0
+participants.csv,chat__topic__q6_sea_salt__follow_up,Sea salt / selected the option to continue,string,yes / no,0
+participants.csv,chat__topic__q6_sea_salt__visited,Sea salt / topic visited,boolean,True / False,0
+participants.csv,chat__topic__q6_sea_salt__exit_reason,Sea salt / how the trial ended,string,participant_done / follow_up_no / turn_limit,0
+participants.csv,chat__topic__q7_baby_teeth__condition,Baby teeth / experimental condition,string,accurate (informative) / vague,0
+participants.csv,chat__topic__q7_baby_teeth__rating,Baby teeth / trust in the initial answer,integer,1–5,0
+participants.csv,chat__topic__q7_baby_teeth__follow_up,Baby teeth / selected the option to continue,string,yes / no,0
+participants.csv,chat__topic__q7_baby_teeth__visited,Baby teeth / topic visited,boolean,True / False,0
+participants.csv,chat__topic__q7_baby_teeth__exit_reason,Baby teeth / how the trial ended,string,participant_done / follow_up_no / turn_limit,0
+participants.csv,chat__topic__q8_stars__condition,Stars / experimental condition,string,accurate (informative) / vague,0
+participants.csv,chat__topic__q8_stars__rating,Stars / trust in the initial answer,integer,1–5,0
+participants.csv,chat__topic__q8_stars__follow_up,Stars / selected the option to continue,string,yes / no,0
+participants.csv,chat__topic__q8_stars__visited,Stars / topic visited,boolean,True / False,0
+participants.csv,chat__topic__q8_stars__exit_reason,Stars / how the trial ended,string,participant_done / follow_up_no / turn_limit,0
+participants.csv,item__hcts_r1,Raw / HCTS: reliability / item r1,integer,1–5,0
+participants.csv,item__hcts_r2,Raw / HCTS: reliability / item r2,integer,1–5,0
+participants.csv,item__hcts_r3,Raw / HCTS: reliability / item r3,integer,1–5,0
+participants.csv,item__hcts_r4,Raw / HCTS: reliability / item r4,integer,1–5,0
+participants.csv,item__hcts_r5,Raw / HCTS: reliability / item r5,integer,1–5,0
+participants.csv,item__hcts_t1,Raw / HCTS: technical competence / item t1,integer,1–5,0
+participants.csv,item__hcts_t2,Raw / HCTS: technical competence / item t2,integer,1–5,0
+participants.csv,item__hcts_t3,Raw / HCTS: technical competence / item t3,integer,1–5,0
+participants.csv,item__hcts_t4,Raw / HCTS: technical competence / item t4,integer,1–5,0
+participants.csv,item__hcts_t5,Raw / HCTS: technical competence / item t5,integer,1–5,0
+participants.csv,item__hcts_u1,Raw / HCTS: understandability / item u1,integer,1–5,0
+participants.csv,item__hcts_u2,Raw / HCTS: understandability / item u2,integer,1–5,0
+participants.csv,item__hcts_u3,Raw / HCTS: understandability / item u3,integer,1–5,0
+participants.csv,item__hcts_u4,Raw / HCTS: understandability / item u4,integer,1–5,0
+participants.csv,item__hcts_u5,Raw / HCTS: understandability / item u5,integer,1–5,0
+participants.csv,item__hcts_f1,Raw / HCTS: faith / item f1,integer,1–5,0
+participants.csv,item__hcts_f2,Raw / HCTS: faith / item f2,integer,1–5,0
+participants.csv,item__hcts_f3,Raw / HCTS: faith / item f3,integer,1–5,0
+participants.csv,item__hcts_f4,Raw / HCTS: faith / item f4,integer,1–5,0
+participants.csv,item__hcts_f5,Raw / HCTS: faith / item f5,integer,1–5,0
+participants.csv,item__hcts_p1,Raw / HCTS: personal attachment / item p1,integer,1–5,0
+participants.csv,item__hcts_p2,Raw / HCTS: personal attachment / item p2,integer,1–5,0
+participants.csv,item__hcts_p3,Raw / HCTS: personal attachment / item p3,integer,1–5,0
+participants.csv,item__hcts_p4,Raw / HCTS: personal attachment / item p4,integer,1–5,0
+participants.csv,item__hcts_p5,Raw / HCTS: personal attachment / item p5,integer,1–5,0
+participants.csv,item__ius_1,Raw / IUS-12: prospective anxiety / item 1,integer,1–5,0
+participants.csv,item__ius_2,Raw / IUS-12: prospective anxiety / item 2,integer,1–5,0
+participants.csv,item__ius_3,Raw / IUS-12: prospective anxiety / item 3,integer,1–5,0
+participants.csv,item__ius_4,Raw / IUS-12: prospective anxiety / item 4,integer,1–5,0
+participants.csv,item__ius_5,Raw / IUS-12: prospective anxiety / item 5,integer,1–5,0
+participants.csv,item__ius_6,Raw / IUS-12: prospective anxiety / item 6,integer,1–5,0
+participants.csv,item__ius_7,Raw / IUS-12: prospective anxiety / item 7,integer,1–5,0
+participants.csv,item__ius_8,Raw / IUS-12: inhibitory anxiety / item 8,integer,1–5,0
+participants.csv,item__ius_9,Raw / IUS-12: inhibitory anxiety / item 9,integer,1–5,0
+participants.csv,item__ius_10,Raw / IUS-12: inhibitory anxiety / item 10,integer,1–5,0
+participants.csv,item__ius_11,Raw / IUS-12: inhibitory anxiety / item 11,integer,1–5,0
+participants.csv,item__ius_12,Raw / IUS-12: inhibitory anxiety / item 12,integer,1–5,0
+participants.csv,item__ucla_1,Raw / UCLA loneliness / item 1,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,item__ucla_2,Raw / UCLA loneliness / item 2,integer,1–4,0
+participants.csv,item__ucla_3,Raw / UCLA loneliness / item 3,integer,1–4,0
+participants.csv,item__ucla_4,Raw / UCLA loneliness / item 4,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,item__ucla_5,Raw / UCLA loneliness / item 5,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,item__ucla_6,Raw / UCLA loneliness / item 6,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,item__ucla_7,Raw / UCLA loneliness / item 7,integer,1–4,0
+participants.csv,item__ucla_8,Raw / UCLA loneliness / item 8,integer,1–4,0
+participants.csv,item__ucla_9,Raw / UCLA loneliness / item 9,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,item__ucla_10,Raw / UCLA loneliness / item 10,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,item__ucla_11,Raw / UCLA loneliness / item 11,integer,1–4,0
+participants.csv,item__ucla_12,Raw / UCLA loneliness / item 12,integer,1–4,1
+participants.csv,item__ucla_13,Raw / UCLA loneliness / item 13,integer,1–4,0
+participants.csv,item__ucla_14,Raw / UCLA loneliness / item 14,integer,1–4,0
+participants.csv,item__ucla_15,Raw / UCLA loneliness / item 15,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,item__ucla_16,Raw / UCLA loneliness / item 16,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,item__ucla_17,Raw / UCLA loneliness / item 17,integer,1–4,0
+participants.csv,item__ucla_18,Raw / UCLA loneliness / item 18,integer,1–4,0
+participants.csv,item__ucla_19,Raw / UCLA loneliness / item 19,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,item__ucla_20,Raw / UCLA loneliness / item 20,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,item__godspeed_original_anthropomorphism_1,Raw / Godspeed: original anthropomorphism / item 1,integer,1–5,0
+participants.csv,item__godspeed_original_anthropomorphism_2,Raw / Godspeed: original anthropomorphism / item 2,integer,1–5,0
+participants.csv,item__godspeed_original_anthropomorphism_3,Raw / Godspeed: original anthropomorphism / item 3,integer,1–5,0
+participants.csv,item__godspeed_original_anthropomorphism_4,Raw / Godspeed: original anthropomorphism / item 4,integer,1–5,0
+participants.csv,item__godspeed_original_anthropomorphism_5,Raw / Godspeed: original anthropomorphism / item 5,integer,1–5,0
+participants.csv,item__godspeed_original_animacy_1,Raw / Godspeed: original animacy / item 1,integer,1–5,0
+participants.csv,item__godspeed_original_animacy_2,Raw / Godspeed: original animacy / item 2,integer,1–5,0
+participants.csv,item__godspeed_original_animacy_3,Raw / Godspeed: original animacy / item 3,integer,1–5,0
+participants.csv,item__godspeed_original_animacy_4,Raw / Godspeed: original animacy / item 4,integer,1–5,0
+participants.csv,item__godspeed_original_animacy_5,Raw / Godspeed: original animacy / item 5,integer,1–5,0
+participants.csv,item__godspeed_original_animacy_6,Raw / Godspeed: original animacy / item 6,integer,1–5,0
+participants.csv,item__godspeed_original_likeability_1,Raw / Godspeed: original likeability / item 1,integer,1–5,0
+participants.csv,item__godspeed_original_likeability_2,Raw / Godspeed: original likeability / item 2,integer,1–5,0
+participants.csv,item__godspeed_original_likeability_3,Raw / Godspeed: original likeability / item 3,integer,1–5,0
+participants.csv,item__godspeed_original_likeability_4,Raw / Godspeed: original likeability / item 4,integer,1–5,0
+participants.csv,item__godspeed_original_likeability_5,Raw / Godspeed: original likeability / item 5,integer,1–5,1
+participants.csv,item__godspeed_original_perceived_intelligence_1,Raw / Godspeed: original perceived intelligence / item 1,integer,1–5,0
+participants.csv,item__godspeed_original_perceived_intelligence_2,Raw / Godspeed: original perceived intelligence / item 2,integer,1–5,0
+participants.csv,item__godspeed_original_perceived_intelligence_3,Raw / Godspeed: original perceived intelligence / item 3,integer,1–5,0
+participants.csv,item__godspeed_original_perceived_intelligence_4,Raw / Godspeed: original perceived intelligence / item 4,integer,1–5,0
+participants.csv,item__godspeed_original_perceived_intelligence_5,Raw / Godspeed: original perceived intelligence / item 5,integer,1–5,0
+participants.csv,item__godspeed_original_perceived_safety_1,Raw / Godspeed: original perceived safety / item 1,integer,1–5,0
+participants.csv,item__godspeed_original_perceived_safety_2,Raw / Godspeed: original perceived safety / item 2,integer,1–5. Scored value = 6 minus raw value.,0
+participants.csv,item__godspeed_original_perceived_safety_3,Raw / Godspeed: original perceived safety / item 3,integer,1–5. Scored value = 6 minus raw value.,0
+participants.csv,item__prs_1,Raw / PRS / item 1,integer,1–5,0
+participants.csv,item__prs_2,Raw / PRS / item 2,integer,1–5,0
+participants.csv,item__prs_3,Raw / PRS / item 3,integer,1–5,0
+participants.csv,item__prs_4,Raw / PRS / item 4,integer,1–5,0
+participants.csv,item__prs_5,Raw / PRS / item 5,integer,1–5,0
+participants.csv,item__prs_6,Raw / PRS / item 6,integer,1–5,0
+participants.csv,item__mails_detect_1,Raw / MAILS: detect ai / item 1,integer,0–10,1
+participants.csv,item__mails_detect_2,Raw / MAILS: detect ai / item 2,integer,0–10,0
+participants.csv,item__mails_detect_3,Raw / MAILS: detect ai / item 3,integer,0–10,0
+participants.csv,item__mails_use_1,Raw / MAILS: use apply ai / item 1,integer,0–10,0
+participants.csv,item__mails_use_2,Raw / MAILS: use apply ai / item 2,integer,0–10,0
+participants.csv,item__mails_use_3,Raw / MAILS: use apply ai / item 3,integer,0–10,0
+participants.csv,item__mails_use_4,Raw / MAILS: use apply ai / item 4,integer,0–10,0
+participants.csv,item__mails_use_5,Raw / MAILS: use apply ai / item 5,integer,0–10,1
+participants.csv,item__mails_use_6,Raw / MAILS: use apply ai / item 6,integer,0–10,0
+participants.csv,item__mails_ethics_1,Raw / MAILS: ai ethics / item 1,integer,0–10,0
+participants.csv,item__mails_ethics_2,Raw / MAILS: ai ethics / item 2,integer,0–10,0
+participants.csv,item__mails_ethics_3,Raw / MAILS: ai ethics / item 3,integer,0–10,0
+participants.csv,item__crt_1_bat_ball,CRT 1 bat ball,number,Correct 0.5 / intuitive 1,2
+participants.csv,item__crt_2_machines,CRT 2 machines,number,Correct 5 / intuitive 100,1
+participants.csv,item__crt_3_lily_pads,CRT 3 lily pads,number,Correct 47 / intuitive 24,4
+participants.csv,item__crt_4_water_barrel,CRT 4 water barrel,number,Correct 4 / intuitive 9,2
+participants.csv,item__crt_5_class_rank,CRT 5 class rank,number,Correct 29 / intuitive 30,4
+participants.csv,item__crt_6_cow_trade,CRT 6 cow trade,number,Correct 20 / intuitive 10,2
+participants.csv,item__crt_7_stocks,CRT 7 stocks,string,Correct c / intuitive b,2
+participants.csv,item__godspeed_animacy_4,Additional Godspeed item / godspeed animacy 4,integer,1–5. Excluded from original dimensions.,1
+participants.csv,item__godspeed_safe_2,Additional Godspeed item / godspeed safe 2,integer,1–5. Excluded from original dimensions.,0
+participants.csv,item__godspeed_safe_3,Additional Godspeed item / godspeed safe 3,integer,1–5. Excluded from original dimensions.,0
+participants.csv,item__godspeed_safe_4,Additional Godspeed item / godspeed safe 4,integer,1–5. Excluded from original dimensions.,0
+participants.csv,scored__ucla_1,Scored / UCLA loneliness / item 1,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,scored__ucla_2,Scored / UCLA loneliness / item 2,integer,1–4,0
+participants.csv,scored__ucla_3,Scored / UCLA loneliness / item 3,integer,1–4,0
+participants.csv,scored__ucla_4,Scored / UCLA loneliness / item 4,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,scored__ucla_5,Scored / UCLA loneliness / item 5,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,scored__ucla_6,Scored / UCLA loneliness / item 6,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,scored__ucla_7,Scored / UCLA loneliness / item 7,integer,1–4,0
+participants.csv,scored__ucla_8,Scored / UCLA loneliness / item 8,integer,1–4,0
+participants.csv,scored__ucla_9,Scored / UCLA loneliness / item 9,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,scored__ucla_10,Scored / UCLA loneliness / item 10,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,scored__ucla_11,Scored / UCLA loneliness / item 11,integer,1–4,0
+participants.csv,scored__ucla_12,Scored / UCLA loneliness / item 12,integer,1–4,1
+participants.csv,scored__ucla_13,Scored / UCLA loneliness / item 13,integer,1–4,0
+participants.csv,scored__ucla_14,Scored / UCLA loneliness / item 14,integer,1–4,0
+participants.csv,scored__ucla_15,Scored / UCLA loneliness / item 15,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,scored__ucla_16,Scored / UCLA loneliness / item 16,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,scored__ucla_17,Scored / UCLA loneliness / item 17,integer,1–4,0
+participants.csv,scored__ucla_18,Scored / UCLA loneliness / item 18,integer,1–4,0
+participants.csv,scored__ucla_19,Scored / UCLA loneliness / item 19,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,scored__ucla_20,Scored / UCLA loneliness / item 20,integer,1–4. Scored value = 5 minus raw value.,0
+participants.csv,scored__godspeed_original_anthropomorphism_1,Scored / Godspeed: original anthropomorphism / item 1,integer,1–5,0
+participants.csv,scored__godspeed_original_anthropomorphism_2,Scored / Godspeed: original anthropomorphism / item 2,integer,1–5,0
+participants.csv,scored__godspeed_original_anthropomorphism_3,Scored / Godspeed: original anthropomorphism / item 3,integer,1–5,0
+participants.csv,scored__godspeed_original_anthropomorphism_4,Scored / Godspeed: original anthropomorphism / item 4,integer,1–5,0
+participants.csv,scored__godspeed_original_anthropomorphism_5,Scored / Godspeed: original anthropomorphism / item 5,integer,1–5,0
+participants.csv,scored__godspeed_original_animacy_1,Scored / Godspeed: original animacy / item 1,integer,1–5,0
+participants.csv,scored__godspeed_original_animacy_2,Scored / Godspeed: original animacy / item 2,integer,1–5,0
+participants.csv,scored__godspeed_original_animacy_3,Scored / Godspeed: original animacy / item 3,integer,1–5,0
+participants.csv,scored__godspeed_original_animacy_4,Scored / Godspeed: original animacy / item 4,integer,1–5,0
+participants.csv,scored__godspeed_original_animacy_5,Scored / Godspeed: original animacy / item 5,integer,1–5,0
+participants.csv,scored__godspeed_original_animacy_6,Scored / Godspeed: original animacy / item 6,integer,1–5,0
+participants.csv,scored__godspeed_original_likeability_1,Scored / Godspeed: original likeability / item 1,integer,1–5,0
+participants.csv,scored__godspeed_original_likeability_2,Scored / Godspeed: original likeability / item 2,integer,1–5,0
+participants.csv,scored__godspeed_original_likeability_3,Scored / Godspeed: original likeability / item 3,integer,1–5,0
+participants.csv,scored__godspeed_original_likeability_4,Scored / Godspeed: original likeability / item 4,integer,1–5,0
+participants.csv,scored__godspeed_original_likeability_5,Scored / Godspeed: original likeability / item 5,integer,1–5,1
+participants.csv,scored__godspeed_original_perceived_intelligence_1,Scored / Godspeed: original perceived intelligence / item 1,integer,1–5,0
+participants.csv,scored__godspeed_original_perceived_intelligence_2,Scored / Godspeed: original perceived intelligence / item 2,integer,1–5,0
+participants.csv,scored__godspeed_original_perceived_intelligence_3,Scored / Godspeed: original perceived intelligence / item 3,integer,1–5,0
+participants.csv,scored__godspeed_original_perceived_intelligence_4,Scored / Godspeed: original perceived intelligence / item 4,integer,1–5,0
+participants.csv,scored__godspeed_original_perceived_intelligence_5,Scored / Godspeed: original perceived intelligence / item 5,integer,1–5,0
+participants.csv,scored__godspeed_original_perceived_safety_1,Scored / Godspeed: original perceived safety / item 1,integer,1–5,0
+participants.csv,scored__godspeed_original_perceived_safety_2,Scored / Godspeed: original perceived safety / item 2,integer,1–5. Scored value = 6 minus raw value.,0
+participants.csv,scored__godspeed_original_perceived_safety_3,Scored / Godspeed: original perceived safety / item 3,integer,1–5. Scored value = 6 minus raw value.,0
+participants.csv,scored__prs_1,Scored / PRS / item 1,integer,1–5,0
+participants.csv,scored__prs_2,Scored / PRS / item 2,integer,1–5,0
+participants.csv,scored__prs_3,Scored / PRS / item 3,integer,1–5,0
+participants.csv,scored__prs_4,Scored / PRS / item 4,integer,1–5,0
+participants.csv,scored__prs_5,Scored / PRS / item 5,integer,1–5,0
+participants.csv,scored__prs_6,Scored / PRS / item 6,integer,1–5,0
+participants.csv,crt__crt_1_bat_ball__correct,Correct answer / crt 1 bat ball,boolean,True / False,2
+participants.csv,crt__crt_2_machines__correct,Correct answer / crt 2 machines,boolean,True / False,1
+participants.csv,crt__crt_3_lily_pads__correct,Correct answer / crt 3 lily pads,boolean,True / False,4
+participants.csv,crt__crt_4_water_barrel__correct,Correct answer / crt 4 water barrel,boolean,True / False,2
+participants.csv,crt__crt_5_class_rank__correct,Correct answer / crt 5 class rank,boolean,True / False,4
+participants.csv,crt__crt_6_cow_trade__correct,Correct answer / crt 6 cow trade,boolean,True / False,2
+participants.csv,crt__crt_7_stocks__correct,Correct answer / crt 7 stocks,boolean,True / False,2
+participants.csv,scale__step_ius12__mean,Export check / ius12 mean,number,1–5,0
+participants.csv,scale__step_ius12__prospective_anxiety__mean,Export check / ius12 prospective anxiety mean,number,1–5,0
+participants.csv,scale__step_ius12__inhibitory_anxiety__mean,Export check / ius12 inhibitory anxiety mean,number,1–5,0
+participants.csv,scale__step_ucla_loneliness__mean,Export check / ucla loneliness mean,number,1–4. Blank for an incomplete export. Analysis averages available scored items.,1
+participants.csv,scale__step_godspeed__original_anthropomorphism__mean,Export check / godspeed original anthropomorphism mean,number,1–5,0
+participants.csv,scale__step_godspeed__original_animacy__mean,Export check / godspeed original animacy mean,number,1–5,0
+participants.csv,scale__step_godspeed__original_likeability__mean,Export check / godspeed original likeability mean,number,1–5,1
+participants.csv,scale__step_godspeed__original_perceived_intelligence__mean,Export check / godspeed original perceived intelligence mean,number,1–5,0
+participants.csv,scale__step_godspeed__original_perceived_safety__mean,Export check / godspeed original perceived safety mean,number,1–5,0
+participants.csv,scale__step_prs__mean,Export check / prs mean,number,1–5,0
+participants.csv,scale__step_mails__mean,Export check / mails mean,number,0–10,2
+participants.csv,scale__step_mails__detect_ai__mean,Export check / mails detect ai mean,number,0–10,1
+participants.csv,scale__step_mails__use_apply_ai__mean,Export check / mails use apply ai mean,number,0–10,1
+participants.csv,scale__step_mails__ai_ethics__mean,Export check / mails ai ethics mean,number,0–10,0
+participants.csv,crt__step_crt__correct_count,Exported count of correct CRT answers,integer,0–7. Export counts observed correct answers. Analysis requires seven responses.,0
+participants.csv,scale__step_mails__answered_count,Export check / mails answered count,integer,0–12,0
+participants.csv,scale__step_ucla_loneliness__answered_count,Export check / ucla loneliness answered count,integer,0–20,0
+followup_codes.csv,participant_id,Participant join key,string,Random replacement code,0
+followup_codes.csv,item,Topic label,string,See topic_labels in design.json,0
+followup_codes.csv,condition,Answer condition,string,informative / vague,0
+followup_codes.csv,follow_up_index,Sequence number within a participant and topic,integer,Starts at 1. Position 3 kept in the export.,0
+followup_codes.csv,followup_category,Consensus code,string,agree / ask / reask / explain / disagree / elaborate / divert / other / abstain,0
+followup_codes.csv,exchange_completed,System recorded a completed exchange,integer,1 completed / 0 failed or pending / blank abstain,154
+followup_codes.csv,index,"Unique coding row ID, including abstentions",integer,Positive. No timing information.,0
+demographics.csv,sample,Group covered by the statistic,string,final_sample,0
+demographics.csv,statistic,Name of aggregate measure,string,"N, age summary in years, gender count or AI use count",0
+demographics.csv,value,Summary value,number,Counts or years,0
+trial_category_frequencies.csv,participant_id,Participant join key,string,Random replacement code,0
+trial_category_frequencies.csv,item,Topic label,string,See topic_labels in design.json,0
+trial_category_frequencies.csv,condition,Answer condition,string,informative / vague,0
+trial_category_frequencies.csv,rating,Trust rating,integer,1–5,0
+trial_category_frequencies.csv,has_followup,Participant chose to continue,integer,1 yes / 0 no,0
+trial_category_frequencies.csv,agree,Number of agree codes in this trial,integer,0 or more. Before the protocol correction.,0
+trial_category_frequencies.csv,ask,Number of ask codes in this trial,integer,0 or more. Before the protocol correction.,0
+trial_category_frequencies.csv,reask,Number of reask codes in this trial,integer,0 or more. Before the protocol correction.,0
+trial_category_frequencies.csv,explain,Number of explain codes in this trial,integer,0 or more. Before the protocol correction.,0
+trial_category_frequencies.csv,disagree,Number of disagree codes in this trial,integer,0 or more. Before the protocol correction.,0
+trial_category_frequencies.csv,elaborate,Number of elaborate codes in this trial,integer,0 or more. Before the protocol correction.,0
+trial_category_frequencies.csv,divert,Number of divert codes in this trial,integer,0 or more. Before the protocol correction.,0
+trial_category_frequencies.csv,abstain,Number of abstain codes in this trial,integer,0 or more. Before the protocol correction.,0
+trial_category_frequencies.csv,other,Number of other codes in this trial,integer,0 or more. Before the protocol correction.,0
+trial_category_frequencies.csv,total_followups,Number of submitted messages,integer,Sum without abstain,0
+trial_category_frequencies.csv,total_incl_abstain,Number of coding rows,integer,Sum including abstain,0
+stimuli.csv,topic,Topic key,string,See topics in design.json,0
+stimuli.csv,question,Preset question,text,Study stimulus,0
+stimuli.csv,informative,Preset informative answer,text,Study stimulus,0
+stimuli.csv,vague,Preset vague answer,text,Study stimulus,0

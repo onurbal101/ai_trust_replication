@@ -1,0 +1,10 @@
+method,family,outcome,tests,replaced,excluded,reference_min,sensitivity_min,raw_changes,adjusted_changes,adjusted_below_05
+tight_21,Godspeed,category_occurrence,25,4,0,0.4692617938314064,0.4144091237023874,0,0,0
+tight_21,UCLA_MAILS,category_occurrence,10,2,0,0.542271396503249,0.5399412100175512,0,0,0
+tight_25,Godspeed,category_occurrence,25,4,0,0.4692617938314064,0.4143806852181393,0,0,0
+tight_25,UCLA_MAILS,category_occurrence,10,2,0,0.542271396503249,0.5399412100142911,0,0,0
+alternate_25,Godspeed,category_occurrence,25,3,1,0.4692617938314064,0.41449085619218046,0,0,0
+alternate_25,UCLA_MAILS,category_occurrence,10,1,0,0.542271396503249,0.542271396503249,0,0,0
+intercept_25,Godspeed,category_occurrence,25,3,0,0.4692617938314064,0.41434131077244624,0,0,0
+intercept_25,UCLA_MAILS,category_occurrence,10,1,0,0.542271396503249,0.542271396503249,0,0,0
+independent_25,Godspeed,category_occurrence,25,1,0,0.4692617938314064,0.4692617938314064,0,0,0

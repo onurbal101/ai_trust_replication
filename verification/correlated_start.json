@@ -1,0 +1,10 @@
+{
+  "moderator": "Likeability",
+  "category": "divert",
+  "method": "correlated_25",
+  "starting_covariance": [[1.5, 0.45], [0.45, 0.36]],
+  "status": "failed",
+  "diagnostic": "Two non-finite logarithms followed by a computationally singular covariance matrix during optimization.",
+  "reciprocal_condition_number": 1.64082e-17,
+  "used_for_inference": false
+}

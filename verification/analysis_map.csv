@@ -1,0 +1,33 @@
+original_step,analysis,r_source,python_source,reference_output,interpretation
+01,Eligibility and trial construction,trust.r,source/python/prepare.py,output/reference/tables/r_summary.csv,After participant screening
+02,Scoring and reliability,trust.r,source/python/prepare.py,output/reference/tables/r_scales.csv,Composite N and complete-case alpha N
+03,Main models and core moderation,trust.r,source/python/models.py,output/reference/tables/r_terms.csv,Use trust and choice for the main effects and choice_intercept for the alternative
+04,Godspeed and UCLA and MAILS moderation,trust.r,source/python/models.py,output/reference/tables/r_interactions.csv,Trust and Yes models by moderator family
+05,Correlations and intuitive CRT responses,trust.r,source/python/prepare.py,output/reference/tables/r_correlations.csv,Interaction tests are in r_interactions.csv
+06,Trust and follow-up summaries,trust.rmd,trust.ipynb,output/figures/r_followup_rates.svg,Updated display of choice and submission rates with trust estimates in section 01
+07,Trust moderation,trust.rmd,trust.ipynb,output/figures/r_trait_slopes.svg,Condition-specific trait slopes and intervals with interaction estimates in r_trust_gap.svg
+08,Behavioral coding and message filters,trust.r,source/python/paired.py,output/reference/tables/trial_category_frequencies.csv,Pre-filter trial table rebuilt by source/python/frequencies.py from the same inputs
+09,Behavioral counts,trust.r,source/python/paired.py,output/reference/tables/r_followup_counts.csv,Use sample capped for the paper
+10,Written follow-up,trust.r,source/python/models.py,output/reference/tables/r_terms.csv,Use model attempted for the paper and written for the completed-exchange sensitivity test
+11,Category occurrence GLMMs,source/r/occurrence.r,,output/reference/tables/r_occurrence_glmm.csv,Use paper_21 for the paper and keep the alternative fits separate
+12,Predicted occurrence probabilities,source/r/occurrence.r,,output/reference/tables/r_occurrence_predictions.csv,Average predictions over participant effects and trial covariates
+13,Written follow-up moderation,trust.r,source/python/models.py,output/reference/tables/r_interactions.csv,Use family attempted.core
+14,Category composition GEEs,trust.r,source/python/categories.py,output/reference/tables/r_followup_models.csv,Use analysis composition and sample capped
+15,Combined behavioral predictions,trust.rmd,,output/figures/r_paper_categories.svg,Updated display using r_occurrence_predictions.csv and r_composition_predictions.csv
+additional,Occurrence GEE sensitivity,trust.r,source/python/categories.py,output/reference/tables/r_followup_models.csv,Use analysis occurrence_gee to compare the two implementations
+additional,AI-use frequency contrasts,trust.r,source/python/models.py,output/reference/tables/r_frequency.csv,Categorical versus omitted and linear frequency
+additional,Tighter 21-point exploratory reference,source/r/exploratory.r,,output/reference/tables/exploratory_interactions.csv,42 GLMMs and 35 GEEs with BH adjustment within six families
+validation,Selected manuscript checks,source/r/checks.r,,output/reference/tables/r_reference_checks.csv,Programmed checks using the supplied targets
+validation,Shared estimates,,source/python/compare.py,verification/comparison.json,Paired numerical checks exclude the R-only fits
+validation,Exploratory model comparison,,verification/exploratory.py,verification/exploratory_comparison.csv,Each fresh fit against the corresponding author estimate
+validation,Exploratory minimum adjusted p values,,verification/exploratory.py,verification/exploratory_families_comparison.csv,Compare the new fits and supplied reconstruction with manuscript rounding
+historical,Targeted optimization and alternative starts,source/r/stability.r,verification/targeted.py,output/reference/tables/stability_fits.csv,Five flagged models with three settings each
+historical,Additional UCLA and MAILS rank check,source/r/rank_check.r,verification/targeted.py,output/reference/tables/rank_fits.csv,Two integration orders for the rank that sets the minimum
+historical,Disagree random intercepts,source/r/intercept_check.r,verification/targeted.py,output/reference/tables/intercept_fits.csv,Four reduced models
+historical,Divert independent random effects,source/r/independent_check.r,verification/targeted.py,output/reference/tables/independent_fits.csv,Alternative covariance structure
+historical,Divert failed correlated start,source/r/correlated_start.r,,verification/correlated_start.json,Diagnostic only
+validation,Manuscript reporting values,,verification/publication.py,output/reference/tables/manuscript_values.csv,Six reference minima and two complete sensitivity analyses
+validation,Complete 25-point and reduced fits,source/r/refit_protocol.r,verification/validate_full.py,output/reference/tables/exploratory_models.csv,Three sets of 77 tests including shared GEEs
+validation,All numerical attempts,source/r/refit_protocol.r,verification/validate_full.py,output/reference/tables/exploratory_attempts.csv,Only passing fits enter the results
+validation,Alternative random effects,source/r/reduced_check.r,verification/validate_full.py,output/reference/tables/exploratory_reduced.csv,Seven Disagree and seven Divert fits
+validation,Complete sensitivity summary,source/r/refit_protocol.r,verification/publication.py,output/reference/tables/exploratory_scenarios.csv,All 18 adjustment families

@@ -1,0 +1,374 @@
+{
+  "hcts": {
+    "label": "HCTS",
+    "items": [
+      "hcts_r1",
+      "hcts_r2",
+      "hcts_r3",
+      "hcts_r4",
+      "hcts_r5",
+      "hcts_t1",
+      "hcts_t2",
+      "hcts_t3",
+      "hcts_t4",
+      "hcts_t5",
+      "hcts_u1",
+      "hcts_u2",
+      "hcts_u3",
+      "hcts_u4",
+      "hcts_u5",
+      "hcts_f1",
+      "hcts_f2",
+      "hcts_f3",
+      "hcts_f4",
+      "hcts_f5",
+      "hcts_p1",
+      "hcts_p2",
+      "hcts_p3",
+      "hcts_p4",
+      "hcts_p5"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": false
+  },
+  "hcts_reliability": {
+    "label": "HCTS: reliability",
+    "items": [
+      "hcts_r1",
+      "hcts_r2",
+      "hcts_r3",
+      "hcts_r4",
+      "hcts_r5"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": false
+  },
+  "hcts_competence": {
+    "label": "HCTS: technical competence",
+    "items": [
+      "hcts_t1",
+      "hcts_t2",
+      "hcts_t3",
+      "hcts_t4",
+      "hcts_t5"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": false
+  },
+  "hcts_understandability": {
+    "label": "HCTS: understandability",
+    "items": [
+      "hcts_u1",
+      "hcts_u2",
+      "hcts_u3",
+      "hcts_u4",
+      "hcts_u5"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": false
+  },
+  "hcts_faith": {
+    "label": "HCTS: faith",
+    "items": [
+      "hcts_f1",
+      "hcts_f2",
+      "hcts_f3",
+      "hcts_f4",
+      "hcts_f5"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": false
+  },
+  "hcts_attachment": {
+    "label": "HCTS: personal attachment",
+    "items": [
+      "hcts_p1",
+      "hcts_p2",
+      "hcts_p3",
+      "hcts_p4",
+      "hcts_p5"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": false
+  },
+  "ius": {
+    "label": "IUS-12",
+    "column": "scale__step_ius12__mean",
+    "items": [
+      "ius_1",
+      "ius_2",
+      "ius_3",
+      "ius_4",
+      "ius_5",
+      "ius_6",
+      "ius_7",
+      "ius_8",
+      "ius_9",
+      "ius_10",
+      "ius_11",
+      "ius_12"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": false
+  },
+  "ius_prospective": {
+    "label": "IUS-12: prospective anxiety",
+    "column": "scale__step_ius12__prospective_anxiety__mean",
+    "items": [
+      "ius_1",
+      "ius_2",
+      "ius_3",
+      "ius_4",
+      "ius_5",
+      "ius_6",
+      "ius_7"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": false
+  },
+  "ius_inhibitory": {
+    "label": "IUS-12: inhibitory anxiety",
+    "column": "scale__step_ius12__inhibitory_anxiety__mean",
+    "items": [
+      "ius_8",
+      "ius_9",
+      "ius_10",
+      "ius_11",
+      "ius_12"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": false
+  },
+  "loneliness": {
+    "label": "UCLA loneliness",
+    "column": "scale__step_ucla_loneliness__mean",
+    "items": [
+      "ucla_1",
+      "ucla_2",
+      "ucla_3",
+      "ucla_4",
+      "ucla_5",
+      "ucla_6",
+      "ucla_7",
+      "ucla_8",
+      "ucla_9",
+      "ucla_10",
+      "ucla_11",
+      "ucla_12",
+      "ucla_13",
+      "ucla_14",
+      "ucla_15",
+      "ucla_16",
+      "ucla_17",
+      "ucla_18",
+      "ucla_19",
+      "ucla_20"
+    ],
+    "low": 1,
+    "high": 4,
+    "reverse": [
+      1,
+      4,
+      5,
+      6,
+      9,
+      10,
+      15,
+      16,
+      19,
+      20
+    ],
+    "verify_items": true
+  },
+  "gs_anthropomorphism": {
+    "label": "Godspeed: original anthropomorphism",
+    "column": "scale__step_godspeed__original_anthropomorphism__mean",
+    "items": [
+      "godspeed_original_anthropomorphism_1",
+      "godspeed_original_anthropomorphism_2",
+      "godspeed_original_anthropomorphism_3",
+      "godspeed_original_anthropomorphism_4",
+      "godspeed_original_anthropomorphism_5"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": true
+  },
+  "gs_animacy": {
+    "label": "Godspeed: original animacy",
+    "column": "scale__step_godspeed__original_animacy__mean",
+    "items": [
+      "godspeed_original_animacy_1",
+      "godspeed_original_animacy_2",
+      "godspeed_original_animacy_3",
+      "godspeed_original_animacy_4",
+      "godspeed_original_animacy_5",
+      "godspeed_original_animacy_6"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": true
+  },
+  "gs_likeability": {
+    "label": "Godspeed: original likeability",
+    "column": "scale__step_godspeed__original_likeability__mean",
+    "items": [
+      "godspeed_original_likeability_1",
+      "godspeed_original_likeability_2",
+      "godspeed_original_likeability_3",
+      "godspeed_original_likeability_4",
+      "godspeed_original_likeability_5"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": true
+  },
+  "gs_intelligence": {
+    "label": "Godspeed: original perceived intelligence",
+    "column": "scale__step_godspeed__original_perceived_intelligence__mean",
+    "items": [
+      "godspeed_original_perceived_intelligence_1",
+      "godspeed_original_perceived_intelligence_2",
+      "godspeed_original_perceived_intelligence_3",
+      "godspeed_original_perceived_intelligence_4",
+      "godspeed_original_perceived_intelligence_5"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": true
+  },
+  "gs_safety": {
+    "label": "Godspeed: original perceived safety",
+    "column": "scale__step_godspeed__original_perceived_safety__mean",
+    "items": [
+      "godspeed_original_perceived_safety_1",
+      "godspeed_original_perceived_safety_2",
+      "godspeed_original_perceived_safety_3"
+    ],
+    "low": 1,
+    "high": 5,
+    "reverse": [
+      2,
+      3
+    ],
+    "verify_items": true
+  },
+  "prs": {
+    "label": "PRS",
+    "column": "scale__step_prs__mean",
+    "items": [
+      "prs_1",
+      "prs_2",
+      "prs_3",
+      "prs_4",
+      "prs_5",
+      "prs_6"
+    ],
+    "low": 1,
+    "high": 5,
+    "verify_items": true
+  },
+  "mails": {
+    "label": "MAILS",
+    "column": "scale__step_mails__mean",
+    "items": [
+      "mails_detect_1",
+      "mails_detect_2",
+      "mails_detect_3",
+      "mails_use_1",
+      "mails_use_2",
+      "mails_use_3",
+      "mails_use_4",
+      "mails_use_5",
+      "mails_use_6",
+      "mails_ethics_1",
+      "mails_ethics_2",
+      "mails_ethics_3"
+    ],
+    "low": 0,
+    "high": 10,
+    "verify_items": false
+  },
+  "mails_detect": {
+    "label": "MAILS: detect ai",
+    "column": "scale__step_mails__detect_ai__mean",
+    "items": [
+      "mails_detect_1",
+      "mails_detect_2",
+      "mails_detect_3"
+    ],
+    "low": 0,
+    "high": 10,
+    "verify_items": false
+  },
+  "mails_use": {
+    "label": "MAILS: use apply ai",
+    "column": "scale__step_mails__use_apply_ai__mean",
+    "items": [
+      "mails_use_1",
+      "mails_use_2",
+      "mails_use_3",
+      "mails_use_4",
+      "mails_use_5",
+      "mails_use_6"
+    ],
+    "low": 0,
+    "high": 10,
+    "verify_items": false
+  },
+  "mails_ethics": {
+    "label": "MAILS: ai ethics",
+    "column": "scale__step_mails__ai_ethics__mean",
+    "items": [
+      "mails_ethics_1",
+      "mails_ethics_2",
+      "mails_ethics_3"
+    ],
+    "low": 0,
+    "high": 10,
+    "verify_items": false
+  },
+  "crt": {
+    "label": "CRT complete seven-item correct count",
+    "column": "crt__step_crt__correct_count",
+    "items": [
+      "crt_1_bat_ball",
+      "crt_2_machines",
+      "crt_3_lily_pads",
+      "crt_4_water_barrel",
+      "crt_5_class_rank",
+      "crt_6_cow_trade",
+      "crt_7_stocks"
+    ],
+    "low": 0,
+    "high": 7,
+    "correct": [
+      0.5,
+      5,
+      47,
+      4,
+      29,
+      20,
+      "c"
+    ],
+    "intuitive": [
+      1,
+      100,
+      24,
+      9,
+      30,
+      10,
+      "b"
+    ],
+    "verify_items": true
+  }
+}
