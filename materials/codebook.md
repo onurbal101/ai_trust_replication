@@ -1,7 +1,7 @@
 # Data codebook
 
 **Trust and Information-Seeking in Human–AI Interaction**  
-The Role of Information Quality • Replication materials • Version 1.3.2
+The Role of Information Quality • Replication materials • Version 1.3.3
 
 ## 01 · Study files and sample
 

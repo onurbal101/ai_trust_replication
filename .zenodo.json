@@ -1,7 +1,7 @@
 {
   "title": "Replication Package for “Trust and Information-Seeking in Human–AI Interaction: The Role of Information Quality”",
   "upload_type": "dataset",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "creators": [
     {
       "name": "Bal, Onur",
@@ -41,5 +41,14 @@
   "access_right": "open",
   "license": "cc-by-4.0",
   "notes": "The MIT License applies to original analysis software. See license-data.md for the terms for each component.",
-  "doi": "10.5281/zenodo.25768504"
+  "doi": "10.5281/zenodo.25768504",
+  "publication_date": "2026-12-30",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/onurbal101/ai_trust_replication",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
 }

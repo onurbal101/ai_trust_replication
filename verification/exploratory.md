@@ -21,7 +21,7 @@ The draft column gives the six numbers supplied for the manuscript. The authorsâ
 
 ### Which values should we report?
 
-Version 1.3.2 uses the complete 21-point run as its reference. The models and integration order are unchanged. All 42 mixed models gave higher log likelihoods. All six minima match the draft to three decimals.
+Version 1.3.3 uses the complete 21-point run as its reference. The models and integration order are unchanged. All 42 mixed models gave higher log likelihoods. All six minima match the draft to three decimals.
 
 The team examined the manuscript discrepancies before choosing these checks. Agreement after rounding cannot establish the original settings or reproduce every historical coefficient. The original exploratory code was unavailable.
 
@@ -105,7 +105,7 @@ The UCLA and MAILS minimum changed from .542 to .540. MAILS Ã— Ask sets the mini
 
 ### Why the team changed the reference
 
-Version 1.2.0 checked six selected fits after discrepancies appeared. Version 1.3.2 applies the same fitting procedure across all eligible models. We kept the first fit that passed the numerical checks. No rule selected a fit by its p value or its agreement with the manuscript.
+Version 1.2.0 checked six selected fits after discrepancies appeared. Version 1.3.3 applies the same fitting procedure across all eligible models. We kept the first fit that passed the numerical checks. No rule selected a fit by its p value or its agreement with the manuscript.
 
 > The 21-point estimates are the reporting reference. The 25-point run checks integration accuracy. The simpler models test sensitivity to the random effects. All three analyses support the same statistical conclusion.
 

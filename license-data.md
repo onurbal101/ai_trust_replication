@@ -4,7 +4,7 @@
 
 The authors license their original documentation, codebook, study stimuli, aggregate results, tables, figures and report text under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). This license allows sharing and adaptation for any purpose, including commercial use. Give appropriate credit to the authors, link to the license, retain applicable notices and indicate any changes. See the [legal text](https://creativecommons.org/licenses/by/4.0/legalcode.en).
 
-Bal, O., Ünlütabak, B., & Velioğlu, İ. *Replication Package for “Trust and Information-Seeking in Human–AI Interaction: The Role of Information Quality”* (Version 1.3.2) [Data set and analysis code]. Zenodo. https://doi.org/10.5281/zenodo.25768504
+Bal, O., Ünlütabak, B., & Velioğlu, İ. *Replication Package for “Trust and Information-Seeking in Human–AI Interaction: The Role of Information Quality”* (Version 1.3.3) [Data set and analysis code]. Zenodo. https://doi.org/10.5281/zenodo.25768504
 
 ## Participant records
 

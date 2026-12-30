@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 2
+  - package-ecosystem: uv
+    directory: /environment
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 1
+    groups:
+      python-environment:
+        patterns: ["*"]

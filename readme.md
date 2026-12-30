@@ -1,6 +1,6 @@
 # Trust and Information-Seeking in Human–AI Interaction: The Role of Information Quality
 
-**Replication package · Version 1.3.2** · [Dataset DOI](https://doi.org/10.5281/zenodo.25768504)
+**Replication package · Version 1.3.3** · [Dataset DOI](https://doi.org/10.5281/zenodo.25768504)
 
 [Manuscript values](output/reference/tables/manuscript_values.csv) · [Data codebook](materials/codebook.md) · [Exploratory replication](verification/exploratory.md) · [Python notebook](trust.ipynb) · [Result tables](output/reference/tables/) · [Vector figures](output/figures/)
 
@@ -14,6 +14,12 @@ On each of eight topics, participants rated the initial AI answer and then decid
 | Submitted at least one follow-up | 22.5% | 47.9% |
 
 The adjusted trust difference was 1.23 points (95% CI 1.12–1.34). These are ratings of individual answers. The study did not directly test whether participants could label an answer as vague.
+
+## What changed in version 1.3.3
+
+This release adds [privacy guidance](PRIVACY.md), [private reporting instructions](SECURITY.md), [research support](SUPPORT.md) and a [release history](CHANGELOG.md). The input files, fitted models, reference results and figures are identical to those in version 1.3.2.
+
+[Download this version](https://github.com/onurbal101/ai_trust_replication/releases/tag/v1.3.3) or [view the repository](https://github.com/onurbal101/ai_trust_replication). GitHub runs integrity checks, numerical comparisons and regression tests. These checks use the saved estimates. See the sections below to fit the models again.
 
 ## What changed in version 1.3.2
 
@@ -38,7 +44,7 @@ All six minima match the manuscript to three decimals. Eight raw p values were b
 
 ## Choose a download
 
-- **GitHub source** contains the analysis code, executed notebook, pseudonymous data, editable documentation, tables, SVG figures, checks and version locks. The source tree excludes generated HTML and PDF files.
+- **Source ZIP** contains the analysis code, executed notebook, pseudonymous data, editable documentation, tables, SVG figures, checks and version locks. The GitHub repository also contains issue forms, contribution guidelines and automated checks. The source ZIP omits these files and the rendered reports.
 - **Full archive** adds four PDF and HTML pairs. Open `reports/index.html` to choose a report. All files work offline after extraction.
 - **Reports only** contains the same reading materials without participant records or a software installation. Open `index.html` in a browser. The PDFs also work as individual attachments.
 
@@ -133,7 +139,7 @@ The runner creates `output/runs/YYYYMMDD_HHMMSS_ffffff/` in UTC. Each complete r
 | `uv run --project environment --frozen python source/python/check_solver.py` | Check the gradient of the Python logistic solver |
 | `uv run --project environment --frozen python source/python/codebook.py` | Build the codebook in PDF and HTML |
 | `uv run --project environment --frozen python source/python/codebook.py exploratory` | Render the saved exploratory summary as PDF and HTML |
-| `Rscript --vanilla source/r/exploratory.r` | Fit the 77 exploratory interactions with the version 1.3.2 reference protocol |
+| `Rscript --vanilla source/r/exploratory.r` | Fit the 77 exploratory interactions with the version 1.3.3 reference protocol |
 
 ### 5. Package the saved reports
 
@@ -143,7 +149,7 @@ To recreate the three downloads from a source checkout, use the reference settin
 uv run --project environment --frozen python source/release/package.py release --run "$run"
 ~~~
 
-The complete archive also supports `python3 source/release/package.py release` with no `--run` argument. This reuses its archived reports. Each archive has a separate folder. Verify the downloads with `shasum -a 256 -c sha256.txt` from the release directory. To build another set, supply a different destination.
+The complete archive also supports `python3 source/release/package.py release` with no `--run` argument. This reuses its archived reports. Each archive has a separate folder. To verify a download, run `shasum -a 256 -c sha256.txt` in a directory with the files listed in that manifest. The Zenodo manifest covers the full ZIP and codebook. The GitHub manifest also covers the two smaller ZIPs. To build another set, supply a different destination.
 
 ## Change the sample or use a new dataset
 
@@ -204,7 +210,7 @@ For the reference fits alone, run `Rscript --vanilla source/r/exploratory.r`. Th
 
 To rebuild the saved publication table without fitting, run `python3 verification/publication.py output/runs/publication` with a new destination. Run `python3 verification/verify.py` for archive verification. To test the checks themselves, run `python3 -m unittest discover -s verification`.
 
-For a separate strict comparison against the authors’ reconstruction, run `python3 verification/exploratory.py`. It deliberately exits with status 1 if any tolerance is exceeded. The archived reference has 42 such differences. Use `verification/check_refit.py` to compare a fresh run with **version 1.3.2**.
+For a separate strict comparison against the authors’ reconstruction, run `python3 verification/exploratory.py`. It deliberately exits with status 1 if any tolerance is exceeded. The archived reference has 42 such differences. Use `verification/check_refit.py` to compare a fresh run with **version 1.3.3**.
 
 ## Data provenance and scope
 
@@ -214,7 +220,7 @@ The archive includes the preset questions and answers. It excludes participant t
 
 ## Citation and reuse
 
-Bal, O., Ünlütabak, B., & Velioğlu, İ. *Replication Package for “Trust and Information-Seeking in Human–AI Interaction: The Role of Information Quality”* (Version 1.3.2) [Data set and analysis code]. Zenodo. https://doi.org/10.5281/zenodo.25768504
+Bal, O., Ünlütabak, B., & Velioğlu, İ. *Replication Package for “Trust and Information-Seeking in Human–AI Interaction: The Role of Information Quality”* (Version 1.3.3) [Data set and analysis code]. Zenodo. https://doi.org/10.5281/zenodo.25768504
 
 | Creator | Study affiliation | ORCID |
 | --- | --- | --- |
