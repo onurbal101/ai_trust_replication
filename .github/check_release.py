@@ -20,6 +20,9 @@ ADMIN = {
     ".github/check_release.py",
     ".github/dependabot.yml",
     ".github/workflows/verify.yml",
+    ".github/wiki.py",
+    ".github/test_wiki.py",
+    "docs/handbook.md",
     *{
         f".github/ISSUE_TEMPLATE/{key}.yml"
         for key in ("config", "bug_report", "replication", "data_correction")

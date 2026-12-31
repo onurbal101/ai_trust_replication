@@ -22,6 +22,26 @@ uv run --project environment --frozen python verification/verify.py
 uv run --no-project --python 3.11 --with pyyaml==6.0.3 python .github/check_release.py
 ~~~
 
+### Review archive changes
+
 The integrity check flags any edit to a file in the research archive. After reviewing the diff, update only the SHA-256 entries for intentionally changed files in `verification/manifest.json`. Use `shasum -a 256 path/to/file` to calculate each digest. Never remove a check to make a discrepancy disappear. A change to the study data or reference results requires a separate review and a documented new baseline.
 
 Keep GitHub workflows, forms and contributor policies outside the research manifest. The repository check uses the Git index. Stage the intended files before running it. The automated checks compare saved results. Use the [full procedure](readme.md#reproduce-the-analysis) to refit the models.
+
+## Update the Wiki
+
+Edit the [handbook source](docs/handbook.md) or the document that supplies the section. Direct edits to generated Wiki pages will be replaced. The public [Wiki](https://github.com/onurbal101/ai_trust_replication/wiki) follows the verified main branch. Download a tagged release for the original study files.
+
+- A single `#` groups pages in the sidebar. Each `##` starts a page. Use `###` for sections within a page. Keep page names stable for readers who bookmark them.
+- Link to another chapter with its lowercase heading anchor, for example `[Run R](#run-r)`. Link to files relative to `docs/`.
+- Use `{{materials/codebook.md#Counting rule}}` to insert a named section. Append `|intro` before the closing braces to stop at the first subheading. Use `{{PRIVACY.md}}` for a whole document without its title. The renderer checks source headings and rewrites relative links.
+- The [renderer](.github/wiki.py) reads the approved field dictionary, preset stimuli, index and aggregate tables. Keep participant rows, individual messages and local runs out of all pages. The handbook and its build files stay outside the research archive.
+
+Preview with Python 3.11 or later from the repository root. Use a separate output directory.
+
+~~~sh
+python3 .github/wiki.py .git/wiki-preview
+python3 -m unittest discover -s .github -p test_wiki.py -v
+~~~
+
+[Verify replication package](https://github.com/onurbal101/ai_trust_replication/actions/workflows/verify.yml) tests pull requests. On main, a successful check also updates the Wiki. To restore generated pages, run that workflow manually on main. The publisher skips unchanged content, removes obsolete generated chapters and preserves unrelated Wiki pages. It never force-pushes.

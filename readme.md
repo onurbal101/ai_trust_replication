@@ -2,7 +2,7 @@
 
 **Replication package · Version 1.3.3** · [Dataset DOI](https://doi.org/10.5281/zenodo.25768504)
 
-[Manuscript values](output/reference/tables/manuscript_values.csv) · [Data codebook](materials/codebook.md) · [Exploratory replication](verification/exploratory.md) · [Python notebook](trust.ipynb) · [Result tables](output/reference/tables/) · [Vector figures](output/figures/)
+[**Replication handbook**](https://github.com/onurbal101/ai_trust_replication/wiki) · [Manuscript values](output/reference/tables/manuscript_values.csv) · [Data codebook](materials/codebook.md) · [Exploratory replication](verification/exploratory.md) · [Python notebook](trust.ipynb) · [Result tables](output/reference/tables/) · [Vector figures](output/figures/)
 
 On each of eight topics, participants rated the initial AI answer and then decided whether to continue. The study distinguishes trust in the first answer, the choice to continue, actual message submission and the type of message sent.
 

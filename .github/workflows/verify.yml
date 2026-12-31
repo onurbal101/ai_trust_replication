@@ -33,3 +33,44 @@ jobs:
         run: |
           uv sync --project environment --locked
           uv run --project environment --frozen python source/python/compare.py
+      - name: Check handbook sources, navigation and examples
+        run: python3 -m unittest discover -s .github -p test_wiki.py -v
+
+  publish-wiki:
+    needs: verify
+    if: >-
+      github.repository == 'onurbal101/ai_trust_replication' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    permissions:
+      contents: write
+    concurrency: replication-wiki
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build the Wiki from the verified commit
+        run: |
+          git clone --depth 1 "https://github.com/$GITHUB_REPOSITORY.wiki.git" "$RUNNER_TEMP/wiki"
+          python3 .github/wiki.py "$RUNNER_TEMP/wiki"
+      - name: Publish changed pages for the current main branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/wiki"
+          git add -A -- '*.md'
+          if git diff --cached --quiet; then
+            echo "The Wiki is current."
+            exit 0
+          fi
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [ "$latest" != "$GITHUB_SHA" ]; then
+            echo "A newer commit is on main. Skip this revision."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update replication handbook from $GITHUB_SHA"
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:master
